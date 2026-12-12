@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-energy",
+  "profile_id": "de-auto-2010",
+  "metric": "energy",
+  "source_id": "eurostat-env-ac-pefasu",
+  "locator": "env_ac_pefasu · freq=A, nace_r2=C29, stk_flow=USE_END, prod_nrg=P00, unit=TJ, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Physische Endnutzung von Energieprodukten der gebietsansässigen Wirtschaftseinheiten, C29.",
+  "basis": "de-pefa-c29",
+  "concept": "energy-end",
+  "kind": "annual_quantity",
+  "unit": "TJ",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 119806.9,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 119456.3,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 123616.5,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 127768.6,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 123739.6,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 124029.7,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 131448.1,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 130300.8,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 127730.6,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 126914.9,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 113943.9,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "env_ac_pefasu",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "C29",
+      "stk_flow": "USE_END",
+      "prod_nrg": "P00",
+      "unit": "TJ",
+      "geo": "DE"
+    },
+    "factor": 1
+  },
+  "comparison": "eurostat-pefa"
+}

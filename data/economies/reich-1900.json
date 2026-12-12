@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "reich-1900",
+  "title": "Deutsches Kaiserreich",
+  "geography": "Deutsches Kaiserreich",
+  "territory": "Reichsgebiet vor dem Ersten Weltkrieg einschließlich Elsaß-Lothringen, ohne Kolonien",
+  "classification": "Historische Volks- und Berufszählung",
+  "description": "Volkswirtschaftlicher Kontext der 1900er im historischen Reichsgebiet.",
+  "highlights": [
+    "population",
+    "employment"
+  ],
+  "notes": [
+    "Bevölkerung jeweils zur Jahresmitte, Berufszählung am 12. Juni 1907. Für 1906–1909 kennzeichnet das Jahrbuch die Bevölkerungswerte als vorläufige Fortschreibung. Die Beschäftigungsdefinition weicht von heutigen VGR-Reihen ab."
+  ],
+  "questions": [
+    "Welche historischen BIP- und Investitionsrekonstruktionen nutzen denselben Gebietsstand und veröffentlichen Unsicherheitsbandbreiten?"
+  ],
+  "research_sources": [
+    "reich-jahrbuch-1911",
+    "reich-zensus-1907"
+  ],
+  "from": 1900,
+  "to": 1909,
+  "themes": {
+    "prevalence": "Die Berufszählung von 1907 bietet einen Stichtag für Landwirtschaft, Industrie sowie Handel und Verkehr.",
+    "innovation": "Technische Neuerungen und ihre Verbreitung benötigen separate zeitgenössische Belege.",
+    "capital": "Die Rolle von Eisenbahnbau, Großindustrie und Agrarinvestitionen ist mit historischen Reihen zu prüfen."
+  }
+}

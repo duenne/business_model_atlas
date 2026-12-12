@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "de-2010-real-gdp",
+  "profile_id": "de-2010",
+  "metric": "real_gdp",
+  "source_id": "eurostat-nama-10-gdp",
+  "locator": "nama_10_gdp · freq=A, na_item=B1GQ, unit=CLV20_MEUR, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Bruttoinlandsprodukt zu Marktpreisen, verkettete Volumen, Referenzjahr 2020.",
+  "basis": "de-esa2010-total",
+  "concept": "esa2010-gdp",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR (verkettet, 2020)",
+  "price_basis": "chain-2020",
+  "observations": {
+    "2010": {
+      "value": 3085736.6,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 3202238.5,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 3218235.8,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 3233189.8,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 3305525.3,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 3364298.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 3441154.5,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 3540963.6,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 3584782.2,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 3623732.1,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 3477670.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "nama_10_gdp",
+    "filters": {
+      "freq": "A",
+      "na_item": "B1GQ",
+      "unit": "CLV20_MEUR",
+      "geo": "DE"
+    },
+    "factor": 1
+  }
+}

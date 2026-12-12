@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "de-agrar-2010-rye-harvest",
+  "profile_id": "de-agrar-2010",
+  "metric": "rye_harvest",
+  "source_id": "eurostat-apro-cpsh1",
+  "locator": "apro_cpsh1 · DE · C1200 · HPRD_HUMD_EU_THS_T · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Erntemenge von Roggen und Wintermenggetreide bei EU-Standardfeuchtigkeit. Tausend Tonnen in Tonnen umgerechnet.",
+  "basis": "de-crops-c1200",
+  "concept": "eurostat-c1200-rye_harvest",
+  "kind": "annual_quantity",
+  "unit": "t",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 2900440.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 2520900.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 3878400.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 4689100.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 3854400.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 3487800.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 3173800.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 2737400.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 2201400.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 3237600.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 3513400.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "apro_cpsh1",
+    "filters": {
+      "freq": "A",
+      "geo": "DE",
+      "crops": "C1200",
+      "strucpro": "HPRD_HUMD_EU_THS_T"
+    },
+    "factor": 1000
+  }
+}

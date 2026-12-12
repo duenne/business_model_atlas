@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-exports",
+  "profile_id": "de-auto-2010",
+  "metric": "exports",
+  "source_id": "oecd-tiva",
+  "locator": "TiVA 2025 · DF_MAINLV 1.1 · EXGR · DEU · C29 · W · USD × 10⁶ · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Bruttoexporte nach exportierendem Wirtschaftszweig. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+  "basis": "de-tiva-2025-c29",
+  "concept": "tiva-exgr",
+  "kind": "annual_flow",
+  "unit": "Mio. USD",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 182932.408,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 224108.46,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 217770.613,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 228377.957,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 251758.997,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 224004.571,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 216637.365,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 224801.005,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 228480.489,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 206039.327,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 173993.115,
+      "status": "documented"
+    }
+  }
+}

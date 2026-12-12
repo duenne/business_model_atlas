@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "de-ikt-2010-rd-turnover-share",
+  "profile_id": "de-ikt-2010",
+  "metric": "rd_turnover_share",
+  "source_id": "zew-ikt-2022",
+  "locator": "S. 21, Abb. 15, Zeile IKT, 2020; S. 27, Tabelle 1",
+  "geography": "Deutschland",
+  "definition": "Anteil der FuE-Ausgaben am Umsatz im Mannheimer Innovationspanel. Leicht abweichende IKT-Abgrenzung gegenüber den Strukturreihen.",
+  "basis": "de-zew-mip-ikt",
+  "concept": "zew-mip-berd-share",
+  "kind": "annual_rate",
+  "unit": "%",
+  "price_basis": "none",
+  "observations": {
+    "2020": {
+      "value": 5.6,
+      "status": "documented"
+    }
+  }
+}

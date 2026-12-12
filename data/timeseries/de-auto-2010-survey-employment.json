@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-survey-employment",
+  "profile_id": "de-auto-2010",
+  "metric": "survey_employment",
+  "source_id": "destatis-auto",
+  "locator": "42111-0003 · Deutschland · WZ08-29 · Beschäftigte · Zeile 2010",
+  "geography": "Deutschland",
+  "definition": "Beschäftigte im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; Anzahl.",
+  "basis": "de-destatis-industrial-monthly-c29",
+  "concept": "genesis-monthly-survey_employment",
+  "kind": "annual_average",
+  "unit": "Personen",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 701585,
+      "status": "documented"
+    }
+  }
+}

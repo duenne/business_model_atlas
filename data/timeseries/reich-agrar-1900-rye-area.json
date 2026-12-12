@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "reich-agrar-1900-rye-area",
+  "profile_id": "reich-agrar-1900",
+  "metric": "rye_area",
+  "source_id": "reich-jahrbuch-1911",
+  "locator": "S. 46 (PDF S. 79), Kap. III, Tab. 8, Deutsches Reich, Spalte Roggen, Jahreszeilen 1900–1909",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Amtlich veröffentlichte Erntefläche für Roggen im Reichsgebiet.",
+  "basis": "reich-rye",
+  "concept": "reich-rye-area",
+  "kind": "annual_average",
+  "unit": "ha",
+  "price_basis": "none",
+  "observations": {
+    "1900": {
+      "value": 5954973,
+      "status": "documented"
+    },
+    "1901": {
+      "value": 5812137,
+      "status": "documented"
+    },
+    "1902": {
+      "value": 6154545,
+      "status": "documented"
+    },
+    "1903": {
+      "value": 6012817,
+      "status": "documented"
+    },
+    "1904": {
+      "value": 6099270,
+      "status": "documented"
+    },
+    "1905": {
+      "value": 6145583,
+      "status": "documented"
+    },
+    "1906": {
+      "value": 6101569,
+      "status": "documented"
+    },
+    "1907": {
+      "value": 6042580,
+      "status": "documented"
+    },
+    "1908": {
+      "value": 6119933,
+      "status": "documented"
+    },
+    "1909": {
+      "value": 6130732,
+      "status": "documented"
+    }
+  }
+}

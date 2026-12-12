@@ -7,9 +7,9 @@ from validate import ROOT, KEYS, ID, read, check, validate_model, validate_all, 
 def write(path, obj):
     p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(obj,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf-8')
 
-def ask(instructions, payload, search=False):
-    body={'model':os.environ.get('OPENAI_MODEL','gpt-5-mini'),'instructions':instructions,'input':json.dumps(payload,ensure_ascii=False),'max_output_tokens':12000,'store':False}
-    if search: body.update(tools=[{'type':'web_search'}],tool_choice='required',max_tool_calls=8,include=['web_search_call.action.sources'])
+def ask(instructions, payload, search=False, *, max_output_tokens=12000, max_tool_calls=8):
+    body={'model':os.environ.get('OPENAI_MODEL','gpt-5-mini'),'instructions':instructions,'input':json.dumps(payload,ensure_ascii=False),'max_output_tokens':max_output_tokens,'store':False}
+    if search: body.update(tools=[{'type':'web_search'}],tool_choice='required',max_tool_calls=max_tool_calls,include=['web_search_call.action.sources'])
     request=urllib.request.Request('https://api.openai.com/v1/responses',data=json.dumps(body).encode(),headers={'Authorization':'Bearer '+os.environ['OPENAI_API_KEY'],'Content-Type':'application/json'},method='POST')
     with urllib.request.urlopen(request,timeout=240) as r: response=json.load(r)
     check(response.get('status')=='completed','API response not completed')

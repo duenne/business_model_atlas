@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-gross-wages",
+  "profile_id": "de-auto-2010",
+  "metric": "gross_wages",
+  "source_id": "eurostat-nama-10-a64",
+  "locator": "nama_10_a64 · freq=A, nace_r2=C29, na_item=D11, unit=CP_MEUR, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Bruttolöhne und -gehälter in Geld und Sachleistungen ohne Arbeitgeberbeiträge. ESVG 2010, C29.",
+  "basis": "de-esa2010-c29",
+  "concept": "esa2010-d11",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 36545.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 40274.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 43413.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 45921.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 48775.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 51700.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 52830.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 54697.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 58088.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 59881.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 54569.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "nama_10_a64",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "C29",
+      "na_item": "D11",
+      "unit": "CP_MEUR",
+      "geo": "DE"
+    },
+    "factor": 1
+  },
+  "comparison": "esa2010"
+}

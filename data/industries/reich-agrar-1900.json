@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "reich-agrar-1900",
+  "title": "Landwirtschaft im Deutschen Kaiserreich",
+  "geography": "Deutsches Kaiserreich",
+  "territory": "Reichsgebiet vor dem Ersten Weltkrieg einschließlich Elsaß-Lothringen, ohne Kolonien",
+  "classification": "Historische Berufsabteilung Landwirtschaft, Gärtnerei und Tierzucht",
+  "description": "Jährliche Roggenernte und Erntefläche mit einem Beschäftigungsstichtag für Landwirtschaft, Gärtnerei und Tierzucht.",
+  "highlights": [
+    "rye_harvest",
+    "rye_area",
+    "employment"
+  ],
+  "notes": [
+    "Roggen ist ein Teilbereich. Die Erntemenge misst physischen Output.",
+    "Die Berufszählung erfasst Hauptberufe und berücksichtigt mithelfende Familienangehörige nach historischen Regeln.",
+    "Gebiet, Betriebsstruktur und Zählweise sind gegenüber WZ A01 und heutigen VGR-Daten verändert."
+  ],
+  "questions": [
+    "Wie lassen sich Wertschöpfung, Entgelte und Beitragszahlungen historisch rekonstruieren, einschließlich Eigenverbrauch und Familienarbeit?",
+    "Welche historischen Steuer- und Versicherungsregeln galten für ländliche Beschäftigungsformen im jeweiligen Jahr?"
+  ],
+  "research_sources": [
+    "reich-jahrbuch-1911",
+    "reich-zensus-1907",
+    "reich-berufsgruppen"
+  ],
+  "from": 1900,
+  "to": 1909,
+  "economy_id": "reich-1900",
+  "family": "agriculture",
+  "model_links": [
+    {
+      "id": "kleinbauer-1900",
+      "relationship": "case",
+      "note": "Typisierte Rekonstruktion eines Betriebs. Die Reichsstatistik liefert Kontext und bildet keinen einzelnen Hof ab."
+    }
+  ]
+}

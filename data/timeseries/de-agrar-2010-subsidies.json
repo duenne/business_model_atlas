@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "de-agrar-2010-subsidies",
+  "profile_id": "de-agrar-2010",
+  "metric": "subsidies",
+  "source_id": "eurostat-aact-eaa01",
+  "locator": "aact_eaa01 · freq=A, am_item=AM310000, indic_agr=PRD_BP, unit=MIO_EUR, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Sonstige Produktionssubventionen, ohne Gütersubventionen (LGR).",
+  "basis": "de-lgr-a01",
+  "concept": "lgr-am310000",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 7613.31,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 8050.63,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 7466.01,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 7442.31,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 7834.53,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 7055.6,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 6739.76,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 7680.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 7288.59,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 8065.25,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 7689.57,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "aact_eaa01",
+    "filters": {
+      "freq": "A",
+      "am_item": "AM310000",
+      "indic_agr": "PRD_BP",
+      "unit": "MIO_EUR",
+      "geo": "DE"
+    },
+    "factor": 1
+  }
+}

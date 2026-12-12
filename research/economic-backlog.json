@@ -1,0 +1,50 @@
+[
+  {
+    "id": "de-auto-employment-footprint",
+    "profile_id": "de-auto-2010",
+    "refresh": true,
+    "question": "Finde C29-Arbeitsstunden und qualifikationsbezogene Beschäftigung. Identifiziere eine deutsche Input-Output-Quelle für disjunkte direkte und indirekte Beschäftigung."
+  },
+  {
+    "id": "de-agrar-insurance",
+    "profile_id": "de-agrar-2010",
+    "refresh": true,
+    "question": "Untersuche die Abgrenzung zur landwirtschaftlichen Sozialversicherung und geeignete Jahresstatistiken für Beiträge und Saisonarbeit."
+  },
+  {
+    "id": "de-ikt-factor-inputs",
+    "profile_id": "de-ikt-2010",
+    "refresh": false,
+    "question": "Prüfe Jahresreihen für Lohnsumme, Arbeitsstunden und FuE-Ausgaben in der genauen ZEW-Abgrenzung."
+  },
+  {
+    "id": "reich-agrar-national-accounts",
+    "profile_id": "reich-agrar-1900",
+    "refresh": false,
+    "question": "Finde historische Reihen für landwirtschaftliche Produktion, Löhne und Wertschöpfung im damaligen Reichsgebiet."
+  },
+  {
+    "id": "de-pharma-profile",
+    "profile_id": "de-pharma-2010",
+    "refresh": false,
+    "question": "Ermittle die belegbaren Grundreihen zur Herstellung pharmazeutischer Erzeugnisse (WZ 21) und dokumentiere die Abgrenzung.",
+    "draft": {
+      "schema_version": 1,
+      "id": "de-pharma-2010",
+      "title": "Deutsche pharmazeutische Industrie",
+      "geography": "Deutschland",
+      "territory": "Bundesrepublik Deutschland, Gebietsstand ab 3. Oktober 1990",
+      "classification": "WZ 2008 / NACE Rev. 2 · C21",
+      "description": "Herstellung pharmazeutischer Erzeugnisse in Deutschland.",
+      "from": 2010,
+      "to": 2020,
+      "family": "pharmaceuticals",
+      "economy_id": "de-2010",
+      "highlights": ["employment", "gva", "turnover", "rd"],
+      "notes": [],
+      "questions": [],
+      "research_sources": ["destatis-vgr", "destatis-io", "ba-employment"],
+      "model_links": []
+    }
+  }
+]

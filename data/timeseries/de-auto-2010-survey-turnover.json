@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-survey-turnover",
+  "profile_id": "de-auto-2010",
+  "metric": "survey_turnover",
+  "source_id": "destatis-auto",
+  "locator": "42111-0003 · Deutschland · WZ08-29 · Umsatz · Zeile 2010",
+  "geography": "Deutschland",
+  "definition": "Umsatz im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; 1000 EUR, in Mio. EUR umgerechnet.",
+  "basis": "de-destatis-industrial-monthly-c29",
+  "concept": "genesis-monthly-survey_turnover",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 317054.234,
+      "status": "documented"
+    }
+  }
+}

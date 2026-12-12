@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "reich-agrar-1900-employment",
+  "profile_id": "reich-agrar-1900",
+  "metric": "employment",
+  "source_id": "reich-berufsgruppen",
+  "locator": "Band 2, S. 200 (Scan 213), Tab. e, Berufsgruppe I, Spalte Erwerbstätige im Hauptberuf 1907",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Landwirtschaft, Gärtnerei und Tierzucht; Erwerbstätige im Hauptberuf zum Berufsstatistik-Stichtag 12. Juni 1907.",
+  "basis": "reich-zensus-agriculture",
+  "concept": "reich-main-occupation",
+  "kind": "point",
+  "unit": "Personen",
+  "price_basis": "none",
+  "observations": {
+    "1907": {
+      "value": 9732472,
+      "status": "documented"
+    }
+  }
+}

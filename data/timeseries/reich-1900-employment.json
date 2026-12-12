@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "reich-1900-employment",
+  "profile_id": "reich-1900",
+  "metric": "employment",
+  "source_id": "reich-zensus-1907",
+  "locator": "S. 161, Tab. 4, Insgesamt und Ohne Beruf und Berufsangabe, Spalte Erwerbstätige",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Personen mit Hauptberufsangabe in der Berufszählung am 12. Juni 1907. Zeitgenössische Gesamtzeile abzüglich der Kategorie ohne Beruf und Berufsangabe.",
+  "basis": "reich-zensus-total",
+  "concept": "reich-main-occupation",
+  "kind": "point",
+  "unit": "Personen",
+  "price_basis": "none",
+  "observations": {
+    "1907": {
+      "value": 26827362,
+      "status": "reconstructed",
+      "assumptions": "Abgrenzung nach den ausgewiesenen Berufsgruppen.",
+      "note": "30.232.345 minus 3.404.983 aus den beiden ausgewiesenen Zeilen."
+    }
+  }
+}

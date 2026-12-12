@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "de-agrar-2010-rye-area",
+  "profile_id": "de-agrar-2010",
+  "metric": "rye_area",
+  "source_id": "eurostat-apro-cpsh1",
+  "locator": "apro_cpsh1 · DE · C1200 · AR_THS_HA · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Anbaufläche von Roggen und Wintermenggetreide. Tausend Hektar in Hektar umgerechnet.",
+  "basis": "de-crops-c1200",
+  "concept": "eurostat-c1200-rye_area",
+  "kind": "annual_average",
+  "unit": "ha",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 627110.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 613700.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 708500.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 784600.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 629900.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 616000.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 570900.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 537300.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 523000.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 636300.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 636000.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "apro_cpsh1",
+    "filters": {
+      "freq": "A",
+      "geo": "DE",
+      "crops": "C1200",
+      "strucpro": "AR_THS_HA"
+    },
+    "factor": 1000
+  }
+}

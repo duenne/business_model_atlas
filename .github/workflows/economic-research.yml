@@ -1,0 +1,105 @@
+name: Research one economic impact profile
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Optional task ID from research/economic-backlog.json
+        type: string
+      import_only:
+        description: Refresh approved official series without an OpenAI call
+        type: boolean
+        default: false
+  schedule:
+    - cron: '47 6 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: atlas-economic-research
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.ECONOMIC_RESEARCH_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      proceed: ${{ steps.review_queue.outputs.proceed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check for an open research proposal
+        id: review_queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            open_heads=$(gh pr list --state open --limit 100 --json headRefName --jq '.[].headRefName')
+            if grep -q '^research/economic-' <<< "$open_heads"; then
+              echo 'An economic research proposal is awaiting review'
+              echo 'proceed=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo 'proceed=true' >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.review_queue.outputs.proceed == 'true'
+        with:
+          python-version: '3.12'
+      - name: Research and validate one profile
+        if: steps.review_queue.outputs.proceed == 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5-mini' }}
+          TASK: ${{ inputs.task }}
+          IMPORT_ONLY: ${{ inputs.import_only }}
+        run: |
+          args=(--task "$TASK")
+          if [ "$IMPORT_ONLY" = "true" ]; then args+=(--import-only); fi
+          python scripts/economic_research.py "${args[@]}"
+          python scripts/build.py
+          git add -- data/timeseries/ research/economic-proposals/
+          git diff --cached --binary > "$RUNNER_TEMP/economic-research.patch"
+      - uses: actions/upload-artifact@v4
+        if: steps.review_queue.outputs.proceed == 'true'
+        with:
+          name: economic-research-patch
+          path: ${{ runner.temp }}/economic-research.patch
+  propose:
+    needs: research
+    if: needs.research.outputs.proceed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: economic-research-patch
+          path: ${{ runner.temp }}
+      - name: Submit a review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          patch="$RUNNER_TEMP/economic-research.patch"
+          if [ ! -s "$patch" ]; then echo 'No proposal or data revision'; exit 0; fi
+          git apply --check --index "$patch"
+          git apply --index "$patch"
+          if git diff --cached --name-status | grep -Ev $'^(M\tdata/timeseries/|A\tresearch/economic-proposals/)[a-z0-9-]+\.json$'; then
+            echo 'Unexpected staged path or operation'
+            exit 1
+          fi
+          python scripts/build.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          branch="research/economic-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git commit -m 'Research: update economic impact evidence'
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title 'Research proposal: economic impact evidence' --body 'Review original tables, statistical scope and draft evidence. Promote approved observations and links in a reviewed commit. See agents/economic-impact.md.'

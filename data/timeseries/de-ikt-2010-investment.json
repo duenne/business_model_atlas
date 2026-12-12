@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "de-ikt-2010-investment",
+  "profile_id": "de-ikt-2010",
+  "metric": "investment",
+  "source_id": "zew-ikt-2022",
+  "locator": "S. 11, Abb. 4, Linie IKT gesamt; S. 27–29, Tabellen 1–2 und Abschnitt 5.2",
+  "geography": "Deutschland",
+  "definition": "Bruttoanlageinvestitionen des ZEW-IKT-Aggregats; Mrd. EUR in Mio. EUR.",
+  "basis": "de-zew-ikt",
+  "concept": "zew-investment",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 16200,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 18300,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 15000,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 14200,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 14500,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 20400,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 18100,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 19800,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 20200,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 27000,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 22500,
+      "status": "documented"
+    }
+  }
+}

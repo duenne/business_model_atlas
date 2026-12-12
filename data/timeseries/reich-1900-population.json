@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "reich-1900-population",
+  "profile_id": "reich-1900",
+  "metric": "population",
+  "source_id": "reich-jahrbuch-1911",
+  "locator": "S. 2 (PDF S. 35), Kap. I, Tab. 3, Spalte Reich (heutiger Umfang), um die Jahresmitte, 1900–1909",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Wohnbevölkerung zur Jahresmitte in der damaligen Reichsabgrenzung. In der Quelle auf Tausend gerundet.",
+  "basis": "reich-population-midyear",
+  "concept": "reich-population",
+  "kind": "point",
+  "unit": "Personen",
+  "price_basis": "none",
+  "observations": {
+    "1900": {
+      "value": 56046000,
+      "status": "documented"
+    },
+    "1901": {
+      "value": 56874000,
+      "status": "documented"
+    },
+    "1902": {
+      "value": 57767000,
+      "status": "documented"
+    },
+    "1903": {
+      "value": 58629000,
+      "status": "documented"
+    },
+    "1904": {
+      "value": 59475000,
+      "status": "documented"
+    },
+    "1905": {
+      "value": 60314000,
+      "status": "documented"
+    },
+    "1906": {
+      "value": 61142000,
+      "status": "estimated",
+      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+    },
+    "1907": {
+      "value": 61983000,
+      "status": "estimated",
+      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+    },
+    "1908": {
+      "value": 62832000,
+      "status": "estimated",
+      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+    },
+    "1909": {
+      "value": 63695000,
+      "status": "estimated",
+      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+    }
+  }
+}

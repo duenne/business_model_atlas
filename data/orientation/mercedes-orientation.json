@@ -1,0 +1,25 @@
+{
+  "id": "mercedes-orientation",
+  "schema_version": 1,
+  "target_type": "model",
+  "target_id": "automobil-manufaktur-1900",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Früher Fahrzeugauftrag im Beispiel Daimler-Motoren-Gesellschaft.",
+  "from": 1895,
+  "to": 1912,
+  "qualitative": [
+    {
+      "metric": "market",
+      "from": 1901,
+      "to": 1901,
+      "text": "Individuelle Geschäftsbeziehungen über nationale Grenzen hinweg am Beispiel des Auftrags und Einsatzes in Nizza.",
+      "status": "documented",
+      "evidence_ids": [
+        "mercedes-1901"
+      ],
+      "category": "international"
+    }
+  ],
+  "observations": [],
+  "calculations": []
+}

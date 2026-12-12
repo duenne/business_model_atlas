@@ -1,0 +1,183 @@
+{
+  "id": "handel-aldi-lidl-2010",
+  "company": "Aldi und Lidl",
+  "title": "Filialisierter Discount im 21. Jahrhundert",
+  "industry": "Lebensmitteleinzelhandel",
+  "region": "Deutschland; vergleichende Unternehmensfälle",
+  "status": "Historischer Anker",
+  "research_status": "source_linked",
+  "intro": "Aldi und die Schwarz-Gruppe mit Lidl sind zwei der vier im Bericht genannten bundesweit tätigen Einkaufsgruppen.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 2014,
+  "from": 2008,
+  "to": 2019,
+  "sources": [
+    {
+      "id": "retail-competition",
+      "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
+      "type": "Amtlicher Bericht",
+      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Lieferanten und gebündelte Beschaffung"
+      ],
+      "detail": "Die amtliche Untersuchung beschreibt die Konzentration der Nachfrage bei großen Gruppen.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-competition"
+      ],
+      "evidence_ids": [
+        "retail-buyers-2014"
+      ],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Einkaufsorganisation und Filialnetz"
+      ],
+      "detail": "Die Einzelhandelsgruppen bündeln Beschaffung und Vertrieb über mehrere Standorte.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-competition"
+      ],
+      "evidence_ids": [
+        "retail-buyers-2014"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Bundesweit tätige Filialgruppen"
+      ],
+      "detail": "Aldi und die Schwarz-Gruppe sind jeweils bundesweit tätig.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-competition"
+      ],
+      "evidence_ids": [
+        "retail-buyers-2014"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [
+    {
+      "label": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
+      "value": 85,
+      "unit": "%",
+      "year": 2014,
+      "scope": "Deutschland",
+      "source_id": "retail-competition",
+      "evidence_id": "retail-buyer-concentration",
+      "status": "documented"
+    }
+  ],
+  "open_questions": [
+    "Welche Filial- und Umsatzreihen lassen sich für Aldi Nord, Aldi Süd und Lidl getrennt abgrenzen?"
+  ],
+  "unit_economics": {
+    "unit": "Warenkorb",
+    "currency": "EUR",
+    "period": "Referenz 2014",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

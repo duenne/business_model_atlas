@@ -1,0 +1,172 @@
+{
+  "id": "agrar-spezialisierung-1980",
+  "company": "Spezialisierter Milchbetrieb",
+  "title": "Spezialisierung unter der Milchquote",
+  "industry": "Landwirtschaft",
+  "region": "Europäische Gemeinschaft; typisierter Milchbetrieb",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Die Milchquote band die kommerzielle Milchproduktion an Mengenrechte. Überschreitungen konnten eine Abgabe auslösen.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1984,
+  "from": 1980,
+  "to": 1989,
+  "sources": [
+    {
+      "id": "ec-milk-quota",
+      "title": "Evaluierung der EU-Milchquoten",
+      "type": "Evaluierungsbericht",
+      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Kommerzielle Milchproduktion"
+      ],
+      "detail": "Der Typus konzentriert sich auf melkende Betriebe innerhalb der EG-Marktordnung.",
+      "status": "reconstruction",
+      "source_ids": [
+        "ec-milk-quota"
+      ],
+      "evidence_ids": [
+        "farm-quotas-1984"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Milchquote als betriebliche Restriktion"
+      ],
+      "detail": "Die zugeteilte Menge bestimmte, wann eine Mehrproduktion abgabenpflichtig werden konnte.",
+      "status": "reconstruction",
+      "source_ids": [
+        "ec-milk-quota"
+      ],
+      "evidence_ids": [
+        "farm-quotas-1984"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Milchverkauf unter Mengenregulierung"
+      ],
+      "detail": "Der Absatz wurde durch Quoten und die Abgabe auf Überschreitungen beeinflusst.",
+      "status": "reconstruction",
+      "source_ids": [
+        "ec-milk-quota"
+      ],
+      "evidence_ids": [
+        "farm-quotas-1984"
+      ],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Welche nationalen Preisreihen sind bei unterschiedlicher Milchqualität vergleichbar?"
+  ],
+  "unit_economics": {
+    "unit": "Liter Milch",
+    "currency": "ECU",
+    "period": "Referenz 1984",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "ECU",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "ECU",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "ECU",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

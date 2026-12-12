@@ -11,7 +11,8 @@
       ],
       "model_ids": [
         "kleinbauer-1900",
-        "kodak-1888-1910"
+        "kodak-1888-1910",
+        "automobil-manufaktur-1900"
       ],
       "status": "curated_hypothesis",
       "context": [
@@ -61,7 +62,9 @@
         "Banken und Kredit",
         "Staatliche Aufträge und Rüstung"
       ],
-      "model_ids": [],
+      "model_ids": [
+        "handel-nachbarschaft-1930"
+      ],
       "status": "curated_hypothesis",
       "context": []
     },
@@ -85,7 +88,11 @@
         "Haushaltsgeräte",
         "Bau und Einzelhandel"
       ],
-      "model_ids": [],
+      "model_ids": [
+        "vw-kaefer-1950-1960",
+        "agrar-mechanisierung-1950",
+        "handel-supermarkt-1960"
+      ],
       "status": "curated_hypothesis",
       "context": [
         {
@@ -137,7 +144,9 @@
         "Energieversorgung",
         "Einzelhandelsketten"
       ],
-      "model_ids": [],
+      "model_ids": [
+        "fotografie-digital-1975"
+      ],
       "status": "curated_hypothesis",
       "context": [
         {
@@ -163,7 +172,11 @@
         "Standardsoftware",
         "Finanzdienstleistungen"
       ],
-      "model_ids": [],
+      "model_ids": [
+        "auto-flexible-serie-1980",
+        "agrar-spezialisierung-1980",
+        "handel-discount-1980"
+      ],
       "status": "curated_hypothesis",
       "context": [
         {
@@ -216,7 +229,8 @@
         "Digitale Marktplätze"
       ],
       "model_ids": [
-        "google-2000-2009"
+        "google-2000-2009",
+        "fotografie-smartphone-2007"
       ],
       "status": "curated_hypothesis",
       "context": [
@@ -244,7 +258,9 @@
         "Plattformvermittlung"
       ],
       "model_ids": [
-        "vw-2010-2020"
+        "vw-2010-2020",
+        "agrar-kapital-2010",
+        "handel-aldi-lidl-2010"
       ],
       "status": "curated_hypothesis",
       "context": [
@@ -272,7 +288,11 @@
         "Elektrifizierung und Speicher"
       ],
       "model_ids": [
-        "openai-2022-2026"
+        "openai-2022-2026",
+        "auto-elektrifizierung-2020",
+        "agrar-praezision-2020",
+        "handel-digital-2020",
+        "fotografie-filmnische-2015"
       ],
       "status": "curated_hypothesis",
       "context": [

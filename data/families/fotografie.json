@@ -1,0 +1,51 @@
+{
+  "id": "fotografie",
+  "schema_version": 1,
+  "title": "Fotografie",
+  "description": "Verbrauchsmaterial, elektronische Bildaufnahme, Smartphone-Kameras und spezialisierte Filmangebote.",
+  "members": [
+    {
+      "model_id": "kodak-1888-1910",
+      "kind": "case",
+      "research_stage": "anchor",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "fotografie-digital-1975",
+      "kind": "case",
+      "research_stage": "draft",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "fotografie-smartphone-2007",
+      "kind": "case",
+      "research_stage": "draft",
+      "lifecycle": [
+        {
+          "status": "emerging",
+          "geography": "USA",
+          "reason": "Apple stellte das erste iPhone mit Kamera und Fotoverwaltung vor. Der Status gilt für das konkrete frühe Angebot.",
+          "evidence_ids": [
+            "apple-photo-2007"
+          ],
+          "from": 2007,
+          "to": 2007
+        }
+      ],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "fotografie-filmnische-2015",
+      "kind": "case",
+      "research_stage": "draft",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    }
+  ]
+}

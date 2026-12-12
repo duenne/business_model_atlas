@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Atlas historical business model transitions",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "relation": {
+            "enum": [
+              "predecessor",
+              "successor",
+              "evolves_from",
+              "competes_with",
+              "substitutes",
+              "coexists_with"
+            ]
+          },
+          "from": {
+            "type": "integer",
+            "minimum": 1800,
+            "maximum": 2100
+          },
+          "to": {
+            "type": "integer",
+            "minimum": 1800,
+            "maximum": 2100
+          },
+          "geography": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "drivers": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "technology",
+                "scale",
+                "consumer_behavior",
+                "regulation",
+                "globalization",
+                "capital",
+                "labor_productivity"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "documented",
+              "reconstructed",
+              "unknown"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "source",
+          "target",
+          "relation",
+          "from",
+          "to",
+          "geography",
+          "note",
+          "drivers",
+          "status",
+          "evidence_ids"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "unknown"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_ids": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "evidence_ids": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "links"
+  ],
+  "additionalProperties": false
+}

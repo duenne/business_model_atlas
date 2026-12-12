@@ -1,0 +1,28 @@
+{
+  "model_id": "handel-digital-2020",
+  "items": [
+    {
+      "id": "retail-online-2020",
+      "source_id": "rewe-digital",
+      "year": 2020,
+      "scope": "Deutschland",
+      "locator": "Auskunft von Lionel Souque zum Online-Umsatz 2020 im Interview 2021",
+      "claim": "REWE bündelte Onlinebestellungen in Liefer- und Abholangeboten und meldete für 2020 einen höheren Onlineanteil.",
+      "status": "documented"
+    },
+    {
+      "id": "retail-online-share-2020",
+      "source_id": "rewe-digital",
+      "year": 2020,
+      "scope": "Deutschland",
+      "locator": "Auskunft zum Online-Umsatzanteil 2020",
+      "claim": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
+      "status": "documented",
+      "metric": {
+        "label": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
+        "value": 2,
+        "unit": "%"
+      }
+    }
+  ]
+}

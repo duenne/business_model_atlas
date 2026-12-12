@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "fotografie",
+  "links": [
+    {
+      "source": "fotografie-digital-1975",
+      "target": "kodak-1888-1910",
+      "relation": "evolves_from",
+      "from": 1975,
+      "to": 1975,
+      "geography": "USA",
+      "note": "Kodaks späterer Prototyp dokumentiert einen technischen Entwicklungspfad innerhalb des Unternehmens. Eine lückenlose Geschäftsmodellentwicklung ist offen.",
+      "drivers": [
+        "technology",
+        "capital"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "kodak-film-1900",
+        "kodak-digital-1975"
+      ]
+    },
+    {
+      "source": "fotografie-smartphone-2007",
+      "target": "fotografie-digital-1975",
+      "relation": "substitutes",
+      "from": 2007,
+      "to": 2007,
+      "geography": "USA",
+      "note": "Smartphone-Kameras können einzelne Nutzungen separater Kameras übernehmen. Die Quellen stützen eine funktionale Überlappung, keine abgeschlossene Marktverdrängung.",
+      "drivers": [
+        "technology",
+        "consumer_behavior"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "apple-photo-2007"
+      ]
+    },
+    {
+      "source": "fotografie-smartphone-2007",
+      "target": "fotografie-filmnische-2015",
+      "relation": "coexists_with",
+      "from": 2026,
+      "to": 2026,
+      "geography": "USA und Vereinigtes Königreich",
+      "note": "Das Smartphone- und das Filmangebot stehen für verschiedene fortbestehende Nutzungen.",
+      "drivers": [
+        "consumer_behavior"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "apple-photo-2007",
+        "ilford-film-2026"
+      ]
+    }
+  ]
+}

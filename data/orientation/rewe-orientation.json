@@ -1,0 +1,25 @@
+{
+  "id": "rewe-orientation",
+  "schema_version": 1,
+  "target_type": "model",
+  "target_id": "handel-digital-2020",
+  "geography": "Deutschland",
+  "definition": "REWE-Einzelfall im deutschen Markt. Der Onlineanteil ist keine Export- oder Importkennzahl.",
+  "from": 2020,
+  "to": 2026,
+  "qualitative": [
+    {
+      "metric": "market",
+      "from": 2020,
+      "to": 2020,
+      "text": "Liefer- und Abholangebote werden hier im deutschen Absatzgebiet ausgewertet.",
+      "status": "documented",
+      "evidence_ids": [
+        "retail-online-2020"
+      ],
+      "category": "national"
+    }
+  ],
+  "observations": [],
+  "calculations": []
+}

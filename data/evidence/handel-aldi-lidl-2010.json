@@ -1,0 +1,28 @@
+{
+  "model_id": "handel-aldi-lidl-2010",
+  "items": [
+    {
+      "id": "retail-buyers-2014",
+      "source_id": "retail-competition",
+      "year": 2014,
+      "scope": "Deutschland",
+      "locator": "BT-Drs. 18/5210, PDF-S. 72, Sektoruntersuchung Lebensmitteleinzelhandel",
+      "claim": "Aldi und die Schwarz-Gruppe mit Lidl sind zwei der vier im Bericht genannten bundesweit tätigen Einkaufsgruppen.",
+      "status": "documented"
+    },
+    {
+      "id": "retail-buyer-concentration",
+      "source_id": "retail-competition",
+      "year": 2014,
+      "scope": "Deutschland",
+      "locator": "BT-Drs. 18/5210, PDF-S. 72, Beschaffungsvolumina",
+      "claim": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
+      "status": "documented",
+      "metric": {
+        "label": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
+        "value": 85,
+        "unit": "%"
+      }
+    }
+  ]
+}

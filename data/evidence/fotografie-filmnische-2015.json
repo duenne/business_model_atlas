@@ -1,0 +1,14 @@
+{
+  "model_id": "fotografie-filmnische-2015",
+  "items": [
+    {
+      "id": "ilford-film-2026",
+      "source_id": "ilford-manufacturing",
+      "year": 2026,
+      "scope": "Vereinigtes Königreich",
+      "locator": "About Us, Sortiment und Produktionsstandort Cheshire; Quellenstand 2026",
+      "claim": "ILFORD bietet Schwarzweißfilme, Laborpapier und Fotochemie an und produziert in Cheshire.",
+      "status": "documented"
+    }
+  ]
+}

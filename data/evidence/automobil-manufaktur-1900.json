@@ -1,0 +1,14 @@
+{
+  "model_id": "automobil-manufaktur-1900",
+  "items": [
+    {
+      "id": "mercedes-1901",
+      "source_id": "mercedes-archive",
+      "year": 1901,
+      "scope": "Deutsches Kaiserreich",
+      "locator": "Abschnitt Mercedes 35 PS, Auftrag Jellinek und Rennwoche Nizza",
+      "claim": "Ein individueller Auftrag und Motorsport in Nizza machen die Produktentwicklung des frühen Mercedes 35 PS greifbar.",
+      "status": "documented"
+    }
+  ]
+}

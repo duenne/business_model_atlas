@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "landwirtschaft",
+  "links": [
+    {
+      "source": "kleinbauer-1900",
+      "target": "agrar-mechanisierung-1950",
+      "relation": "predecessor",
+      "from": 1957,
+      "to": 1957,
+      "geography": "Reichsgebiet und Früheres Bundesgebiet",
+      "note": "Historische Typenfolge mit geändertem Gebietsstand. Motorleistung und gemeinschaftliche Nutzung sind im Agrarbericht beschrieben.",
+      "drivers": [
+        "technology",
+        "capital",
+        "labor_productivity"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "farm-mechanization-1957"
+      ]
+    },
+    {
+      "source": "agrar-mechanisierung-1950",
+      "target": "agrar-spezialisierung-1980",
+      "relation": "predecessor",
+      "from": 1984,
+      "to": 1984,
+      "geography": "Früheres Bundesgebiet und EG",
+      "note": "Analytische Abfolge von Mechanisierung und spezialisierter, regulierter Marktproduktion.",
+      "drivers": [
+        "capital",
+        "regulation"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "farm-mechanization-1957",
+        "farm-quotas-1984"
+      ]
+    },
+    {
+      "source": "agrar-spezialisierung-1980",
+      "target": "agrar-kapital-2010",
+      "relation": "predecessor",
+      "from": 2010,
+      "to": 2010,
+      "geography": "EG und Deutschland",
+      "note": "Der Zusammenhang zwischen Spezialisierung, Kapitalintensität und Betriebsgröße muss nach Betriebsform belegt werden.",
+      "drivers": [
+        "scale",
+        "capital"
+      ],
+      "status": "unknown",
+      "evidence_ids": []
+    },
+    {
+      "source": "agrar-praezision-2020",
+      "target": "agrar-kapital-2010",
+      "relation": "evolves_from",
+      "from": 2020,
+      "to": 2020,
+      "geography": "Deutschland",
+      "note": "Digitale Verfahren ergänzen Maschinen, Flächenmanagement und betrieblichen Dateneinsatz.",
+      "drivers": [
+        "technology",
+        "capital",
+        "labor_productivity"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "farm-digital-2022"
+      ]
+    }
+  ]
+}

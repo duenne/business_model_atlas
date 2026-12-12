@@ -1,0 +1,196 @@
+{
+  "id": "agrar-praezision-2020",
+  "company": "Präzisionslandwirtschaft",
+  "title": "Präzisionslandwirtschaft und Betriebsdaten",
+  "industry": "Landwirtschaft",
+  "region": "Deutschland; typisierte Betriebe",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Satellitennavigation war in den ausgewerteten Studien breiter verbreitet als Verfahren zur teilflächenspezifischen Bewirtschaftung.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 2022,
+  "from": 2020,
+  "to": 2026,
+  "sources": [
+    {
+      "id": "farm-digital",
+      "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
+      "type": "Forschungsbericht",
+      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105"
+    },
+    {
+      "id": "farm-census",
+      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+      "type": "Amtliche Statistik",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Satellitennavigation und gezielter Mitteleinsatz"
+      ],
+      "detail": "Ortung und teilflächenspezifische Verfahren zeigen verschiedene Stufen der Digitalisierung.",
+      "status": "reconstruction",
+      "source_ids": [
+        "farm-digital"
+      ],
+      "evidence_ids": [
+        "farm-digital-2022"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Maschinensensorik und Betriebsdaten"
+      ],
+      "detail": "Navigation und Datenmanagement ergänzen Maschinen und Betriebsmittel.",
+      "status": "reconstruction",
+      "source_ids": [
+        "farm-digital"
+      ],
+      "evidence_ids": [
+        "farm-digital-2022"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [
+    {
+      "label": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+      "value": 262776,
+      "unit": "Betriebe",
+      "year": 2020,
+      "scope": "Deutschland",
+      "source_id": "farm-census",
+      "evidence_id": "farm-census-2020",
+      "status": "documented"
+    },
+    {
+      "label": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+      "value": 16595024,
+      "unit": "ha",
+      "year": 2020,
+      "scope": "Deutschland",
+      "source_id": "farm-census",
+      "evidence_id": "farm-area-2020",
+      "status": "documented"
+    }
+  ],
+  "open_questions": [
+    "Welche Kosten, Zeitersparnisse und Ertragseffekte sind in vergleichbaren Betrieben gemessen?",
+    "Wie repräsentativ sind die Befragungen?"
+  ],
+  "unit_economics": {
+    "unit": "Hektar bewirtschaftete Fläche",
+    "currency": "EUR",
+    "period": "Referenz 2022",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "de-agrar-orientation",
+  "schema_version": 1,
+  "target_type": "industry",
+  "target_id": "de-agrar-2010",
+  "geography": "Deutschland",
+  "definition": "Landwirtschaft WZ A01. Der Technikhinweis ist qualitativer Kontext aus Stichproben.",
+  "from": 2010,
+  "to": 2020,
+  "qualitative": [
+    {
+      "metric": "technology",
+      "from": 2020,
+      "to": 2020,
+      "text": "Satellitennavigation in Landmaschinen ist in Erhebungen belegt. Lizenz- und Bezugsabhängigkeiten sind ungeklärt.",
+      "status": "documented",
+      "evidence_ids": [
+        "farm-pf-2020-context"
+      ]
+    }
+  ],
+  "observations": [],
+  "calculations": []
+}

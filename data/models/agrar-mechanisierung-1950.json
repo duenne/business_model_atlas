@@ -1,0 +1,188 @@
+{
+  "id": "agrar-mechanisierung-1950",
+  "company": "Mechanisierter Familienbetrieb",
+  "title": "Mechanisierung der Landwirtschaft",
+  "industry": "Landwirtschaft",
+  "region": "Früheres Bundesgebiet; typisierte Betriebe",
+  "status": "Historischer Anker",
+  "research_status": "source_linked",
+  "intro": "Der Bericht verzeichnet mehr Motorleistung und weniger Zugtiere. Gemeinsame Maschinennutzung war für kleine Höfe eine Möglichkeit zur Mechanisierung.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1957,
+  "from": 1950,
+  "to": 1960,
+  "sources": [
+    {
+      "id": "bmel-mechanization",
+      "title": "Grüner Bericht 1958",
+      "type": "Amtlicher Bericht",
+      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Gemeinschaftliche Maschinennutzung"
+      ],
+      "detail": "Kleine Betriebe konnten die Auslastung über gemeinsame Beschaffung oder Nutzung verbessern.",
+      "status": "reconstruction",
+      "source_ids": [
+        "bmel-mechanization"
+      ],
+      "evidence_ids": [
+        "farm-mechanization-1957"
+      ],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Mechanisierte Feldarbeit"
+      ],
+      "detail": "Ein Teil der Bodenbearbeitung und des Transports wurde motorisiert.",
+      "status": "reconstruction",
+      "source_ids": [
+        "bmel-mechanization"
+      ],
+      "evidence_ids": [
+        "farm-mechanization-1957"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Schlepper und Anbaugeräte"
+      ],
+      "detail": "Schlepperleistung ersetzte einen Teil der tierischen Zugkraft.",
+      "status": "reconstruction",
+      "source_ids": [
+        "bmel-mechanization"
+      ],
+      "evidence_ids": [
+        "farm-mechanization-1957"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Maschineneinsatz verändert die Kostenstruktur"
+      ],
+      "detail": "Anschaffung und Auslastung wurden zu wirtschaftlichen Fragen. Der amtliche Bericht hält gemeinschaftliche Nutzung bei kleinen Betrieben fest.",
+      "status": "reconstruction",
+      "source_ids": [
+        "bmel-mechanization"
+      ],
+      "evidence_ids": [
+        "farm-mechanization-1957"
+      ],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [
+    {
+      "label": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
+      "value": 73.8,
+      "unit": "PS / 100 ha",
+      "year": 1957,
+      "scope": "Früheres Bundesgebiet",
+      "source_id": "bmel-mechanization",
+      "evidence_id": "farm-tractor-power-1957",
+      "status": "documented"
+    }
+  ],
+  "open_questions": [
+    "Sind Arbeitsstunden je Hektar für dieselbe Betriebsgrößenklasse verfügbar?",
+    "Welche Werte sind Eigenleistung und Maschinenkosten?"
+  ],
+  "unit_economics": {
+    "unit": "Hektar Nutzfläche und Wirtschaftsjahr",
+    "currency": "DEM",
+    "period": "Referenz 1957",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

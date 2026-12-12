@@ -1,0 +1,32 @@
+[
+  {
+    "id": "auto-flexible-production",
+    "track": "evolution",
+    "family_id": "automobilherstellung",
+    "question": "Suche Werk- und Arbeitsstudien für flexible Serienproduktion 1980–1990. Prüfe Technologietransfers, Beschäftigung je Werk, Arbeitsstunden und belegte Übergänge."
+  },
+  {
+    "id": "auto-input-and-trade-origin",
+    "track": "orientation",
+    "family_id": "automobilherstellung",
+    "question": "Erschließe kompatible Zeitreihen für Herkunft und Konzentration von Batterie- und Elektronikvorleistungen, Exportquote und Importpenetration. Prüfe HS-Güterabgrenzung, WZ C29 und Konzernwerte getrennt."
+  },
+  {
+    "id": "agrar-mechanisierung-spezialisierung",
+    "track": "evolution",
+    "family_id": "landwirtschaft",
+    "question": "Vertiefe Betriebsgrößen, Arbeitskräftestunden, Kapitaldienst und Mechanisierung im früheren Bundesgebiet. Identifiziere Zäsuren der Erhebungsgrenzen."
+  },
+  {
+    "id": "retail-beschaffung-und-konzentration",
+    "track": "orientation",
+    "family_id": "lebensmitteleinzelhandel",
+    "question": "Suche zeitvergleichbare Reihen zu Einkaufsgruppen, Lieferantenkonzentration, Warenherkunft und unterscheide Nettohandel, Endverbrauch und Handelsdienstleistungen."
+  },
+  {
+    "id": "fotografie-substitution",
+    "track": "evolution",
+    "family_id": "fotografie",
+    "question": "Prüfe Warenstatistiken für Digitalkameras, Smartphone-Nutzungsfälle und analoge Spezialmärkte. Dokumentiere partielle Substitution und Koexistenz."
+  }
+]

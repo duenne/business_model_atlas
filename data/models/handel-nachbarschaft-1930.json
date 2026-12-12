@@ -1,0 +1,168 @@
+{
+  "id": "handel-nachbarschaft-1930",
+  "company": "Nachbarschaftsladen",
+  "title": "Nachbarschaftsladen um 1930",
+  "industry": "Lebensmitteleinzelhandel",
+  "region": "Deutsches Reich; Essener Fallkontext",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Eine einzelne Verkaufsstelle und ein Familienbetrieb sind für den Ursprung des Fallbeispiels belegt.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1930,
+  "from": 1925,
+  "to": 1939,
+  "sources": [
+    {
+      "id": "aldi-chronicle",
+      "title": "ALDI Nord Chronik",
+      "type": "Primärquelle",
+      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Familienarbeit und Ladenlokal"
+      ],
+      "detail": "Die Unternehmerchronik beschreibt einen kleinen Familienbetrieb als Ausgangspunkt.",
+      "status": "reconstruction",
+      "source_ids": [
+        "aldi-chronicle"
+      ],
+      "evidence_ids": [
+        "retail-neighborhood"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Einzelne stationäre Verkaufsstelle"
+      ],
+      "detail": "Der rekonstruierte Typus beruht auf einer örtlichen Verkaufsstelle des Familiengeschäfts.",
+      "status": "reconstruction",
+      "source_ids": [
+        "aldi-chronicle"
+      ],
+      "evidence_ids": [
+        "retail-neighborhood"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Wie sahen Ladenbestand, Kreditverkauf und Einzugsbereiche nach zeitgenössischer Gewerbezählung aus?"
+  ],
+  "unit_economics": {
+    "unit": "Warenkorb",
+    "currency": "Reichsmark",
+    "period": "Referenz 1930",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "Reichsmark",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "Reichsmark",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "Reichsmark",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

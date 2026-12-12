@@ -1,0 +1,126 @@
+{
+  "id": "automobilherstellung",
+  "schema_version": 1,
+  "title": "Automobilherstellung",
+  "description": "Vom Einzelauftrag zur Serienfertigung, zu internationalen Produktionsnetzen und zum Elektrofahrzeug.",
+  "members": [
+    {
+      "model_id": "automobil-manufaktur-1900",
+      "kind": "typology",
+      "research_stage": "draft",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "ford-1920-1927",
+      "kind": "case",
+      "research_stage": "anchor",
+      "lifecycle": [
+        {
+          "from": 1926,
+          "to": 1926,
+          "status": "declining",
+          "geography": "USA",
+          "reason": "Die Kalenderjahresproduktion des Model T ging 1926 deutlich zurück. Der Befund gilt für das konkrete Fahrzeugprogramm.",
+          "evidence_ids": [
+            "ford-decline-1926"
+          ]
+        },
+        {
+          "status": "discontinued",
+          "geography": "USA",
+          "reason": "Gemeint ist das Ende der Produktion des Model T in den USA. Die standardisierte Massenproduktion wurde weiter eingesetzt.",
+          "evidence_ids": [
+            "ford-model-t-end"
+          ],
+          "from": 1927,
+          "to": 1927
+        }
+      ],
+      "indicators": [
+        "ford-1927-count"
+      ],
+      "impact_links": []
+    },
+    {
+      "model_id": "vw-kaefer-1950-1960",
+      "kind": "case",
+      "research_stage": "anchor",
+      "lifecycle": [
+        {
+          "status": "growing",
+          "geography": "Bundesrepublik Deutschland (vor 1990)",
+          "reason": "Die kumulierten Meilensteine der Serienproduktion stiegen von 100.000 auf eine Million.",
+          "evidence_ids": [
+            "beetle-1950-count",
+            "beetle-1955-count"
+          ],
+          "from": 1955,
+          "to": 1955
+        }
+      ],
+      "indicators": [
+        "beetle-1950-count",
+        "beetle-1955-count",
+        "beetle-list-price-1954",
+        "beetle-list-price-1957"
+      ],
+      "impact_links": []
+    },
+    {
+      "model_id": "auto-flexible-serie-1980",
+      "kind": "case",
+      "research_stage": "draft",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "vw-2010-2020",
+      "kind": "case",
+      "research_stage": "anchor",
+      "lifecycle": [],
+      "indicators": [
+        "impact/de-auto-2010-real-gva:2019",
+        "impact/de-auto-2010-employment:2019",
+        "vda-export-count-2019",
+        "c29-workers-establishment-2010",
+        "impact/de-auto-2010-survey-work-hours:2010",
+        "impact/de-auto-2010-gross-wages:2019",
+        "impact/de-auto-2010-rd:2019",
+        "impact-derived/de-auto-2010-gva-per-worker:2019"
+      ],
+      "impact_links": [
+        {
+          "id": "de-auto-2010",
+          "note": "Nationaler Branchenkontext für C29. Konzern-, Werk- und Auslandszahlen bleiben davon getrennt."
+        }
+      ]
+    },
+    {
+      "model_id": "auto-elektrifizierung-2020",
+      "kind": "case",
+      "research_stage": "draft",
+      "lifecycle": [
+        {
+          "status": "emerging",
+          "geography": "Deutschland",
+          "reason": "Am Standort wurde die elektrische Serienplattform hochgefahren und der ID.3 in den Markt gebracht.",
+          "evidence_ids": [
+            "vw-zwickau-2020"
+          ],
+          "from": 2020,
+          "to": 2020
+        }
+      ],
+      "indicators": [],
+      "impact_links": [
+        {
+          "id": "de-auto-2010",
+          "note": "Nationaler Branchenkontext für C29. Konzern-, Werk- und Auslandszahlen bleiben davon getrennt."
+        }
+      ]
+    }
+  ]
+}

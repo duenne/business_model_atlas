@@ -1,0 +1,173 @@
+{
+  "id": "automobil-manufaktur-1900",
+  "company": "Frühe Automobilhersteller",
+  "title": "Automobil-Manufaktur um 1900",
+  "industry": "Automobilindustrie",
+  "region": "Deutsches Kaiserreich; Beispiel DMG",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Ein individueller Auftrag und Motorsport in Nizza machen die Produktentwicklung des frühen Mercedes 35 PS greifbar.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1901,
+  "from": 1895,
+  "to": 1912,
+  "sources": [
+    {
+      "id": "mercedes-archive",
+      "title": "Anfänge des Automobils und Vorgängerunternehmen",
+      "type": "Primärquelle",
+      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Konstruktion und Erprobung"
+      ],
+      "detail": "Die Teilnahme an der Rennwoche in Nizza demonstrierte die Leistung des Entwurfs.",
+      "status": "reconstruction",
+      "source_ids": [
+        "mercedes-archive"
+      ],
+      "evidence_ids": [
+        "mercedes-1901"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Individuell entwickeltes Motorfahrzeug"
+      ],
+      "detail": "Der Mercedes 35 PS illustriert den Übergang von frühen Fahrzeugkonstruktionen zu eigens entwickelten Automobilen.",
+      "status": "reconstruction",
+      "source_ids": [
+        "mercedes-archive"
+      ],
+      "evidence_ids": [
+        "mercedes-1901"
+      ],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Direkter Kontakt zu Auftraggebern"
+      ],
+      "detail": "Jellineks Auftrag steht für eine individuelle Kundenbeziehung. Andere Hersteller arbeiteten bereits in Kleinserie.",
+      "status": "reconstruction",
+      "source_ids": [
+        "mercedes-archive"
+      ],
+      "evidence_ids": [
+        "mercedes-1901"
+      ],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Welche Lohn- und Materialkosten sind aus Werkbüchern ableitbar?",
+    "Wie unterscheiden sich Auftragsfertigung und frühe Serien?"
+  ],
+  "unit_economics": {
+    "unit": "Fahrzeug",
+    "currency": "Mark",
+    "period": "Referenz 1901",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "Mark",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "Mark",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "Mark",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

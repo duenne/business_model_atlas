@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id), fmt=n=>new Intl.NumberFormat('de-DE',{maximumFractionDigits:3}).format(n), euro=n=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={partners:'Schlüsselpartner',activities:'Schlüsselaktivitäten',resources:'Schlüsselressourcen',value:'Wertangebote',relationships:'Kundenbeziehungen',channels:'Kanäle',customers:'Kundensegmente',costs:'Kostenstruktur',revenues:'Einnahmeströme'};
-let catalog,decades,model,evidence=[],active=null,tab='canvas',request=0,impactView,mode='models';
+let catalog,decades,model,evidence=[],active=null,tab='canvas',request=0,impactView,evolutionView,mode='models';
 const safeUrl=url=>{try{const u=new URL(url);return u.protocol==='https:'?u.href:'#';}catch{return '#';}};
 const local=()=>window.ATLAS_DATA;
 async function load(path){if(local())return path==='data/index.json'?local().index:path==='data/decades.json'?local().decades:local().models[path];const r=await fetch(path);if(!r.ok)throw Error(`Daten konnten nicht geladen werden: ${path}`);return r.json();}
@@ -14,13 +14,23 @@ function matches(){const y=Number($('year').value);return catalog.models.filter(
 function filterIndustry(){const previous=$('industry').value, industries=[...new Set(matches().map(m=>m.industry))];$('industry').innerHTML=opt('','Alle Branchen')+industries.map(x=>opt(x,x)).join('');if(industries.includes(previous))$('industry').value=previous;filterModel();}
 function filterModel(){const previous=$('model').value, a=matches().filter(m=>!$('industry').value||m.industry===$('industry').value);$('model').innerHTML=a.length?a.map(m=>opt(m.id,`${m.company} · ${m.title}`)).join(''):opt('','Keine Daten für dieses Jahr');if(a.some(m=>m.id===previous))$('model').value=previous;$('model').disabled=!a.length;$('result').textContent=`${a.length} Geschäftsmodell${a.length===1?'':'e'} verfügbar`;renderModel();}
 function chooseYear(y){$('year').value=y;yearChanged();}
-function yearChanged(){drawDecade();$('yearOut').textContent=$('year').value;document.querySelectorAll('.quick button').forEach(b=>b.classList.toggle('active',Number($('year').value)>=Number(b.dataset.from)&&Number($('year').value)<=Number(b.dataset.to)));filterIndustry();if(mode==='impact')impactView?.render();}
+function yearChanged(){drawDecade();$('yearOut').textContent=$('year').value;document.querySelectorAll('.quick button').forEach(b=>b.classList.toggle('active',Number($('year').value)>=Number(b.dataset.from)&&Number($('year').value)<=Number(b.dataset.to)));filterIndustry();if(mode==='impact')impactView?.render();if(mode==='evolution')evolutionView?.render();}
 async function renderModel(){const ticket=++request,entry=catalog.models.find(m=>m.id===$('model').value);if(!entry){model=null;$('content').innerHTML='<div class="panel empty"><h2>Noch kein Datensatz für dieses Jahr</h2><p>Diese Lücke ist Teil des Forschungsprojekts. Wählen Sie eine erschlossene Periode oder ergänzen Sie einen Datensatz im Repository.</p></div>';return;}try{if(model?.id!==entry.id){$('content').innerHTML='<div class="panel">Datensatz wird geladen …</div>';const [loaded,ev]=await Promise.all([load(entry.path),load(`data/evidence/${entry.id}.json`)]);if(ticket!==request)return;model=loaded;evidence=ev.items;active=null;tab='canvas';}if(ticket!==request)return;drawModel();}catch(e){if(ticket===request)$('content').textContent=e.message;}}
-const tabs={canvas:'Canvas',unit:'Unit Economics',metrics:'Kennzahlen',sources:'Quellen',research:'Forschung'};
+const tabs={canvas:'Canvas',unit:'Unit Economics',metrics:'Kennzahlen',sources:'Quellen',research:'Forschung',evolution:'Evolution',orientation:'Marktorientierung'};
 function fold(title,html){return `<details class="fold"><summary>${esc(title)}</summary>${html}</details>`;}
 function drawModel(){const m=model;$('content').innerHTML=`<div class="model-head"><div><div class="eyebrow">${esc(m.region)} · ${m.from}–${m.to} · REFERENZ ${m.reference_year}</div><h2>${esc(m.company)}<span>${esc(m.title)}</span></h2></div><span class="tag">${esc(m.status)}</span></div><details class="model-meta"><summary>Zum Geschäftsmodell und Forschungsstand</summary><p>${esc(m.intro)}</p><p>${esc(m.scope)}</p>${m.research_status==='legacy_unreviewed'?'<p class="notice">Altbestand: genaue Belegstellen noch zu prüfen.</p>':''}</details>${impactView?.modelLinks(m.id) ?? ''}<nav class="model-tabs" aria-label="Geschäftsmodell-Ansicht">${Object.entries(tabs).map(([k,v])=>`<button data-tab="${k}" aria-pressed="${tab===k}">${v}</button>`).join('')}</nav><div id="tabContent"></div>`;document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>selectTab(b.dataset.tab));impactView?.bindLinks($('content'));drawTab();}
 function selectTab(t){tab=t;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===t)));drawTab();}
-function drawTab(){const m=model,el=$('tabContent');if(tab==='canvas'){el.innerHTML=`<div class="workarea${active?' has-detail':''}"><section class="panel canvas"><div class="canvas-title"><h3>Business Model Canvas</h3><span class="scope">Baustein auswählen ↗</span></div><div class="canvas-grid">${Object.keys(labels).map(k=>`<button class="block ${k}${k===active?' active':''}" data-key="${k}" aria-pressed="${k===active}"><b>${labels[k]}</b><span class="items">${esc((m.blocks[k]?.summary||['Noch nicht erschlossen'])[0])}</span><span class="arrow">↗</span></button>`).join('')}</div></section><aside class="panel details" id="details" ${active?'':'hidden'} aria-label="Details zum gewählten Baustein"></aside></div>`;document.querySelectorAll('.block').forEach(b=>b.onclick=()=>{active=b.dataset.key;drawTab();$('detailTitle').focus({preventScroll:true});if(window.innerWidth<=980)$('details').scrollIntoView({block:'nearest'});});if(active)drawDetails();}
+function drawTab(){const m=model,el=$('tabContent');
+if(tab==='evolution'){
+    el.innerHTML=evolutionView?.modelEvolution(m.id) ?? '<p class="scope">Entwicklungsdaten konnten nicht geladen werden.</p>';
+    evolutionView?.bind(el);
+    return;
+}
+if(tab==='orientation'){
+    el.innerHTML='<section class="panel">'+(evolutionView?.orientationView('model',m.id,Number($('year').value)) ?? '<p class="scope">Marktdaten konnten nicht geladen werden.</p>')+'</section>';
+    return;
+}
+if(tab==='canvas'){el.innerHTML=`<div class="workarea${active?' has-detail':''}"><section class="panel canvas"><div class="canvas-title"><h3>Business Model Canvas</h3><span class="scope">Baustein auswählen ↗</span></div><div class="canvas-grid">${Object.keys(labels).map(k=>`<button class="block ${k}${k===active?' active':''}" data-key="${k}" aria-pressed="${k===active}"><b>${labels[k]}</b><span class="items">${esc((m.blocks[k]?.summary||['Noch nicht erschlossen'])[0])}</span><span class="arrow">↗</span></button>`).join('')}</div></section><aside class="panel details" id="details" ${active?'':'hidden'} aria-label="Details zum gewählten Baustein"></aside></div>`;document.querySelectorAll('.block').forEach(b=>b.onclick=()=>{active=b.dataset.key;drawTab();$('detailTitle').focus({preventScroll:true});if(window.innerWidth<=980)$('details').scrollIntoView({block:'nearest'});});if(active)drawDetails();}
 else if(tab==='unit')drawUnit();else if(tab==='metrics')el.innerHTML=`<section class="panel"><h3>Kennzahlen · ${m.reference_year}</h3><div class="metrics">${m.highlights.map(metric).join('')}</div>${fold('Weitere Kennzahlen nach BMC-Baustein',Object.entries(m.blocks).filter(([,b])=>b.metrics?.length).map(([k,b])=>`<h4 style="margin-top:12px">${labels[k]}</h4><div class="metrics">${b.metrics.map(metric).join('')}</div>`).join(''))}</section>`;else if(tab==='sources')el.innerHTML=`<section class="panel"><h3>Quellen (${m.sources.length})</h3>${sourceList(m.sources.map(s=>s.id))}${fold(`Evidenzbibliothek (${evidence.length})`,evidenceList(evidence.map(e=>e.id)))}</section>`;else el.innerHTML=`<section class="panel"><h3>Offene Forschungsfragen</h3><ul>${(m.open_questions||[]).map(q=>`<li>${esc(q)}</li>`).join('')}</ul><p class="scope">Quellenbelege und Forschungslücken bleiben sichtbar. Fehlende Daten werden nicht als Null interpretiert.</p></section>`;}
 function drawDetails(){const b=model.blocks[active];$('details').innerHTML=`<div class="details-head"><h3 tabindex="-1" id="detailTitle">${labels[active]}</h3><button class="secondary-button" id="closeDetail" aria-label="Details schließen">×</button></div><span class="tag">${b.status==='unknown'?'Noch nicht erschlossen':b.status==='documented'?'Dokumentiert':b.status==='estimate'?'Geschätzt':'Analytische Rekonstruktion'}</span><p>${esc(b.detail)}</p>${fold('Alle Stichpunkte',`<ul>${b.summary.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`)}${b.metrics?.length?fold('Kennzahlen',b.metrics.map(metric).join('')):''}${['costs','revenues'].includes(active)?'<button id="goUnit" class="secondary-button" style="margin-top:12px">Unit Economics öffnen ↗</button>':''}${fold('Evidenz und Quellen',evidenceList(b.evidence_ids||[])+sourceList(b.source_ids||[]))}`;$('closeDetail').onclick=()=>{const old=active;active=null;drawTab();document.querySelector(`[data-key="${old}"]`).focus();};if($('goUnit'))$('goUnit').onclick=()=>selectTab('unit');}
 const resultLabels={revenue:'Erlös je Einheit',variable:'Variable Kosten je Einheit',contribution:'Deckungsbeitrag je Einheit',allocated:'Fixkosten je Einheit',full:'Vollkosten je Einheit',result:'Rechnerisches Ergebnis je Einheit',break_even:'Break-even-Menge / Periode'};
@@ -36,12 +46,17 @@ function setMode(next) {
     $('modelView').hidden = mode !== 'models';
     $('decade').hidden = mode !== 'decades';
     $('impactView').hidden = mode !== 'impact';
-    for (const [view, id] of Object.entries({models:'modeModels', decades:'modeDecades', impact:'modeImpact'})) {
+    $('evolutionView').hidden = mode !== 'evolution';
+    for (const [view, id] of Object.entries({models:'modeModels', decades:'modeDecades', impact:'modeImpact', evolution:'modeEvolution'})) {
         $(id).setAttribute('aria-pressed', String(mode === view));
     }
     if (mode === 'impact') {
         if (impactView) impactView.render();
         else $('impactView').textContent = 'Wirtschaftsprofile konnten nicht geladen werden.';
+    }
+    if (mode === 'evolution') {
+        if (evolutionView) evolutionView.render();
+        else $('evolutionView').textContent = 'Geschäftsmodellfamilien konnten nicht geladen werden.';
     }
 }
 
@@ -50,7 +65,9 @@ async function init() {
         $('modeModels').onclick = () => setMode('models');
         $('modeDecades').onclick = () => setMode('decades');
         $('modeImpact').onclick = () => setMode('impact');
+        $('modeEvolution').onclick = () => setMode('evolution');
         const impact = load('data/impact.json').catch(() => null);
+        const evolution = load('data/evolution.json').catch(() => null);
         [catalog, decades] = await Promise.all([load('data/index.json'), load('data/decades.json')]);
         const years = [1888,1900,1920,1940,1960,1980,2000,2020,2030];
         $('ticks').innerHTML = years.map(y => `<span>${y}</span>`).join('');
@@ -60,7 +77,7 @@ async function init() {
         $('industry').addEventListener('change', filterModel);
         $('model').addEventListener('change', renderModel);
         yearChanged();
-        const data = await impact;
+        const [data, historical] = await Promise.all([impact,evolution]);
         if (data) {
             impactView = AtlasImpact.create(data, {
                 element: $('impactView'),
@@ -70,10 +87,22 @@ async function init() {
                 chooseModel,
                 setMode,
                 esc, safeUrl, fmt, opt,
+                orientationView: (id,y) => evolutionView?.orientationView('industry',id,y),
             });
+            if (historical) {
+                evolutionView = AtlasEvolution.create(historical, {
+                    element: $('evolutionView'),
+                    impact: data, labels,
+                    year: () => Number($('year').value),
+                    chooseYear, chooseModel, setMode,
+                    openIndustry: impactView.openProfile,
+                    esc, safeUrl, fmt, opt,
+                });
+            }
             drawDecade();
             if (model) drawModel();
             if (mode === 'impact') impactView.render();
+            if (mode === 'evolution') evolutionView?.render();
         }
     } catch (e) {
         $('content').innerHTML = `<div class="panel empty"><h2>Datensatz nicht erreichbar</h2><p>${esc(e.message)}. Bitte die Website über GitHub Pages oder einen lokalen HTTP-Server öffnen.</p></div>`;

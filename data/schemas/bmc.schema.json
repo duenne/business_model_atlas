@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "company",
+    "title",
+    "industry",
+    "region",
+    "from",
+    "to",
+    "reference_year",
+    "status",
+    "intro",
+    "scope",
+    "sources",
+    "blocks",
+    "highlights"
+  ],
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "source.schema.json"
+      }
+    },
+    "blocks": {
+      "type": "object",
+      "required": [
+        "partners",
+        "activities",
+        "resources",
+        "value",
+        "relationships",
+        "channels",
+        "customers",
+        "costs",
+        "revenues"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        ".*": {
+          "type": "object",
+          "required": [
+            "summary",
+            "detail",
+            "status",
+            "source_ids",
+            "metrics",
+            "evidence_ids"
+          ]
+        }
+      }
+    },
+    "unit_economics": {
+      "$ref": "unit-economics.schema.json"
+    }
+  }
+}

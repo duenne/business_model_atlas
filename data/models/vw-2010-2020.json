@@ -1,0 +1,405 @@
+{
+  "id": "vw-2010-2020",
+  "company": "Volkswagen",
+  "title": "Industrielle Automobilproduktion",
+  "industry": "Automobilindustrie",
+  "region": "Deutschland / global",
+  "from": 2010,
+  "to": 2020,
+  "reference_year": 2019,
+  "status": "Teilweise erschlossen",
+  "intro": "Kapitalintensive Serienfertigung auf gemeinsamen Fahrzeugarchitekturen, kombiniert mit einem breiten Markenportfolio und Vertriebs- und Servicenetz.",
+  "scope": "Analytische Rekonstruktion des Geschäftsmodells der Marke Volkswagen Pkw; ergänzende Finanzkennzahlen des Konzerns und des Konzernbereichs Automobile sind ausdrücklich als solche markiert. 2019 dient als Referenzjahr, nicht als Durchschnitt der gesamten Periode.",
+  "sources": [
+    {
+      "id": "vw19",
+      "title": "Volkswagen Konzern – Geschäftsbericht 2019: Wesentliche Zahlen",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/weitere-informationen/wesentliche-zahlen.html",
+      "type": "Primärquelle"
+    },
+    {
+      "id": "vwbrand",
+      "title": "Volkswagen Pkw – Geschäftsbericht 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernbereiche/volkswagen-pkw.html",
+      "type": "Primärquelle"
+    },
+    {
+      "id": "vwcost",
+      "title": "Gewinn- und Verlustrechnung 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernabschluss/gewinn-und-verlustrechnung.html",
+      "type": "Primärquelle"
+    },
+    {
+      "id": "vwrnd",
+      "title": "Forschung und Entwicklung – F&E-Kennzahlen 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/nachhaltige-wertsteigerung/forschung-und-entwicklung/f-e-kennzahlen.html",
+      "type": "Primärquelle"
+    },
+    {
+      "id": "vwstructure",
+      "title": "Structure and Business Activities 2019",
+      "url": "https://annualreport2019.volkswagenag.com/group-management-report/structure-and-business-activities.html",
+      "type": "Primärquelle"
+    },
+    {
+      "id": "vwrev",
+      "title": "Umsatzerlöse nach Aktivitäten 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/anhang/erlaeuterungen-guv/umsatzerloese.html",
+      "type": "Primärquelle"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Zulieferer",
+        "Vertriebspartner",
+        "Konzerngesellschaften"
+      ],
+      "detail": "Arbeitsteilung mit Komponentenlieferanten und konzerninternen Einheiten. Die konkreten Lieferantenverträge und Einkaufspreise sind nicht erfasst.",
+      "source_ids": [
+        "vwstructure"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "activities": {
+      "summary": [
+        "Fahrzeugentwicklung",
+        "Serienfertigung",
+        "Qualität und Logistik"
+      ],
+      "detail": "Entwicklung, Beschaffung, Produktion und Vermarktung. Der modulare E-Antriebs-Baukasten MEB markiert 2019 eine neue Entwicklungsrichtung.",
+      "source_ids": [
+        "vwbrand",
+        "vwrnd"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "resources": {
+      "summary": [
+        "Werke und Anlagen",
+        "Plattformen und Patente",
+        "Fachkräfte, Marke"
+      ],
+      "detail": "Sachanlagen, industrielle Kompetenzen und Entwicklungsleistung schaffen die Grundlage für skalierbare Fertigung.",
+      "source_ids": [
+        "vwstructure",
+        "vwrnd"
+      ],
+      "metrics": [
+        {
+          "label": "Forschungs- und Entwicklungskosten",
+          "value": 14.306,
+          "unit": "Mrd. EUR",
+          "year": 2019,
+          "scope": "Konzernbereich Automobile",
+          "source_id": "vwrnd",
+          "status": "documented",
+          "evidence_id": "e1"
+        }
+      ],
+      "status": "reconstruction",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    "value": {
+      "summary": [
+        "Mobilität für breite Märkte",
+        "Modellvielfalt",
+        "Qualität und Service"
+      ],
+      "detail": "Fahrzeugangebote für unterschiedliche Nutzungszwecke und Preissegmente; Ende der Periode Übergang zu elektrischen Antrieben.",
+      "source_ids": [
+        "vwbrand"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "relationships": {
+      "summary": [
+        "Beratung und Kauf",
+        "Wartung und Service",
+        "Markenbindung"
+      ],
+      "detail": "Analytische Einordnung von Beratung, wiederkehrendem Service und langfristiger Kundenbindung. Konkrete Bindungsquoten fehlen.",
+      "source_ids": [
+        "vwstructure"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "channels": {
+      "summary": [
+        "Händlernetz",
+        "Import und Vertrieb",
+        "Servicebetriebe"
+      ],
+      "detail": "Mehrstufige Distribution über Vertriebsgesellschaften und Händler; quantitative Kanalanteile sind offen.",
+      "source_ids": [
+        "vwstructure"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "customers": {
+      "summary": [
+        "Privatkunden",
+        "Gewerbe und Flotten",
+        "Unterschiedliche Regionen"
+      ],
+      "detail": "Segmentierung nach Nutzung und Kaufkraft; eine Aufteilung der Marke nach Privat- und Flottenkunden ist nicht erhoben.",
+      "source_ids": [
+        "vwbrand"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "costs": {
+      "summary": [
+        "Material und Zukaufteile",
+        "Personal und Fertigung",
+        "Werke, Entwicklung, Vertrieb"
+      ],
+      "detail": "Die veröffentlichten Konzernkosten sind keine Stückkosten der Marke Volkswagen Pkw. Eine belastbare Aufteilung nach fixen und variablen Kosten erfordert zusätzliche Kostenrechnungsdaten. Das Szenario unten ist frei gewählt und stellt keine VW-Istkosten dar.",
+      "source_ids": [
+        "vwcost",
+        "vwrnd"
+      ],
+      "metrics": [
+        {
+          "label": "Kosten der Umsatzerlöse",
+          "value": 203.49,
+          "unit": "Mrd. EUR",
+          "year": 2019,
+          "scope": "Volkswagen Konzern; positiver Aufwandsbetrag",
+          "source_id": "vwcost",
+          "status": "documented",
+          "evidence_id": "e2"
+        }
+      ],
+      "status": "reconstruction",
+      "evidence_ids": [
+        "e2"
+      ]
+    },
+    "revenues": {
+      "summary": [
+        "Verkauf von Fahrzeugen",
+        "Teile und Service",
+        "Finanzdienste im Konzern"
+      ],
+      "detail": "Fahrzeug- und Teileumsätze bilden die industrielle Erlösbasis. Finanzdienstleistungen gehören zum Konzern, nicht allein zur Marke Volkswagen Pkw.",
+      "source_ids": [
+        "vwrev",
+        "vwbrand"
+      ],
+      "metrics": [
+        {
+          "label": "Umsatzerlöse",
+          "value": 88.4,
+          "unit": "Mrd. EUR",
+          "year": 2019,
+          "scope": "Marke Volkswagen Pkw",
+          "source_id": "vwbrand",
+          "status": "documented",
+          "evidence_id": "e3"
+        },
+        {
+          "label": "Umsatzerlöse",
+          "value": 252.632,
+          "unit": "Mrd. EUR",
+          "year": 2019,
+          "scope": "Volkswagen Konzern",
+          "source_id": "vw19",
+          "status": "documented",
+          "evidence_id": "e4"
+        }
+      ],
+      "status": "reconstruction",
+      "evidence_ids": [
+        "e3",
+        "e4"
+      ]
+    }
+  },
+  "highlights": [
+    {
+      "label": "Umsatz",
+      "value": 88.4,
+      "unit": "Mrd. EUR",
+      "year": 2019,
+      "scope": "Marke Volkswagen Pkw",
+      "source_id": "vwbrand",
+      "status": "documented",
+      "evidence_id": "e5"
+    },
+    {
+      "label": "Auslieferungen",
+      "value": 6.3,
+      "unit": "Mio. Fahrzeuge",
+      "year": 2019,
+      "scope": "Marke Volkswagen Pkw",
+      "source_id": "vwbrand",
+      "status": "documented",
+      "evidence_id": "e6"
+    },
+    {
+      "label": "F&E",
+      "value": 14.306,
+      "unit": "Mrd. EUR",
+      "year": 2019,
+      "scope": "Konzernbereich Automobile",
+      "source_id": "vwrnd",
+      "status": "documented",
+      "evidence_id": "e7"
+    }
+  ],
+  "scenario": {
+    "currency": "EUR",
+    "volume": 1000000,
+    "fixed": [
+      {
+        "label": "Werke, Anlagen und Abschreibungen",
+        "value": 1800000000
+      },
+      {
+        "label": "Entwicklung und Plattform",
+        "value": 1000000000
+      },
+      {
+        "label": "Fixe Verwaltung und Infrastruktur",
+        "value": 700000000
+      }
+    ],
+    "variable": [
+      {
+        "label": "Material und Zukaufteile",
+        "value": 8500
+      },
+      {
+        "label": "Variable Fertigungsarbeit",
+        "value": 1800
+      },
+      {
+        "label": "Energie und Verbrauchsmittel",
+        "value": 500
+      },
+      {
+        "label": "Logistik und sonstige variable Kosten",
+        "value": 700
+      }
+    ],
+    "note": "Fiktives Werk-/Produktprogramm, frei gewählte Beispielwerte in EUR. Keine VW-Kalkulation. Kostenverhalten gilt nur im angenommenen Kapazitätsbereich; Löhne können je nach Vertrag auch fix sein. Keine Umsatzsteuer oder Handelsspanne."
+  },
+  "research_status": "legacy_unreviewed",
+  "open_questions": [
+    "Einzelne BMC-Aussagen anhand konkreter Originalfundstellen überprüfen.",
+    "Historische Fixkosten und variable Stückkosten belastbar ermitteln; Szenarien bleiben hypothetisch."
+  ],
+  "unit_economics": {
+    "unit": "Fahrzeug",
+    "currency": "EUR",
+    "period": "Jahr",
+    "description": "Fiktives Werk-/Produktprogramm, frei gewählte Beispielwerte in EUR. Keine VW-Kalkulation. Kostenverhalten gilt nur im angenommenen Kapazitätsbereich; Löhne können je nach Vertrag auch fix sein. Keine Umsatzsteuer oder Handelsspanne.",
+    "inputs": [
+      {
+        "id": "net",
+        "label": "Nettoerlös je Fahrzeug",
+        "value": null,
+        "unit": "EUR",
+        "status": "unknown",
+        "note": "Kein historischer Istwert hinterlegt."
+      },
+      {
+        "id": "quantity",
+        "label": "Produktions- und Absatzmenge pro Jahr",
+        "value": 1000000,
+        "unit": "Fahrzeuge",
+        "status": "scenario",
+        "note": "Gleichsetzung von Produktion und Absatz im Szenario."
+      },
+      {
+        "id": "fixed0",
+        "label": "Werke, Anlagen und Abschreibungen / Jahr",
+        "value": 1800000000,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      },
+      {
+        "id": "fixed1",
+        "label": "Entwicklung und Plattform / Jahr",
+        "value": 1000000000,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      },
+      {
+        "id": "fixed2",
+        "label": "Fixe Verwaltung und Infrastruktur / Jahr",
+        "value": 700000000,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      },
+      {
+        "id": "variable0",
+        "label": "Material und Zukaufteile / Fahrzeug",
+        "value": 8500,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      },
+      {
+        "id": "variable1",
+        "label": "Variable Fertigungsarbeit / Fahrzeug",
+        "value": 1800,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      },
+      {
+        "id": "variable2",
+        "label": "Energie und Verbrauchsmittel / Fahrzeug",
+        "value": 500,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      },
+      {
+        "id": "variable3",
+        "label": "Logistik und sonstige variable Kosten / Fahrzeug",
+        "value": 700,
+        "unit": "EUR",
+        "status": "scenario",
+        "note": "Übernommene fiktive VW-Beispielrechnung, keine Istkosten."
+      }
+    ],
+    "formulas": {
+      "revenue": "net",
+      "variable": [
+        "add",
+        "variable0",
+        "variable1",
+        "variable2",
+        "variable3"
+      ],
+      "quantity": "quantity",
+      "fixed": [
+        "add",
+        "fixed0",
+        "fixed1",
+        "fixed2"
+      ]
+    },
+    "extra": []
+  }
+}

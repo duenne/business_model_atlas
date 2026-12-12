@@ -1,0 +1,373 @@
+{
+  "id": "kodak-1888-1910",
+  "company": "Kodak",
+  "title": "Kamera und wiederkehrender Filmverkauf",
+  "industry": "Fotografie",
+  "region": "USA",
+  "from": 1888,
+  "to": 1910,
+  "reference_year": 1900,
+  "status": "Quellenbasierter Entwurf",
+  "intro": "Einfache Kameras erschließen einen Massenmarkt; Verbrauchsmaterial und Entwicklung erzeugen Folgegeschäft.",
+  "scope": "Retrospektive BMC für die frühe Amateurfotografie. Preise nominale USD, keine Margenangaben.",
+  "sources": [
+    {
+      "id": "kodak",
+      "title": "Kodak – Milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "type": "Unternehmenshistorie"
+    },
+    {
+      "id": "si",
+      "title": "Smithsonian – Original Kodak Camera",
+      "url": "https://www.si.edu/object/original-kodak-camera-serial-no-2443%3Anmah_760247",
+      "type": "Museumsobjekt und Dokumentation"
+    },
+    {
+      "id": "bhr",
+      "title": "Vinokurova & Kapoor (2025): The Problem of Sustaining a Successful Enterprise",
+      "url": "https://www.cambridge.org/core/journals/business-history-review/article/problem-of-sustaining-a-successful-enterprise-kodaks-multiple-takes-at-strategic-renewal-that-culminated-in-failure/BE8CCCEC173E0D91B1E7F0BBE2BF2744",
+      "type": "Begutachteter Forschungsartikel"
+    },
+    {
+      "id": "archive",
+      "title": "Toronto Metropolitan University – Cameras for the Masses",
+      "url": "https://library.torontomu.ca/asc/2011/02/feature-of-the-week-cameras-for-the-masses-kodak-the-snapshot/",
+      "type": "Universitätsarchiv"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Lieferanten- und Händlerverträge sind nicht erfasst.",
+      "evidence_ids": [],
+      "source_ids": [],
+      "metrics": [],
+      "status": "unknown"
+    },
+    "activities": {
+      "summary": [
+        "Kamera- und Filmherstellung",
+        "Entwicklung"
+      ],
+      "detail": "Die Kamera schafft Nachfrage nach Film; Entwicklung als ergänzende Tätigkeit.",
+      "evidence_ids": [
+        "e4",
+        "e5"
+      ],
+      "source_ids": [
+        "bhr",
+        "archive"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "resources": {
+      "summary": [
+        "Filmtechnologie",
+        "Kompatibles Kamerasystem"
+      ],
+      "detail": "Das Zusammenspiel von Kamera und Film trägt den Wiederkaufmechanismus.",
+      "evidence_ids": [
+        "e4"
+      ],
+      "source_ids": [
+        "bhr"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "value": {
+      "summary": [
+        "Einfache, preisgünstige Fotografie"
+      ],
+      "detail": "Sinkende Einstiegspreise erleichtern Zugang.",
+      "evidence_ids": [
+        "e1",
+        "e3"
+      ],
+      "source_ids": [
+        "kodak",
+        "si"
+      ],
+      "metrics": [
+        {
+          "label": "Brownie-Kamera",
+          "value": 1,
+          "unit": "USD",
+          "year": 1900,
+          "scope": "Brownie; USA",
+          "source_id": "kodak",
+          "status": "documented",
+          "evidence_id": "e1"
+        },
+        {
+          "label": "Originalkamera",
+          "value": 25,
+          "unit": "USD",
+          "year": 1888,
+          "scope": "Original Kodak; USA",
+          "source_id": "si",
+          "status": "documented",
+          "evidence_id": "e3"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "relationships": {
+      "summary": [
+        "Wiederkauf von Film",
+        "Entwicklungsservice"
+      ],
+      "detail": "Kompatibles Verbrauchsmaterial unterstützt Folgekäufe; Rücksendeservice beim ursprünglichen Modell.",
+      "evidence_ids": [
+        "e4",
+        "e5"
+      ],
+      "source_ids": [
+        "bhr",
+        "archive"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "channels": {
+      "summary": [
+        "Postversand für Entwicklung"
+      ],
+      "detail": "Für die Originalkamera dokumentiert; Brownie-Vertriebsstruktur separat prüfen.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "archive"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "customers": {
+      "summary": [
+        "Amateurfotografen",
+        "Breite Käuferschichten"
+      ],
+      "detail": "Die günstigere Kamera erweitert den potenziellen Markt.",
+      "evidence_ids": [
+        "e1",
+        "e4"
+      ],
+      "source_ids": [
+        "kodak",
+        "bhr"
+      ],
+      "metrics": [
+        {
+          "label": "Brownie-Kamera",
+          "value": 1,
+          "unit": "USD",
+          "year": 1900,
+          "scope": "Brownie; USA",
+          "source_id": "kodak",
+          "status": "documented",
+          "evidence_id": "e1"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "costs": {
+      "summary": [
+        "Kamera, Film, Entwicklung"
+      ],
+      "detail": "Herstellung und Service als Kostenbereiche; Fixkosten, Materialeinsatz und Margen nicht beziffert.",
+      "evidence_ids": [
+        "e4",
+        "e5"
+      ],
+      "source_ids": [
+        "bhr",
+        "archive"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "revenues": {
+      "summary": [
+        "Kameraverkauf",
+        "Filmverkauf"
+      ],
+      "detail": "Dokumentierte Produktpreise; keine Aussage über Herstellkosten oder Nettoumsatz des Herstellers.",
+      "evidence_ids": [
+        "e1",
+        "e2"
+      ],
+      "source_ids": [
+        "kodak"
+      ],
+      "metrics": [
+        {
+          "label": "Brownie-Kamera",
+          "value": 1,
+          "unit": "USD",
+          "year": 1900,
+          "scope": "Brownie; USA",
+          "source_id": "kodak",
+          "status": "documented",
+          "evidence_id": "e1"
+        },
+        {
+          "label": "Filmrolle",
+          "value": 0.15,
+          "unit": "USD",
+          "year": 1900,
+          "scope": "Brownie-Film; USA",
+          "source_id": "kodak",
+          "status": "documented",
+          "evidence_id": "e2"
+        }
+      ],
+      "status": "reconstruction"
+    }
+  },
+  "highlights": [
+    {
+      "label": "Brownie-Kamera",
+      "value": 1,
+      "unit": "USD",
+      "year": 1900,
+      "scope": "Brownie; USA",
+      "source_id": "kodak",
+      "status": "documented",
+      "evidence_id": "e1"
+    },
+    {
+      "label": "Filmrolle",
+      "value": 0.15,
+      "unit": "USD",
+      "year": 1900,
+      "scope": "Brownie-Film; USA",
+      "source_id": "kodak",
+      "status": "documented",
+      "evidence_id": "e2"
+    },
+    {
+      "label": "Originalkamera",
+      "value": 25,
+      "unit": "USD",
+      "year": 1888,
+      "scope": "Original Kodak; USA",
+      "source_id": "si",
+      "status": "documented",
+      "evidence_id": "e3"
+    }
+  ],
+  "research_status": "source_based_draft",
+  "open_questions": [
+    "Zeitgenössische Kodak-Kataloge, Preislisten und Geschäftsberichte erschließen.",
+    "Händlermargen, Wiederkaufrate und Filmherstellkosten bestimmen."
+  ],
+  "unit_economics": {
+    "unit": "Kamerakunde",
+    "currency": "USD",
+    "period": "Kundenkohorte (1 Jahr)",
+    "description": "Illustrative Erlöse aus Kamera und Filmrollen im ersten Kundenjahr. Historische Verkaufspreise sind keine nachgewiesenen Hersteller-Nettoerlöse; Ergebnis ist ein Endkunden-Ausgabenproxy. Kosten und Händleranteile fehlen.",
+    "inputs": [
+      {
+        "id": "camera",
+        "label": "Brownie-Kamerapreis",
+        "value": 1,
+        "unit": "USD",
+        "status": "evidence",
+        "evidence_id": "e1",
+        "note": ""
+      },
+      {
+        "id": "film",
+        "label": "Preis je Filmrolle",
+        "value": 0.15,
+        "unit": "USD",
+        "status": "evidence",
+        "evidence_id": "e2",
+        "note": ""
+      },
+      {
+        "id": "rolls",
+        "label": "Filmrollen je Kunde im ersten Jahr",
+        "value": 6,
+        "unit": "Rollen",
+        "status": "scenario",
+        "note": "Frei gewählte Annahme, keine historische Verbrauchsstatistik."
+      },
+      {
+        "id": "net",
+        "label": "Anteil des Verkaufspreises, der beim Hersteller bleibt",
+        "value": null,
+        "unit": "%",
+        "status": "unknown",
+        "note": "Unbekannt; erst mit dieser Annahme ergibt sich ein modellierter Herstellererlös.",
+        "max": 100
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Kamerakunde",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": "Nicht belegt; Eingabe erzeugt ein Szenario."
+      },
+      {
+        "id": "quantity",
+        "label": "Anzahl Einheiten pro Kohorte",
+        "value": null,
+        "unit": "Einheiten",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten pro Kohorte",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      }
+    ],
+    "formulas": {
+      "revenue": [
+        "mul",
+        [
+          "add",
+          "camera",
+          [
+            "mul",
+            "film",
+            "rolls"
+          ]
+        ],
+        [
+          "div",
+          "net",
+          100
+        ]
+      ],
+      "variable": "variable",
+      "quantity": "quantity",
+      "fixed": "fixed"
+    },
+    "extra": [
+      {
+        "label": "Endkunden-Ausgaben im ersten Jahr",
+        "formula": [
+          "add",
+          "camera",
+          [
+            "mul",
+            "film",
+            "rolls"
+          ]
+        ],
+        "unit": "USD"
+      }
+    ]
+  }
+}

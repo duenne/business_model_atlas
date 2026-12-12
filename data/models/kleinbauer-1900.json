@@ -1,0 +1,385 @@
+{
+  "id": "kleinbauer-1900",
+  "company": "Kleinbäuerlicher Familienbetrieb",
+  "title": "Eigenversorgung und Überschussverkauf",
+  "industry": "Landwirtschaft",
+  "region": "Deutsches Reich; typisierter Hof",
+  "from": 1895,
+  "to": 1907,
+  "reference_year": 1900,
+  "status": "Quellenbasierter Entwurf",
+  "intro": "Familienarbeit und Boden erzeugen Nahrung für den Haushalt und marktfähige Überschüsse.",
+  "scope": "Kein realer Einzelhof. Reichsstatistik und zeitgenössische Marktberichte sind Referenzwerte; lokale Ab-Hof-Preise und Haushaltsdaten fehlen.",
+  "sources": [
+    {
+      "id": "ghdi",
+      "title": "Organisation der deutschen Landwirtschaft 1882 und 1907",
+      "url": "https://germanhistorydocs.org/de/das-wilhelminische-kaiserreich-und-der-erste-weltkrieg-1890-1918/organisation-der-deutschen-landwirtschaft-1882-und-1907",
+      "type": "Historische Statistik, ediert"
+    },
+    {
+      "id": "handbuch",
+      "title": "Die Landwirtschaft mit ihren Nebengewerben (Handbuch der Politik, 1913)",
+      "url": "https://de.wikisource.org/wiki/Die_Landwirtschaft_mit_ihren_Nebengewerben",
+      "type": "Zeitgenössisches Handbuch, Transkription"
+    },
+    {
+      "id": "gesis",
+      "title": "Getreidepreise 1791–1934, ZA8296",
+      "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+      "type": "Forschungsdatenkatalog – weiterführend"
+    },
+    {
+      "id": "jahrbuch",
+      "title": "Statistische Jahrbücher, UB Mannheim",
+      "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+      "type": "Primärquellenarchiv – weiterführend"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Mühle / Getreidehändler (Hypothese)"
+      ],
+      "detail": "Mühle oder Händler sind plausible Absatzpartner, nicht für einen konkreten Hof nachgewiesen; lokale Verträge fehlen.",
+      "evidence_ids": [
+        "e4",
+        "e5"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "activities": {
+      "summary": [
+        "Anbau, Ernte, Lagerung"
+      ],
+      "detail": "Roggenanbau als exemplarische Tätigkeit. Der Reichsertrag ist kein Hofmesswert.",
+      "evidence_ids": [
+        "e2"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [
+        {
+          "label": "Roggenertrag",
+          "value": 1.44,
+          "unit": "t/ha",
+          "year": 1900,
+          "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+          "source_id": "handbuch",
+          "status": "documented",
+          "evidence_id": "e2"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "resources": {
+      "summary": [
+        "Boden, Familienarbeit, Geräte"
+      ],
+      "detail": "Betrieb der Klasse 2–5 ha; Familienarbeit und Ausstattung sind typisierende Annahmen.",
+      "evidence_ids": [
+        "e1"
+      ],
+      "source_ids": [
+        "ghdi"
+      ],
+      "metrics": [
+        {
+          "label": "Anteil Betriebe 2–5 ha",
+          "value": 17.6,
+          "unit": "%",
+          "year": 1907,
+          "scope": "Deutsches Reich; Betriebe 2–5 ha",
+          "source_id": "ghdi",
+          "status": "documented",
+          "evidence_id": "e1"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "value": {
+      "summary": [
+        "Nahrung und Getreideüberschuss"
+      ],
+      "detail": "Eigenversorgung und verkaufbarer Überschuss als Modelllogik; keine gemessenen Haushaltsanteile.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Vertragsdauer, Kreditbeziehungen und Abnahmevereinbarungen unbekannt.",
+      "evidence_ids": [],
+      "source_ids": [],
+      "metrics": [],
+      "status": "unknown"
+    },
+    "channels": {
+      "summary": [
+        "Lokaler Absatz (Hypothese)"
+      ],
+      "detail": "Direktverkauf an Mühle oder über Händler als zu prüfende Varianten.",
+      "evidence_ids": [
+        "e4"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "customers": {
+      "summary": [
+        "Mühlen, Händler, Haushalte (Hypothese)"
+      ],
+      "detail": "Mögliche Abnehmer für Nahrungs- und Futtergetreide; kein lokaler Absatznachweis.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "costs": {
+      "summary": [
+        "Saatgut, Geräte, Boden, Arbeit"
+      ],
+      "detail": "Kostenkategorien analytisch; Eigenarbeit ist kein ausgezahlter Lohn. Keine belegten Hofkosten.",
+      "evidence_ids": [
+        "e2"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [
+        {
+          "label": "Roggenertrag",
+          "value": 1.44,
+          "unit": "t/ha",
+          "year": 1900,
+          "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+          "source_id": "handbuch",
+          "status": "documented",
+          "evidence_id": "e2"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "revenues": {
+      "summary": [
+        "Markterlöse; Eigenverbrauch separat"
+      ],
+      "detail": "Großhandelspreis als zeitnaher Proxy, nicht tatsächlicher Erzeugerpreis. Eigenverbrauch ist kein Geldumsatz.",
+      "evidence_ids": [
+        "e3",
+        "e4"
+      ],
+      "source_ids": [
+        "handbuch"
+      ],
+      "metrics": [
+        {
+          "label": "Roggen-Großhandelspreis",
+          "value": 140.7,
+          "unit": "Mark/t",
+          "year": 1901,
+          "scope": "Berlin; Großhandel, nicht Ab-Hof",
+          "source_id": "handbuch",
+          "status": "documented",
+          "evidence_id": "e3"
+        }
+      ],
+      "status": "reconstruction"
+    }
+  },
+  "highlights": [
+    {
+      "label": "Anteil Betriebe 2–5 ha",
+      "value": 17.6,
+      "unit": "%",
+      "year": 1907,
+      "scope": "Deutsches Reich; Betriebe 2–5 ha",
+      "source_id": "ghdi",
+      "status": "documented",
+      "evidence_id": "e1"
+    },
+    {
+      "label": "Roggenertrag",
+      "value": 1.44,
+      "unit": "t/ha",
+      "year": 1900,
+      "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+      "source_id": "handbuch",
+      "status": "documented",
+      "evidence_id": "e2"
+    },
+    {
+      "label": "Roggen-Großhandelspreis",
+      "value": 140.7,
+      "unit": "Mark/t",
+      "year": 1901,
+      "scope": "Berlin; Großhandel, nicht Ab-Hof",
+      "source_id": "handbuch",
+      "status": "documented",
+      "evidence_id": "e3"
+    }
+  ],
+  "research_status": "source_based_draft",
+  "open_questions": [
+    "Hofbücher mit Einnahmen und Ausgaben sowie Mühlenrechnungen finden.",
+    "Pacht, Saatgut, Viehhaltung, Eigenverbrauch, Familienarbeitszeit und Nebenerwerb erfassen.",
+    "Regionale Erzeugerpreise statt Berliner Großhandel verwenden."
+  ],
+  "calculation": {
+    "kind": "farm",
+    "note": "Teilrechnung für Roggen, kein Hofgewinn. 1,44 t/ha: Reichsdurchschnitt 1900 (e2); 140,7 Mark/t: Berliner Großhandel 1901 (e3). Fläche, Verkaufsanteil und Preisabschlag sind frei gewählte Szenarioannahmen ohne lokalen Beleg.",
+    "yield_t": 1.44,
+    "market_price": 140.7
+  },
+  "unit_economics": {
+    "unit": "Hektar Roggenfläche",
+    "currency": "Mark",
+    "period": "Jahr",
+    "description": "Teilrechnung für Roggen; kein Hofgewinn. Reichsdurchschnitt 1900 und Berliner Großhandelspreis 1901 sind keine lokalen Hofdaten. Eigenverbrauch, Familienarbeit, andere Betriebszweige und Opportunitätskosten fehlen, sofern nicht gesondert kalkuliert.",
+    "inputs": [
+      {
+        "id": "yield",
+        "label": "Roggenertrag",
+        "value": 1.44,
+        "unit": "t/ha",
+        "status": "evidence",
+        "evidence_id": "e2",
+        "note": ""
+      },
+      {
+        "id": "price",
+        "label": "Großhandelspreis Berlin",
+        "value": 140.7,
+        "unit": "Mark/t",
+        "status": "evidence",
+        "evidence_id": "e3",
+        "note": ""
+      },
+      {
+        "id": "share",
+        "label": "Verkaufte Ernte",
+        "value": 60,
+        "unit": "%",
+        "status": "scenario",
+        "note": "",
+        "max": 100
+      },
+      {
+        "id": "discount",
+        "label": "Abschlag auf Großhandelspreis",
+        "value": 15,
+        "unit": "%",
+        "status": "scenario",
+        "note": "",
+        "max": 100
+      },
+      {
+        "id": "quantity",
+        "label": "Roggenanbaufläche",
+        "value": 2,
+        "unit": "ha",
+        "status": "scenario",
+        "note": "Frei gewählte Fläche."
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Hektar Roggen",
+        "value": null,
+        "unit": "Mark",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "fixed",
+        "label": "Dem Roggenanbau zurechenbare jährliche Fixkosten",
+        "value": null,
+        "unit": "Mark",
+        "status": "unknown",
+        "note": ""
+      }
+    ],
+    "formulas": {
+      "revenue": [
+        "mul",
+        "yield",
+        [
+          "div",
+          "share",
+          100
+        ],
+        "price",
+        [
+          "sub",
+          1,
+          [
+            "div",
+            "discount",
+            100
+          ]
+        ]
+      ],
+      "variable": "variable",
+      "quantity": "quantity",
+      "fixed": "fixed"
+    },
+    "extra": [
+      {
+        "label": "Gelderlös aus Roggen pro Jahr",
+        "formula": [
+          "mul",
+          "quantity",
+          "yield",
+          [
+            "div",
+            "share",
+            100
+          ],
+          "price",
+          [
+            "sub",
+            1,
+            [
+              "div",
+              "discount",
+              100
+            ]
+          ]
+        ],
+        "unit": "Mark"
+      },
+      {
+        "label": "Verkaufte Menge pro Jahr",
+        "formula": [
+          "mul",
+          "quantity",
+          "yield",
+          [
+            "div",
+            "share",
+            100
+          ]
+        ],
+        "unit": "t"
+      }
+    ]
+  }
+}

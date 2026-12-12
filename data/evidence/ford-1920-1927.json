@@ -1,0 +1,47 @@
+{
+  "model_id": "ford-1920-1927",
+  "items": [
+    {
+      "id": "e1",
+      "source_id": "jeh",
+      "claim": "Händler: 9400 Händler",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 1923,
+      "scope": "USA; gerundet",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Händler",
+        "value": 9400,
+        "unit": "Händler"
+      }
+    },
+    {
+      "id": "e2",
+      "source_id": "ford",
+      "claim": "Model-T-Preis: 260 USD",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 1925,
+      "scope": "Historischer Verkaufspreis laut Ford",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Model-T-Preis",
+        "value": 260,
+        "unit": "USD"
+      }
+    },
+    {
+      "id": "e3",
+      "source_id": "museum",
+      "claim": "15-millionstes Model T: 1927 Jahr",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 1927,
+      "scope": "Kumulierte Fertigung bis 1927",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "15-millionstes Model T",
+        "value": 1927,
+        "unit": "Jahr"
+      }
+    }
+  ]
+}

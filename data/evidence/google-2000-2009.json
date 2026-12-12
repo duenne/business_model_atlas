@@ -1,0 +1,79 @@
+{
+  "model_id": "google-2000-2009",
+  "items": [
+    {
+      "id": "e1",
+      "source_id": "sec",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "locator": "Consolidated Statements of Operations, 2004 (in thousands)",
+      "claim": "Umsatz 3,189223 Mrd. USD.",
+      "status": "documented",
+      "metric": {
+        "label": "Umsatz",
+        "value": 3189223000,
+        "unit": "USD"
+      }
+    },
+    {
+      "id": "e2",
+      "source_id": "sec",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "locator": "Notes, revenue breakdown, Total advertising revenues",
+      "claim": "Werbeumsatz 3,143288 Mrd. USD.",
+      "status": "documented",
+      "metric": {
+        "label": "Werbeumsatz",
+        "value": 3143288000,
+        "unit": "USD"
+      }
+    },
+    {
+      "id": "e3",
+      "source_id": "sec",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "locator": "Consolidated Statements of Operations, Cost of revenues",
+      "claim": "Cost of revenues 1,457653 Mrd. USD.",
+      "status": "documented",
+      "metric": {
+        "label": "Cost of revenues",
+        "value": 1457653000,
+        "unit": "USD"
+      }
+    },
+    {
+      "id": "e4",
+      "source_id": "sec",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "locator": "MD&A, Traffic acquisition costs table",
+      "claim": "Traffic acquisition costs 1.228,7 Mio. USD.",
+      "status": "documented",
+      "metric": {
+        "label": "Traffic acquisition costs",
+        "value": 1228700000,
+        "unit": "USD"
+      }
+    },
+    {
+      "id": "e5",
+      "source_id": "sec",
+      "year": 2004,
+      "scope": "AdWords und AdSense",
+      "locator": "Item 1 Business, Google AdWords / Google AdSense",
+      "claim": "Suchbezogene Anzeigen, Auktion, Selbstbedienung und Umsatzbeteiligung externer Webseiten.",
+      "status": "documented"
+    },
+    {
+      "id": "e6",
+      "source_id": "s1",
+      "year": 2004,
+      "scope": "Google Werbeprogramm",
+      "locator": "Notes, Revenue Recognition",
+      "claim": "Werbeprogramm seit 2000; Klickgebühren als Erlösmechanismus.",
+      "status": "documented"
+    }
+  ]
+}

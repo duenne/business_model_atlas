@@ -1,0 +1,65 @@
+{
+  "model_id": "kleinbauer-1900",
+  "items": [
+    {
+      "id": "e1",
+      "source_id": "ghdi",
+      "year": 1907,
+      "scope": "Deutsches Reich; Betriebe 2–5 ha",
+      "locator": "Tabelle Betriebsgrößenklasse, Zeile 2–5 ha",
+      "claim": "17,6 % aller landwirtschaftlichen Betriebe hatten 2–5 ha.",
+      "status": "documented",
+      "metric": {
+        "label": "Anteil Betriebe 2–5 ha",
+        "value": 17.6,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "e2",
+      "source_id": "handbuch",
+      "year": 1900,
+      "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+      "locator": "IV. Der Produktionserfolg, S. 374, Ernte-Ertrag je Hektar, Spalte 1900",
+      "claim": "Roggenertrag 1,44 t/ha.",
+      "status": "documented",
+      "metric": {
+        "label": "Roggenertrag",
+        "value": 1.44,
+        "unit": "t/ha"
+      }
+    },
+    {
+      "id": "e3",
+      "source_id": "handbuch",
+      "year": 1901,
+      "scope": "Berlin; Großhandel, nicht Ab-Hof",
+      "locator": "IV. Der Produktionserfolg, S. 374–375, 1000 kg Roggen, Berlin 1901",
+      "claim": "Berliner Großhandelspreis 140,7 Mark/t.",
+      "status": "documented",
+      "metric": {
+        "label": "Roggen-Großhandelspreis",
+        "value": 140.7,
+        "unit": "Mark/t"
+      }
+    },
+    {
+      "id": "e4",
+      "source_id": "handbuch",
+      "year": 1913,
+      "scope": "Deutsches Reich; allgemeine Betrachtung",
+      "locator": "IV. Der Produktionserfolg, S. 375",
+      "claim": "Lokale Preise hängen unter anderem von Verkehrsanbindung und Marktorganisation ab.",
+      "status": "documented"
+    },
+    {
+      "id": "e5",
+      "source_id": "handbuch",
+      "year": 1913,
+      "scope": "Deutsches Reich; Durchschnitt 1893–1910",
+      "locator": "Abschnitt IV, Verbrauch nach Abzug der Aussaat und Außenhandel",
+      "claim": "Getreide dient menschlicher und tierischer Ernährung sowie gewerblicher Nutzung.",
+      "status": "documented"
+    }
+  ]
+}

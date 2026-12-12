@@ -1,0 +1,73 @@
+name: Research one business model
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Optional task ID from research/backlog.json
+        required: false
+        type: string
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: atlas-research
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.RESEARCH_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect source evidence and construct canvas
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5-mini' }}
+          TASK: ${{ inputs.task }}
+        run: python scripts/research.py --task "$TASK"
+      - name: Validate proposal and create data-only patch
+        run: |
+          python scripts/build.py
+          git add -- data/index.json data/models/ data/evidence/
+          git diff --cached --binary > "$RUNNER_TEMP/research.patch"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-patch
+          path: ${{ runner.temp }}/research.patch
+  propose:
+    needs: research
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-patch
+      - name: Open review PR (never auto-merge)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s research.patch ]; then echo 'No new model'; exit 0; fi
+          git apply --check research.patch
+          git apply research.patch
+          python scripts/validate.py
+          git add -- data/index.json data/models/ data/evidence/
+          # Fail closed if anything outside the allowed data paths was modified.
+          if git status --porcelain --untracked-files=no | grep -Ev '^M  data/index\.json$|^A  data/(models|evidence)/[a-z0-9-]+\.json$'; then exit 1; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          branch="research/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git checkout -b "$branch"
+          git commit -m 'Research: propose new source-linked business model'
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title 'Research proposal: new business model' --body 'Automated source discovery and canvas synthesis. Verify original sources, exact locators, scope and each BMC statement before merging. See agents/review.md. No automatic publication.'

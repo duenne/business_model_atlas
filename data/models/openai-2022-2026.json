@@ -1,0 +1,361 @@
+{
+  "id": "openai-2022-2026",
+  "company": "OpenAI",
+  "title": "Generative KI als Plattform und Dienst",
+  "industry": "Künstliche Intelligenz",
+  "region": "USA; globales Geschäft",
+  "from": 2022,
+  "to": 2026,
+  "reference_year": 2026,
+  "status": "Quellenbasierter Entwurf",
+  "intro": "Modelle werden über Anwendungen, Abonnements und eine nutzungsabhängige API bereitgestellt.",
+  "scope": "Stand der Finanzierungsangaben 31.03.2026. Unternehmensangaben, keine geprüften Jahresabschlüsse. Finanzierung ist weder Umsatz noch Gewinn.",
+  "sources": [
+    {
+      "id": "fund",
+      "title": "OpenAI – Accelerating the next phase of AI, 31.03.2026",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+      "type": "Primärquelle – Unternehmensmitteilung, nicht testiert"
+    },
+    {
+      "id": "price",
+      "title": "OpenAI API Pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "type": "Primärquelle – dynamische Preisliste; Abruf 12.12.2026"
+    },
+    {
+      "id": "stanford",
+      "title": "Stanford HAI – AI Index 2026, Economy",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "type": "Forschungsbericht – Branchenkontext"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Kapital- und Infrastrukturpartner"
+      ],
+      "detail": "Strategische Partner unterstützen Finanzierung und Compute-Zugang.",
+      "evidence_ids": [
+        "e5",
+        "e1"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [
+        {
+          "label": "Zugesagtes Kapital",
+          "value": 122000000000,
+          "unit": "USD",
+          "year": 2026,
+          "scope": "OpenAI; zugesagtes Kapital, 31.03.2026",
+          "source_id": "fund",
+          "status": "documented",
+          "evidence_id": "e1"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "activities": {
+      "summary": [
+        "Modellentwicklung",
+        "Training und Inferenz"
+      ],
+      "detail": "Forschung und Bereitstellung von KI-Diensten; Kosten pro Modell unbekannt.",
+      "evidence_ids": [
+        "e5",
+        "e7"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "resources": {
+      "summary": [
+        "Rechenkapazität",
+        "Modelle",
+        "Softwareplattform"
+      ],
+      "detail": "Compute und Plattform bilden zentrale Ressourcen.",
+      "evidence_ids": [
+        "e5",
+        "e7"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "value": {
+      "summary": [
+        "Generierung und Automatisierung",
+        "API-Zugang"
+      ],
+      "detail": "Anwendungen und programmatischer Zugang unterstützen Arbeitsabläufe.",
+      "evidence_ids": [
+        "e7"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "relationships": {
+      "summary": [
+        "Abonnement",
+        "Entwickler- und Unternehmenskunden"
+      ],
+      "detail": "Wiederkehrender Zugang und Integration in Kundenprozesse.",
+      "evidence_ids": [
+        "e4",
+        "e7"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [
+        {
+          "label": "Abonnenten (mehr als)",
+          "value": 50000000,
+          "unit": "Personen",
+          "year": 2026,
+          "scope": "ChatGPT; Selbstauskunft 31.03.2026",
+          "source_id": "fund",
+          "status": "documented",
+          "evidence_id": "e4"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "channels": {
+      "summary": [
+        "ChatGPT",
+        "API",
+        "Unternehmensvertrieb"
+      ],
+      "detail": "Direkte Anwendungen und Entwicklerplattform.",
+      "evidence_ids": [
+        "e7"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "customers": {
+      "summary": [
+        "Privatnutzer",
+        "Unternehmen",
+        "Entwickler"
+      ],
+      "detail": "Mehrere Nutzer- und Zahlergruppen.",
+      "evidence_ids": [
+        "e7"
+      ],
+      "source_ids": [
+        "fund"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "costs": {
+      "summary": [
+        "Training",
+        "Inferenz",
+        "Personal und Infrastruktur"
+      ],
+      "detail": "Kostenlogik rekonstruiert; tatsächliche Fixkosten, Token-Grenzkosten und Margen unbekannt. API-Verkaufspreis ist kein Kostenbeleg.",
+      "evidence_ids": [
+        "e5",
+        "e6"
+      ],
+      "source_ids": [
+        "fund",
+        "price"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "revenues": {
+      "summary": [
+        "Abonnements",
+        "Nutzungsabhängige API"
+      ],
+      "detail": "Gemeldeter Monatsumsatz ist keine Jahresabschlusszahl; Finanzierung separat.",
+      "evidence_ids": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "source_ids": [
+        "fund",
+        "price"
+      ],
+      "metrics": [
+        {
+          "label": "Gemeldeter Monatsumsatz",
+          "value": 2000000000,
+          "unit": "USD",
+          "year": 2026,
+          "scope": "OpenAI; Selbstauskunft 31.03.2026",
+          "source_id": "fund",
+          "status": "documented",
+          "evidence_id": "e3"
+        },
+        {
+          "label": "Abonnenten (mehr als)",
+          "value": 50000000,
+          "unit": "Personen",
+          "year": 2026,
+          "scope": "ChatGPT; Selbstauskunft 31.03.2026",
+          "source_id": "fund",
+          "status": "documented",
+          "evidence_id": "e4"
+        }
+      ],
+      "status": "reconstruction"
+    }
+  },
+  "highlights": [
+    {
+      "label": "Zugesagtes Kapital",
+      "value": 122000000000,
+      "unit": "USD",
+      "year": 2026,
+      "scope": "OpenAI; zugesagtes Kapital, 31.03.2026",
+      "source_id": "fund",
+      "status": "documented",
+      "evidence_id": "e1"
+    },
+    {
+      "label": "Post-Money-Bewertung",
+      "value": 852000000000,
+      "unit": "USD",
+      "year": 2026,
+      "scope": "OpenAI; Post-Money, 31.03.2026",
+      "source_id": "fund",
+      "status": "documented",
+      "evidence_id": "e2"
+    },
+    {
+      "label": "Gemeldeter Monatsumsatz",
+      "value": 2000000000,
+      "unit": "USD",
+      "year": 2026,
+      "scope": "OpenAI; Selbstauskunft 31.03.2026",
+      "source_id": "fund",
+      "status": "documented",
+      "evidence_id": "e3"
+    },
+    {
+      "label": "Abonnenten (mehr als)",
+      "value": 50000000,
+      "unit": "Personen",
+      "year": 2026,
+      "scope": "ChatGPT; Selbstauskunft 31.03.2026",
+      "source_id": "fund",
+      "status": "documented",
+      "evidence_id": "e4"
+    }
+  ],
+  "research_status": "source_based_draft",
+  "open_questions": [
+    "Testierte Umsatz-, Kosten- und Cashflowdaten recherchieren, sofern verfügbar.",
+    "Training, Inferenz und Infrastrukturverträge abgrenzen.",
+    "Finanzierungszusagen, tatsächlich eingezahltes Kapital und Bewertung unterscheiden."
+  ],
+  "unit_economics": {
+    "unit": "1 Mio. abrechenbare API-Tokens",
+    "currency": "USD",
+    "period": "Monat",
+    "description": "Hypothetisches API-Produkt mit konstantem Input-/Output-Mix. Preise, Inferenzkosten, Training und Fixkosten sind nicht als Istwerte belegt. ChatGPT-Abos, Gratisnutzung und weitere Geschäftsbereiche bleiben außen vor; Finanzierungsvolumen ist kein Erlös.",
+    "inputs": [
+      {
+        "id": "inprice",
+        "label": "Nettoerlös pro 1 Mio. Input-Tokens",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "outprice",
+        "label": "Nettoerlös pro 1 Mio. Output-Tokens",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "mix",
+        "label": "Output-Anteil der abrechenbaren Tokens",
+        "value": null,
+        "unit": "%",
+        "status": "unknown",
+        "note": "",
+        "max": 100
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je 1 Mio. abrechenbare API-Tokens",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": "Nicht belegt; Eingabe erzeugt ein Szenario."
+      },
+      {
+        "id": "quantity",
+        "label": "Anzahl Einheiten pro Monat",
+        "value": null,
+        "unit": "Einheiten",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten pro Monat",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      }
+    ],
+    "formulas": {
+      "revenue": [
+        "add",
+        [
+          "mul",
+          "inprice",
+          [
+            "sub",
+            1,
+            [
+              "div",
+              "mix",
+              100
+            ]
+          ]
+        ],
+        [
+          "mul",
+          "outprice",
+          [
+            "div",
+            "mix",
+            100
+          ]
+        ]
+      ],
+      "variable": "variable",
+      "quantity": "quantity",
+      "fixed": "fixed"
+    },
+    "extra": []
+  }
+}

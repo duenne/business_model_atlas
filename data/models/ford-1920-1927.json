@@ -1,0 +1,283 @@
+{
+  "id": "ford-1920-1927",
+  "company": "Ford",
+  "title": "Standardisierte Massenproduktion – Model T",
+  "industry": "Automobilindustrie",
+  "region": "USA",
+  "from": 1920,
+  "to": 1927,
+  "reference_year": 1925,
+  "status": "Teilweise erschlossen",
+  "intro": "Standardisiertes Fahrzeug, Fließbandfertigung und breite Distribution senken die Kosten und erschließen einen Massenmarkt.",
+  "scope": "Retrospektive BMC für das Model T in den 1920er-Jahren bis zum Produktionsende 1927. Preise sind nominale historische USD.",
+  "sources": [
+    {
+      "id": "ford",
+      "title": "Ford Motor Company – Moving Assembly Line and Five-Dollar Workday",
+      "url": "https://corporate.ford.com//articles/history/moving-assembly-line/",
+      "type": "Unternehmenshistorie"
+    },
+    {
+      "id": "museum",
+      "title": "The Henry Ford – Model T",
+      "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2015/01/28/fords-model-t",
+      "type": "Museum / Sekundärquelle"
+    },
+    {
+      "id": "jeh",
+      "title": "The Model T – Journal of Economic History",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/model-t/A783993184F1741EDC6F6A76B9D6D98D",
+      "type": "Forschung"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Zulieferer",
+        "Autohändler"
+      ],
+      "detail": "Händler und vorgelagerte Fertigungsstufen bilden das Netzwerk. Detaillierte Lieferantenbeziehungen sind noch zu erschließen.",
+      "source_ids": [
+        "jeh"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "activities": {
+      "summary": [
+        "Standardisierung",
+        "Fließbandmontage",
+        "Prozessoptimierung"
+      ],
+      "detail": "Die seit 1913 eingesetzte bewegte Montagelinie begünstigte die Serienproduktion.",
+      "source_ids": [
+        "ford"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "resources": {
+      "summary": [
+        "Fabriken und Maschinen",
+        "Montagelinien",
+        "Arbeit und Fertigungswissen"
+      ],
+      "detail": "Die industrielle Ausstattung und eine organisierte Arbeitsteilung waren zentrale Ressourcen.",
+      "source_ids": [
+        "ford"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "value": {
+      "summary": [
+        "Erschwingliches Auto",
+        "Alltagsmobilität",
+        "Standardisiertes Produkt"
+      ],
+      "detail": "Die Kombination aus niedrigem Preis und breiter Nutzbarkeit erschloss neue Käufergruppen.",
+      "source_ids": [
+        "museum",
+        "jeh"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "relationships": {
+      "summary": [
+        "Lokale Händler",
+        "Kauf und Instandhaltung"
+      ],
+      "detail": "Analytische Rekonstruktion der Kundenschnittstelle; Servicebedingungen und Bindungsdaten fehlen.",
+      "source_ids": [
+        "jeh"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "channels": {
+      "summary": [
+        "Dichtes Händlernetz",
+        "Regionale Distribution"
+      ],
+      "detail": "Die Forschung nennt rund 9.400 Ford-Händler in den USA für 1923.",
+      "source_ids": [
+        "jeh"
+      ],
+      "metrics": [
+        {
+          "label": "Händler",
+          "value": 9400,
+          "unit": "Händler",
+          "year": 1923,
+          "scope": "USA; gerundet",
+          "source_id": "jeh",
+          "status": "documented",
+          "evidence_id": "e1"
+        }
+      ],
+      "status": "reconstruction",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    "customers": {
+      "summary": [
+        "Private Haushalte",
+        "Gewerbliche Nutzer",
+        "Breiter Massenmarkt"
+      ],
+      "detail": "Das Model T wurde auch für gewerbliche und landwirtschaftliche Zwecke verwendet.",
+      "source_ids": [
+        "jeh"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "costs": {
+      "summary": [
+        "Material",
+        "Montagearbeit",
+        "Fabriken und Maschinen"
+      ],
+      "detail": "Die Fixkosten und variablen Stückkosten sind noch nicht quellenbasiert erschlossen. Ein historischer Verkaufspreis ist kein Beleg für Herstellkosten.",
+      "source_ids": [
+        "ford"
+      ],
+      "metrics": [],
+      "status": "reconstruction",
+      "evidence_ids": []
+    },
+    "revenues": {
+      "summary": [
+        "Fahrzeugverkauf",
+        "Vertrieb über Händler"
+      ],
+      "detail": "Das Unternehmen nennt für 1925 einen Model-T-Preis von 260 USD. Dies ist ein Verkaufspreis, nicht der Hersteller-Nettoerlös.",
+      "source_ids": [
+        "ford"
+      ],
+      "metrics": [
+        {
+          "label": "Model-T-Preis",
+          "value": 260,
+          "unit": "USD",
+          "year": 1925,
+          "scope": "Historischer Verkaufspreis laut Ford",
+          "source_id": "ford",
+          "status": "documented",
+          "evidence_id": "e2"
+        }
+      ],
+      "status": "reconstruction",
+      "evidence_ids": [
+        "e2"
+      ]
+    }
+  },
+  "highlights": [
+    {
+      "label": "Model-T-Preis",
+      "value": 260,
+      "unit": "USD",
+      "year": 1925,
+      "scope": "Historischer Verkaufspreis laut Ford",
+      "source_id": "ford",
+      "status": "documented",
+      "evidence_id": "e2"
+    },
+    {
+      "label": "Händler",
+      "value": 9400,
+      "unit": "Händler",
+      "year": 1923,
+      "scope": "USA; gerundet",
+      "source_id": "jeh",
+      "status": "documented",
+      "evidence_id": "e1"
+    },
+    {
+      "label": "15-millionstes Model T",
+      "value": 1927,
+      "unit": "Jahr",
+      "year": 1927,
+      "scope": "Kumulierte Fertigung bis 1927",
+      "source_id": "museum",
+      "status": "documented",
+      "evidence_id": "e3"
+    }
+  ],
+  "research_status": "legacy_unreviewed",
+  "open_questions": [
+    "Einzelne BMC-Aussagen anhand konkreter Originalfundstellen überprüfen.",
+    "Historische Fixkosten und variable Stückkosten belastbar ermitteln; Szenarien bleiben hypothetisch."
+  ],
+  "unit_economics": {
+    "unit": "Fahrzeug",
+    "currency": "USD",
+    "period": "Jahr",
+    "description": "Model T: historischer Verkaufspreis als ungeprüfter Altbeleg. Kein belegter Herstellererlös und keine belegten Stückkosten. Ergänzte Werte sind ausschließlich Szenarien.",
+    "inputs": [
+      {
+        "id": "retail",
+        "label": "Historischer Verkaufspreis Model T",
+        "value": 260,
+        "unit": "USD",
+        "status": "evidence",
+        "evidence_id": "e2",
+        "note": ""
+      },
+      {
+        "id": "net",
+        "label": "Nettoerlös des Herstellers je Fahrzeug",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Fahrzeug",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": "Nicht belegt; Eingabe erzeugt ein Szenario."
+      },
+      {
+        "id": "quantity",
+        "label": "Anzahl Einheiten pro Jahr",
+        "value": null,
+        "unit": "Einheiten",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten pro Jahr",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      }
+    ],
+    "formulas": {
+      "revenue": "net",
+      "variable": "variable",
+      "quantity": "quantity",
+      "fixed": "fixed"
+    },
+    "extra": [
+      {
+        "label": "Historischer Verkaufspreis (Altbestand)",
+        "formula": "retail",
+        "unit": "USD"
+      }
+    ]
+  }
+}

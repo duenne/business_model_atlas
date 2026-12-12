@@ -1,0 +1,132 @@
+[
+  {
+    "id": "opel-1920-1930",
+    "company": "Opel",
+    "title": "Automobilproduktion und Rationalisierung",
+    "industry": "Automobilindustrie",
+    "region": "Deutschland",
+    "from": 1920,
+    "to": 1930,
+    "reference_year": 1927
+  },
+  {
+    "id": "karstadt-1920-1930",
+    "company": "Karstadt",
+    "title": "Warenhausgeschäft",
+    "industry": "Einzelhandel",
+    "region": "Deutschland",
+    "from": 1920,
+    "to": 1930,
+    "reference_year": 1927
+  },
+  {
+    "id": "siemens-1920-1930",
+    "company": "Siemens",
+    "title": "Elektrotechnische Industrie",
+    "industry": "Elektrotechnik",
+    "region": "Deutschland",
+    "from": 1920,
+    "to": 1930,
+    "reference_year": 1927
+  },
+  {
+    "id": "basf-1920-1925",
+    "company": "BASF",
+    "title": "Industrielle Chemie",
+    "industry": "Chemieindustrie",
+    "region": "Deutschland",
+    "from": 1920,
+    "to": 1925,
+    "reference_year": 1924
+  },
+  {
+    "id": "vw-1950-1970",
+    "company": "Volkswagen",
+    "title": "Massenmotorisierung",
+    "industry": "Automobilindustrie",
+    "region": "Deutschland",
+    "from": 1950,
+    "to": 1970,
+    "reference_year": 1960
+  },
+  {
+    "id": "rail-1900",
+    "company": "Deutsche Eisenbahn",
+    "title": "Netzgebundener Verkehr",
+    "industry": "Verkehr",
+    "region": "Deutsches Reich",
+    "from": 1900,
+    "to": 1910,
+    "reference_year": 1907
+  },
+  {
+    "id": "radio-1920",
+    "company": "Rundfunk",
+    "title": "Gebühren und Werbung",
+    "industry": "Medien",
+    "region": "Deutschland",
+    "from": 1923,
+    "to": 1929,
+    "reference_year": 1927
+  },
+  {
+    "id": "aldi-1960",
+    "company": "Aldi",
+    "title": "Discount-Handel",
+    "industry": "Einzelhandel",
+    "region": "BRD",
+    "from": 1960,
+    "to": 1969,
+    "reference_year": 1965
+  },
+  {
+    "id": "container-1970",
+    "company": "Containerreederei",
+    "title": "Standardisierte Frachtlogistik",
+    "industry": "Logistik",
+    "region": "International",
+    "from": 1970,
+    "to": 1979,
+    "reference_year": 1975
+  },
+  {
+    "id": "software-1980",
+    "company": "Microsoft",
+    "title": "Softwarelizenzen",
+    "industry": "Software",
+    "region": "USA",
+    "from": 1980,
+    "to": 1989,
+    "reference_year": 1986
+  },
+  {
+    "id": "ecommerce-1990",
+    "company": "Amazon",
+    "title": "Onlinehandel",
+    "industry": "Handel",
+    "region": "USA",
+    "from": 1995,
+    "to": 1999,
+    "reference_year": 1999
+  },
+  {
+    "id": "cloud-2010",
+    "company": "AWS",
+    "title": "Nutzungsbasierte Cloud-Infrastruktur",
+    "industry": "Cloud",
+    "region": "International",
+    "from": 2010,
+    "to": 2019,
+    "reference_year": 2019
+  },
+  {
+    "id": "gpu-2020",
+    "company": "NVIDIA",
+    "title": "KI-Beschleuniger",
+    "industry": "Halbleiter",
+    "region": "International",
+    "from": 2020,
+    "to": 2026,
+    "reference_year": 2025
+  }
+]

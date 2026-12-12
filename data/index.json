@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "kodak-1888-1910",
+      "company": "Kodak",
+      "title": "Kamera und wiederkehrender Filmverkauf",
+      "industry": "Fotografie",
+      "from": 1888,
+      "to": 1910,
+      "path": "data/models/kodak-1888-1910.json"
+    },
+    {
+      "id": "kleinbauer-1900",
+      "company": "Kleinbäuerlicher Familienbetrieb",
+      "title": "Eigenversorgung und Überschussverkauf",
+      "industry": "Landwirtschaft",
+      "from": 1895,
+      "to": 1907,
+      "path": "data/models/kleinbauer-1900.json"
+    },
+    {
+      "id": "ford-1920-1927",
+      "company": "Ford",
+      "title": "Standardisierte Massenproduktion – Model T",
+      "industry": "Automobilindustrie",
+      "from": 1920,
+      "to": 1927,
+      "path": "data/models/ford-1920-1927.json"
+    },
+    {
+      "id": "google-2000-2009",
+      "company": "Google",
+      "title": "Suchmaschine und Werbeauktion",
+      "industry": "Internet und Werbung",
+      "from": 2000,
+      "to": 2009,
+      "path": "data/models/google-2000-2009.json"
+    },
+    {
+      "id": "vw-2010-2020",
+      "company": "Volkswagen",
+      "title": "Industrielle Automobilproduktion",
+      "industry": "Automobilindustrie",
+      "from": 2010,
+      "to": 2020,
+      "path": "data/models/vw-2010-2020.json"
+    },
+    {
+      "id": "openai-2022-2026",
+      "company": "OpenAI",
+      "title": "Generative KI als Plattform und Dienst",
+      "industry": "Künstliche Intelligenz",
+      "from": 2022,
+      "to": 2026,
+      "path": "data/models/openai-2022-2026.json"
+    }
+  ]
+}

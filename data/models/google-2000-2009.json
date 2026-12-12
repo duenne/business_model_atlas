@@ -1,0 +1,372 @@
+{
+  "id": "google-2000-2009",
+  "company": "Google",
+  "title": "Suchmaschine und Werbeauktion",
+  "industry": "Internet und Werbung",
+  "region": "USA; globales Geschäft",
+  "from": 2000,
+  "to": 2009,
+  "reference_year": 2004,
+  "status": "Quellenbasierter Entwurf",
+  "intro": "Suchnutzer erhalten einen kostenlosen Dienst; Werbetreibende bezahlen für Reichweite und Klicks.",
+  "scope": "Google Inc., Geschäftsjahr 2004. Konzernzahlen sind keine Stückkosten je Suche.",
+  "sources": [
+    {
+      "id": "sec",
+      "title": "Google Form 10-K 2004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312505065298/d10k.htm",
+      "type": "Primärquelle – SEC-Geschäftsbericht"
+    },
+    {
+      "id": "s1",
+      "title": "Google Form S-1/A 2004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504116608/ds1a.htm",
+      "type": "Primärquelle – Börsenprospekt"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Website-Partner",
+        "Werbenetzwerk"
+      ],
+      "detail": "Externe Websites erhalten eine Erlösbeteiligung.",
+      "evidence_ids": [
+        "e5",
+        "e4"
+      ],
+      "source_ids": [
+        "sec"
+      ],
+      "metrics": [
+        {
+          "label": "Traffic acquisition costs",
+          "value": 1228700000,
+          "unit": "USD",
+          "year": 2004,
+          "scope": "Google Inc. konsolidiert",
+          "source_id": "sec",
+          "status": "documented",
+          "evidence_id": "e4"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "activities": {
+      "summary": [
+        "Suche und Anzeigenvermittlung",
+        "Auktion"
+      ],
+      "detail": "Such- und Werbetechnologie koordinieren Nutzer und Anzeigenkunden.",
+      "evidence_ids": [
+        "e5",
+        "e6"
+      ],
+      "source_ids": [
+        "sec",
+        "s1"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "resources": {
+      "summary": [
+        "Suchindex, Algorithmen",
+        "Werbeplattform"
+      ],
+      "detail": "Technische Plattform als zentrale Ressource; genaue Infrastrukturkosten fehlen.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "sec"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "value": {
+      "summary": [
+        "Kostenlose Suche",
+        "Relevante Werbung"
+      ],
+      "detail": "Nutzerzugang und zielgerichtete Werbung als zweiseitiges Wertangebot.",
+      "evidence_ids": [
+        "e5",
+        "e6"
+      ],
+      "source_ids": [
+        "sec",
+        "s1"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "relationships": {
+      "summary": [
+        "Self-Service",
+        "Betreuung großer Kunden"
+      ],
+      "detail": "Werbekunden erhalten online Kampagnensteuerung und bei Bedarf persönliche Betreuung.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "sec"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "channels": {
+      "summary": [
+        "Google-Websites",
+        "Partner-Websites"
+      ],
+      "detail": "AdWords und AdSense verbinden eigene und fremde Reichweite.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "sec"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "customers": {
+      "summary": [
+        "Suchnutzer",
+        "Werbetreibende",
+        "Web-Publisher"
+      ],
+      "detail": "Unternehmen unterschiedlicher Größen werben; Webseiten stellen Reichweite bereit.",
+      "evidence_ids": [
+        "e5"
+      ],
+      "source_ids": [
+        "sec"
+      ],
+      "metrics": [],
+      "status": "reconstruction"
+    },
+    "costs": {
+      "summary": [
+        "Traffic-Einkauf",
+        "Technik und Betrieb"
+      ],
+      "detail": "Berichtete Kosten der Umsatzerlöse und Traffic acquisition costs; letzteres ist darin enthalten, nicht zusätzlich zu summieren. Keine vollständige Fix/Variabel-Trennung.",
+      "evidence_ids": [
+        "e3",
+        "e4"
+      ],
+      "source_ids": [
+        "sec"
+      ],
+      "metrics": [
+        {
+          "label": "Cost of revenues",
+          "value": 1457653000,
+          "unit": "USD",
+          "year": 2004,
+          "scope": "Google Inc. konsolidiert",
+          "source_id": "sec",
+          "status": "documented",
+          "evidence_id": "e3"
+        },
+        {
+          "label": "Traffic acquisition costs",
+          "value": 1228700000,
+          "unit": "USD",
+          "year": 2004,
+          "scope": "Google Inc. konsolidiert",
+          "source_id": "sec",
+          "status": "documented",
+          "evidence_id": "e4"
+        }
+      ],
+      "status": "reconstruction"
+    },
+    "revenues": {
+      "summary": [
+        "Klickbasierte Werbung",
+        "Weitere Lizenzerlöse"
+      ],
+      "detail": "Werbung ist 2004 die mit Abstand wichtigste Erlösquelle.",
+      "evidence_ids": [
+        "e1",
+        "e2",
+        "e6"
+      ],
+      "source_ids": [
+        "sec",
+        "s1"
+      ],
+      "metrics": [
+        {
+          "label": "Umsatz",
+          "value": 3189223000,
+          "unit": "USD",
+          "year": 2004,
+          "scope": "Google Inc. konsolidiert",
+          "source_id": "sec",
+          "status": "documented",
+          "evidence_id": "e1"
+        },
+        {
+          "label": "Werbeumsatz",
+          "value": 3143288000,
+          "unit": "USD",
+          "year": 2004,
+          "scope": "Google Inc. konsolidiert",
+          "source_id": "sec",
+          "status": "documented",
+          "evidence_id": "e2"
+        }
+      ],
+      "status": "reconstruction"
+    }
+  },
+  "highlights": [
+    {
+      "label": "Umsatz",
+      "value": 3189223000,
+      "unit": "USD",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "source_id": "sec",
+      "status": "documented",
+      "evidence_id": "e1"
+    },
+    {
+      "label": "Werbeumsatz",
+      "value": 3143288000,
+      "unit": "USD",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "source_id": "sec",
+      "status": "documented",
+      "evidence_id": "e2"
+    },
+    {
+      "label": "Cost of revenues",
+      "value": 1457653000,
+      "unit": "USD",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "source_id": "sec",
+      "status": "documented",
+      "evidence_id": "e3"
+    },
+    {
+      "label": "Traffic acquisition costs",
+      "value": 1228700000,
+      "unit": "USD",
+      "year": 2004,
+      "scope": "Google Inc. konsolidiert",
+      "source_id": "sec",
+      "status": "documented",
+      "evidence_id": "e4"
+    }
+  ],
+  "research_status": "source_based_draft",
+  "open_questions": [
+    "Suchvolumen, Klickrate, Preis je Klick und Kosten je Suche für 2004 erheben.",
+    "Rechenzentrums-Fixkosten und variable Serving-Kosten trennen."
+  ],
+  "calculation": {
+    "kind": "ratio",
+    "numerator": 3143288000,
+    "denominator": 3189223000,
+    "label": "Werbeanteil am Umsatz",
+    "note": "Berechnung aus e2 / e1, Google Inc. 2004."
+  },
+  "unit_economics": {
+    "unit": "1.000 Suchanfragen",
+    "currency": "USD",
+    "period": "Jahr",
+    "description": "Hypothetische Suchökonomie: Klickrate, Erlös pro Anzeigenklick und zurechenbare Kosten fehlen. Konzernwerbeumsatz enthält auch Netzwerkwerbung und ist kein Suchumsatz. Die dokumentierte Werbequote dient nur als Kontext.",
+    "inputs": [
+      {
+        "id": "clicks",
+        "label": "Bezahlte Klicks je 1.000 Suchanfragen",
+        "value": null,
+        "unit": "Klicks",
+        "status": "unknown",
+        "note": "Mehrere Klicks pro Suche sind möglich."
+      },
+      {
+        "id": "cpc",
+        "label": "Nettoerlös je bezahltem Klick",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je 1.000 Suchanfragen",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": "Nicht belegt; Eingabe erzeugt ein Szenario."
+      },
+      {
+        "id": "quantity",
+        "label": "Anzahl Einheiten pro Jahr",
+        "value": null,
+        "unit": "Einheiten",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten pro Jahr",
+        "value": null,
+        "unit": "USD",
+        "status": "unknown",
+        "note": ""
+      },
+      {
+        "id": "ad",
+        "label": "Werbeumsatz Google Inc.",
+        "value": 3143288000,
+        "unit": "USD",
+        "status": "evidence",
+        "evidence_id": "e2",
+        "note": ""
+      },
+      {
+        "id": "sales",
+        "label": "Konzernumsatz Google Inc.",
+        "value": 3189223000,
+        "unit": "USD",
+        "status": "evidence",
+        "evidence_id": "e1",
+        "note": ""
+      }
+    ],
+    "formulas": {
+      "revenue": [
+        "mul",
+        "clicks",
+        "cpc"
+      ],
+      "variable": "variable",
+      "quantity": "quantity",
+      "fixed": "fixed"
+    },
+    "extra": [
+      {
+        "label": "Werbeanteil Konzernumsatz 2004",
+        "formula": [
+          "mul",
+          100,
+          [
+            "div",
+            "ad",
+            "sales"
+          ]
+        ],
+        "unit": "%"
+      }
+    ]
+  }
+}

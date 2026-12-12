@@ -1,0 +1,103 @@
+{
+  "model_id": "vw-2010-2020",
+  "items": [
+    {
+      "id": "e1",
+      "source_id": "vwrnd",
+      "claim": "Forschungs- und Entwicklungskosten: 14.306 Mrd. EUR",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Konzernbereich Automobile",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Forschungs- und Entwicklungskosten",
+        "value": 14.306,
+        "unit": "Mrd. EUR"
+      }
+    },
+    {
+      "id": "e2",
+      "source_id": "vwcost",
+      "claim": "Kosten der Umsatzerlöse: 203.49 Mrd. EUR",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Volkswagen Konzern; positiver Aufwandsbetrag",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Kosten der Umsatzerlöse",
+        "value": 203.49,
+        "unit": "Mrd. EUR"
+      }
+    },
+    {
+      "id": "e3",
+      "source_id": "vwbrand",
+      "claim": "Umsatzerlöse: 88.4 Mrd. EUR",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Marke Volkswagen Pkw",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Umsatzerlöse",
+        "value": 88.4,
+        "unit": "Mrd. EUR"
+      }
+    },
+    {
+      "id": "e4",
+      "source_id": "vw19",
+      "claim": "Umsatzerlöse: 252.632 Mrd. EUR",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Volkswagen Konzern",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Umsatzerlöse",
+        "value": 252.632,
+        "unit": "Mrd. EUR"
+      }
+    },
+    {
+      "id": "e5",
+      "source_id": "vwbrand",
+      "claim": "Umsatz: 88.4 Mrd. EUR",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Marke Volkswagen Pkw",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Umsatz",
+        "value": 88.4,
+        "unit": "Mrd. EUR"
+      }
+    },
+    {
+      "id": "e6",
+      "source_id": "vwbrand",
+      "claim": "Auslieferungen: 6.3 Mio. Fahrzeuge",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Marke Volkswagen Pkw",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "Auslieferungen",
+        "value": 6.3,
+        "unit": "Mio. Fahrzeuge"
+      }
+    },
+    {
+      "id": "e7",
+      "source_id": "vwrnd",
+      "claim": "F&E: 14.306 Mrd. EUR",
+      "locator": "Siehe verknüpfte Quellenseite; genaue Fundstelle noch zu prüfen.",
+      "year": 2019,
+      "scope": "Konzernbereich Automobile",
+      "status": "legacy_unreviewed",
+      "metric": {
+        "label": "F&E",
+        "value": 14.306,
+        "unit": "Mrd. EUR"
+      }
+    }
+  ]
+}

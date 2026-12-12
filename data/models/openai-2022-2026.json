@@ -12,22 +12,22 @@
   "scope": "Stand der Finanzierungsangaben 31.03.2026. Unternehmensangaben, keine geprüften Jahresabschlüsse. Finanzierung ist weder Umsatz noch Gewinn.",
   "sources": [
     {
-      "id": "fund",
-      "title": "OpenAI – Accelerating the next phase of AI, 31.03.2026",
-      "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-      "type": "Primärquelle – Unternehmensmitteilung, nicht testiert"
+      "$source": [
+        "src:openai-2022-2026:fund",
+        "fund"
+      ]
     },
     {
-      "id": "price",
-      "title": "OpenAI API Pricing",
-      "url": "https://developers.openai.com/api/docs/pricing",
-      "type": "Primärquelle – dynamische Preisliste; Abruf 12.12.2026"
+      "$source": [
+        "src:openai-2022-2026:price",
+        "price"
+      ]
     },
     {
-      "id": "stanford",
-      "title": "Stanford HAI – AI Index 2026, Economy",
-      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
-      "type": "Forschungsbericht – Branchenkontext"
+      "$source": [
+        "src:openai-2022-2026:stanford",
+        "stanford"
+      ]
     }
   ],
   "blocks": {
@@ -46,7 +46,9 @@
       "metrics": [
         {
           "label": "Zugesagtes Kapital",
-          "value": 122000000000,
+          "value": {
+            "$value": "obs:openai-2022-2026:e1"
+          },
           "unit": "USD",
           "year": 2026,
           "scope": "OpenAI; zugesagtes Kapital, 31.03.2026",
@@ -121,7 +123,9 @@
       "metrics": [
         {
           "label": "Abonnenten (mehr als)",
-          "value": 50000000,
+          "value": {
+            "$value": "obs:openai-2022-2026:e4"
+          },
           "unit": "Personen",
           "year": 2026,
           "scope": "ChatGPT; Selbstauskunft 31.03.2026",
@@ -200,7 +204,9 @@
       "metrics": [
         {
           "label": "Gemeldeter Monatsumsatz",
-          "value": 2000000000,
+          "value": {
+            "$value": "obs:openai-2022-2026:e3"
+          },
           "unit": "USD",
           "year": 2026,
           "scope": "OpenAI; Selbstauskunft 31.03.2026",
@@ -210,7 +216,9 @@
         },
         {
           "label": "Abonnenten (mehr als)",
-          "value": 50000000,
+          "value": {
+            "$value": "obs:openai-2022-2026:e4"
+          },
           "unit": "Personen",
           "year": 2026,
           "scope": "ChatGPT; Selbstauskunft 31.03.2026",
@@ -225,7 +233,9 @@
   "highlights": [
     {
       "label": "Zugesagtes Kapital",
-      "value": 122000000000,
+      "value": {
+        "$value": "obs:openai-2022-2026:e1"
+      },
       "unit": "USD",
       "year": 2026,
       "scope": "OpenAI; zugesagtes Kapital, 31.03.2026",
@@ -235,7 +245,9 @@
     },
     {
       "label": "Post-Money-Bewertung",
-      "value": 852000000000,
+      "value": {
+        "$value": "obs:openai-2022-2026:e2"
+      },
       "unit": "USD",
       "year": 2026,
       "scope": "OpenAI; Post-Money, 31.03.2026",
@@ -245,7 +257,9 @@
     },
     {
       "label": "Gemeldeter Monatsumsatz",
-      "value": 2000000000,
+      "value": {
+        "$value": "obs:openai-2022-2026:e3"
+      },
       "unit": "USD",
       "year": 2026,
       "scope": "OpenAI; Selbstauskunft 31.03.2026",
@@ -255,7 +269,9 @@
     },
     {
       "label": "Abonnenten (mehr als)",
-      "value": 50000000,
+      "value": {
+        "$value": "obs:openai-2022-2026:e4"
+      },
       "unit": "Personen",
       "year": 2026,
       "scope": "ChatGPT; Selbstauskunft 31.03.2026",

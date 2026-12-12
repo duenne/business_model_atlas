@@ -13,10 +13,10 @@
   "to": 2026,
   "sources": [
     {
-      "id": "vw-electric",
-      "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
-      "type": "Primärquelle",
-      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154"
+      "$source": [
+        "src:auto-elektrifizierung-2020:vw-electric",
+        "vw-electric"
+      ]
     }
   ],
   "blocks": {

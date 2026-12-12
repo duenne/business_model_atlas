@@ -14,48 +14,70 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 601000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 603000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 601000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 596000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 593000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 588000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 576000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 562000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 561000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 555000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 542000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-employment:2020",
+        {}
+      ]
     }
   },
   "import": {

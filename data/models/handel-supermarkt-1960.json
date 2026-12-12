@@ -13,10 +13,10 @@
   "to": 1969,
   "sources": [
     {
-      "id": "retail-self-service",
-      "title": "Am Beginn der Konsumgesellschaft · Einkauf",
-      "type": "Historische Forschung",
-      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184"
+      "$source": [
+        "src:handel-supermarkt-1960:retail-self-service",
+        "retail-self-service"
+      ]
     }
   ],
   "blocks": {
@@ -130,7 +130,9 @@
   "highlights": [
     {
       "label": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
-      "value": 740,
+      "value": {
+        "$value": "obs:handel-supermarkt-1960:retail-self-service-count"
+      },
       "unit": "Geschäfte",
       "year": 1957,
       "scope": "Früheres Bundesgebiet",

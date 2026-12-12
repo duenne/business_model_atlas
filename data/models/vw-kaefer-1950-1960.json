@@ -13,22 +13,23 @@
   "to": 1960,
   "sources": [
     {
-      "id": "vw-beetle-history",
-      "title": "VW Käfer, das wahre Wunder",
-      "type": "Primärquelle",
-      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356"
+      "$source": [
+        "src:vw-kaefer-1950-1960:vw-beetle-history",
+        "vw-beetle-history"
+      ]
     },
     {
-      "id": "vw-beetle-series",
-      "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
-      "type": "Primärquelle",
-      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732"
+      "$source": [
+        "src:vw-kaefer-1950-1960:vw-beetle-series",
+        "vw-beetle-series"
+      ]
     },
     {
-      "id": "vw-50s-list-prices",
-      "title": "Käfer Preisentwicklung in Deutschland",
-      "type": "Unternehmensarchiv",
-      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/download#page=30"
+      "$source": [
+        "src:vw-beetle-pricelist",
+        "vw-50s-list-prices",
+        "publisher"
+      ]
     }
   ],
   "blocks": {
@@ -142,7 +143,9 @@
   "highlights": [
     {
       "label": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
-      "value": 1000000,
+      "value": {
+        "$value": "obs:vw-kaefer-1950-1960:beetle-1955-count"
+      },
       "unit": "Fahrzeuge",
       "year": 1955,
       "scope": "Bundesrepublik Deutschland (vor 1990)",
@@ -152,7 +155,9 @@
     },
     {
       "label": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
-      "value": 100000,
+      "value": {
+        "$value": "obs:vw-kaefer-1950-1960:beetle-1950-count"
+      },
       "unit": "Fahrzeuge",
       "year": 1950,
       "scope": "Bundesrepublik Deutschland (vor 1990)",
@@ -204,7 +209,9 @@
         "label": "Listenpreis Standard-Käfer 1200 (1954)",
         "unit": "DEM",
         "status": "evidence",
-        "value": 3950,
+        "value": {
+          "$value": "obs:vw-kaefer-1950-1960:beetle-list-price-1954"
+        },
         "evidence_id": "beetle-list-price-1954",
         "note": "Herstellerliste für die Standardvariante. Unterschied zum Nettoerlös und zum Erlös je Werkstück bleibt offen."
       }

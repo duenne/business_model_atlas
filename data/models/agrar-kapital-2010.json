@@ -13,10 +13,10 @@
   "to": 2020,
   "sources": [
     {
-      "id": "farm-census",
-      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
-      "type": "Amtliche Statistik",
-      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001"
+      "$source": [
+        "src:agrar-kapital-2010:farm-census",
+        "farm-census"
+      ]
     }
   ],
   "blocks": {
@@ -118,7 +118,9 @@
   "highlights": [
     {
       "label": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
-      "value": 299134,
+      "value": {
+        "$value": "obs:agrar-kapital-2010:farm-census-2010"
+      },
       "unit": "Betriebe",
       "year": 2010,
       "scope": "Deutschland",
@@ -128,7 +130,9 @@
     },
     {
       "label": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
-      "value": 16704044,
+      "value": {
+        "$value": "obs:agrar-kapital-2010:farm-area-2010"
+      },
       "unit": "ha",
       "year": 2010,
       "scope": "Deutschland",

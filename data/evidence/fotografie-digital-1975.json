@@ -2,13 +2,7 @@
   "model_id": "fotografie-digital-1975",
   "items": [
     {
-      "id": "kodak-digital-1975",
-      "source_id": "kodak-milestones",
-      "year": 1975,
-      "scope": "USA",
-      "locator": "Chronik und Rückblick auf Steven Sassons Digitalkamera von 1975",
-      "claim": "Bei Kodak entstand 1975 eine experimentelle Digitalkamera, die ein Bild elektronisch erfasste.",
-      "status": "documented"
+      "$evidence": "ev:fotografie-digital-1975:kodak-digital-1975"
     }
   ]
 }

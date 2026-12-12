@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const {evaluate,calculate}=require('../unit.js');
-const get=id=>JSON.parse(fs.readFileSync(path.join(__dirname,'../data/models',id+'.json'),'utf8')).unit_economics;
+const get=id=>JSON.parse(fs.readFileSync(path.join(__dirname,'../dist/data/models',id+'.json'),'utf8')).unit_economics;
 const values=s=>Object.fromEntries(s.inputs.map(x=>[x.id,x.value]));
 const near=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-8,`${actual} != ${expected}`);
 assert.equal(evaluate(['add','missing',2],{}),null);

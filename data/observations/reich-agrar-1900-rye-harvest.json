@@ -1,0 +1,325 @@
+{
+  "schema_version": 7,
+  "observations": [
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1900",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1900",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1900:r1",
+          "revision_no": 1,
+          "value_decimal": "8550659",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1900"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1901",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1901",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1901:r1",
+          "revision_no": 1,
+          "value_decimal": "8162660",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1901"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1902",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1902",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1902:r1",
+          "revision_no": 1,
+          "value_decimal": "9494150",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1902"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1903",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1903",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1903:r1",
+          "revision_no": 1,
+          "value_decimal": "9904493",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1903"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1904",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1904",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1904:r1",
+          "revision_no": 1,
+          "value_decimal": "10060762",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1904"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1905",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1905",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1905:r1",
+          "revision_no": 1,
+          "value_decimal": "9606827",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1905"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1906",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1906",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1906:r1",
+          "revision_no": 1,
+          "value_decimal": "9625738",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1906"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1907",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1907",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1907:r1",
+          "revision_no": 1,
+          "value_decimal": "9757859",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1907"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1908",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1908",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1908:r1",
+          "revision_no": 1,
+          "value_decimal": "10736874",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1908"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:reich-agrar-1900-rye-harvest:1909",
+      "subject_id": "sub:industry:reich-agrar-1900",
+      "metric_id": "metric:rye_harvest",
+      "period_id": "period:1909",
+      "geography_id": "geo:de-reich",
+      "scope_id": "scope:0292cb590f8435d6cf81",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:reich-agrar-1900-rye-harvest:1909:r1",
+          "revision_no": 1,
+          "value_decimal": "11348415",
+          "unit_id": "unit:8ca5d81566f88badd698",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:reich-agrar-1900-rye-harvest:1909"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    }
+  ]
+}

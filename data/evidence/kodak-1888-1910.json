@@ -2,64 +2,19 @@
   "model_id": "kodak-1888-1910",
   "items": [
     {
-      "id": "e1",
-      "source_id": "kodak",
-      "year": 1900,
-      "scope": "Brownie; USA",
-      "locator": "Milestones, 1900",
-      "claim": "Brownie-Kamera für 1 USD.",
-      "status": "documented",
-      "metric": {
-        "label": "Brownie-Kamera",
-        "value": 1,
-        "unit": "USD"
-      }
+      "$evidence": "ev:kodak-1888-1910:e1"
     },
     {
-      "id": "e2",
-      "source_id": "kodak",
-      "year": 1900,
-      "scope": "Brownie-Film; USA",
-      "locator": "Milestones, 1900",
-      "claim": "Filmrolle für 15 Cent.",
-      "status": "documented",
-      "metric": {
-        "label": "Filmrolle",
-        "value": 0.15,
-        "unit": "USD"
-      }
+      "$evidence": "ev:kodak-1888-1910:e2"
     },
     {
-      "id": "e3",
-      "source_id": "si",
-      "year": 1888,
-      "scope": "Original Kodak; USA",
-      "locator": "Objektbeschreibung, Original Kodak Camera",
-      "claim": "Originalkamera mit Film für 25 USD.",
-      "status": "documented",
-      "metric": {
-        "label": "Originalkamera",
-        "value": 25,
-        "unit": "USD"
-      }
+      "$evidence": "ev:kodak-1888-1910:e3"
     },
     {
-      "id": "e4",
-      "source_id": "bhr",
-      "year": 1900,
-      "scope": "Frühe Amateurfotografie",
-      "locator": "Origins of the Eastman Kodak Company",
-      "claim": "Günstige Kameras förderten den Verkauf passender Verbrauchsfilme.",
-      "status": "documented"
+      "$evidence": "ev:kodak-1888-1910:e4"
     },
     {
-      "id": "e5",
-      "source_id": "archive",
-      "year": 1888,
-      "scope": "Original Kodak",
-      "locator": "Cameras for the Masses, Abschnitt zur Einführung 1888",
-      "claim": "Kunden konnten die Kamera zur Entwicklung an Kodak zurücksenden.",
-      "status": "documented"
+      "$evidence": "ev:kodak-1888-1910:e5"
     }
   ]
 }

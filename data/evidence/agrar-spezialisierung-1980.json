@@ -2,13 +2,7 @@
   "model_id": "agrar-spezialisierung-1980",
   "items": [
     {
-      "id": "farm-quotas-1984",
-      "source_id": "ec-milk-quota",
-      "year": 1984,
-      "scope": "Europäische Gemeinschaft",
-      "locator": "Einleitung, Einführung 1984 und Abgabe bei Überschreiten der Quote",
-      "claim": "Die Milchquote band die kommerzielle Milchproduktion an Mengenrechte. Überschreitungen konnten eine Abgabe auslösen.",
-      "status": "documented"
+      "$evidence": "ev:agrar-spezialisierung-1980:farm-quotas-1984"
     }
   ]
 }

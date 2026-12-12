@@ -13,16 +13,16 @@
   "to": 1989,
   "sources": [
     {
-      "id": "aldi-south-history",
-      "title": "Geschichte des Unternehmens",
-      "type": "Primärquelle",
-      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns"
+      "$source": [
+        "src:handel-discount-1980:aldi-south-history",
+        "aldi-south-history"
+      ]
     },
     {
-      "id": "lidl-history",
-      "title": "Unternehmenshistorie",
-      "type": "Primärquelle",
-      "url": "https://unternehmen.lidl.de/unser-antrieb/historie"
+      "$source": [
+        "src:handel-discount-1980:lidl-history",
+        "lidl-history"
+      ]
     }
   ],
   "blocks": {

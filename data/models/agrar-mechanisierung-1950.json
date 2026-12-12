@@ -13,10 +13,10 @@
   "to": 1960,
   "sources": [
     {
-      "id": "bmel-mechanization",
-      "title": "Grüner Bericht 1958",
-      "type": "Amtlicher Bericht",
-      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18"
+      "$source": [
+        "src:agrar-mechanisierung-1950:bmel-mechanization",
+        "bmel-mechanization"
+      ]
     }
   ],
   "blocks": {
@@ -130,7 +130,9 @@
   "highlights": [
     {
       "label": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
-      "value": 73.8,
+      "value": {
+        "$value": "obs:agrar-mechanisierung-1950:farm-tractor-power-1957"
+      },
       "unit": "PS / 100 ha",
       "year": 1957,
       "scope": "Früheres Bundesgebiet",

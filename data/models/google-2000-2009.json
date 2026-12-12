@@ -12,16 +12,16 @@
   "scope": "Google Inc., Geschäftsjahr 2004. Konzernzahlen sind keine Stückkosten je Suche.",
   "sources": [
     {
-      "id": "sec",
-      "title": "Google Form 10-K 2004",
-      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312505065298/d10k.htm",
-      "type": "Primärquelle – SEC-Geschäftsbericht"
+      "$source": [
+        "src:google-2000-2009:sec",
+        "sec"
+      ]
     },
     {
-      "id": "s1",
-      "title": "Google Form S-1/A 2004",
-      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504116608/ds1a.htm",
-      "type": "Primärquelle – Börsenprospekt"
+      "$source": [
+        "src:google-2000-2009:s1",
+        "s1"
+      ]
     }
   ],
   "blocks": {
@@ -41,7 +41,9 @@
       "metrics": [
         {
           "label": "Traffic acquisition costs",
-          "value": 1228700000,
+          "value": {
+            "$value": "obs:google-2000-2009:e4"
+          },
           "unit": "USD",
           "year": 2004,
           "scope": "Google Inc. konsolidiert",
@@ -163,7 +165,9 @@
       "metrics": [
         {
           "label": "Cost of revenues",
-          "value": 1457653000,
+          "value": {
+            "$value": "obs:google-2000-2009:e3"
+          },
           "unit": "USD",
           "year": 2004,
           "scope": "Google Inc. konsolidiert",
@@ -173,7 +177,9 @@
         },
         {
           "label": "Traffic acquisition costs",
-          "value": 1228700000,
+          "value": {
+            "$value": "obs:google-2000-2009:e4"
+          },
           "unit": "USD",
           "year": 2004,
           "scope": "Google Inc. konsolidiert",
@@ -202,7 +208,9 @@
       "metrics": [
         {
           "label": "Umsatz",
-          "value": 3189223000,
+          "value": {
+            "$value": "obs:google-2000-2009:e1"
+          },
           "unit": "USD",
           "year": 2004,
           "scope": "Google Inc. konsolidiert",
@@ -212,7 +220,9 @@
         },
         {
           "label": "Werbeumsatz",
-          "value": 3143288000,
+          "value": {
+            "$value": "obs:google-2000-2009:e2"
+          },
           "unit": "USD",
           "year": 2004,
           "scope": "Google Inc. konsolidiert",
@@ -227,7 +237,9 @@
   "highlights": [
     {
       "label": "Umsatz",
-      "value": 3189223000,
+      "value": {
+        "$value": "obs:google-2000-2009:e1"
+      },
       "unit": "USD",
       "year": 2004,
       "scope": "Google Inc. konsolidiert",
@@ -237,7 +249,9 @@
     },
     {
       "label": "Werbeumsatz",
-      "value": 3143288000,
+      "value": {
+        "$value": "obs:google-2000-2009:e2"
+      },
       "unit": "USD",
       "year": 2004,
       "scope": "Google Inc. konsolidiert",
@@ -247,7 +261,9 @@
     },
     {
       "label": "Cost of revenues",
-      "value": 1457653000,
+      "value": {
+        "$value": "obs:google-2000-2009:e3"
+      },
       "unit": "USD",
       "year": 2004,
       "scope": "Google Inc. konsolidiert",
@@ -257,7 +273,9 @@
     },
     {
       "label": "Traffic acquisition costs",
-      "value": 1228700000,
+      "value": {
+        "$value": "obs:google-2000-2009:e4"
+      },
       "unit": "USD",
       "year": 2004,
       "scope": "Google Inc. konsolidiert",
@@ -273,8 +291,12 @@
   ],
   "calculation": {
     "kind": "ratio",
-    "numerator": 3143288000,
-    "denominator": 3189223000,
+    "numerator": {
+      "$value": "obs:google-2000-2009:e2"
+    },
+    "denominator": {
+      "$value": "obs:google-2000-2009:e1"
+    },
     "label": "Werbeanteil am Umsatz",
     "note": "Berechnung aus e2 / e1, Google Inc. 2004."
   },
@@ -327,7 +349,9 @@
       {
         "id": "ad",
         "label": "Werbeumsatz Google Inc.",
-        "value": 3143288000,
+        "value": {
+          "$value": "obs:google-2000-2009:e2"
+        },
         "unit": "USD",
         "status": "evidence",
         "evidence_id": "e2",
@@ -336,7 +360,9 @@
       {
         "id": "sales",
         "label": "Konzernumsatz Google Inc.",
-        "value": 3189223000,
+        "value": {
+          "$value": "obs:google-2000-2009:e1"
+        },
         "unit": "USD",
         "status": "evidence",
         "evidence_id": "e1",

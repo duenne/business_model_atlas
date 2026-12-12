@@ -45,7 +45,7 @@ const AtlasImpact = (() => {
     }
 
     function create(data, options) {
-        const {element, models, year, chooseYear, chooseModel, setMode, esc, safeUrl, fmt, opt, orientationView} = options;
+        const {element, models, year, chooseYear, chooseModel, setMode, esc, safeUrl, fmt, opt, valuation, orientationView} = options;
         const profiles = [...data.industries, ...data.economies];
         const profileIndex = new Map(profiles.map(profile => [profile.id, profile]));
         const modelIndex = new Map(models.map(model => [model.id, model]));
@@ -161,6 +161,7 @@ const AtlasImpact = (() => {
             const value = row?.value == null ? 'Unbekannt' : format(row.value, spec.unit);
             return `<details class="impact-row"><summary><span>${esc(spec.label)}</span><strong>${value}</strong></summary>
                 ${raw ? definition(raw, row, y) : derivedEvidence(metric, row) || '<p class="scope">Für diese Abgrenzung wurde noch keine Reihe erschlossen.</p>'}
+                ${raw ? valuation?.(row, row?.value, raw.unit, y) ?? '' : ''}
                 ${row?.status && row.value != null ? `<small class="scope">${states[row.status]}</small>` : ''}
             </details>`;
         }
@@ -202,7 +203,7 @@ const AtlasImpact = (() => {
                     ['Bestand zum Ende der Dekade', s.end_stock, raw.unit],
                 ].filter(([, value]) => value != null);
                 if (!totals.length) return `<div class="ev-row"><b>${esc(metrics[raw.metric].label)}</b>
-                    <small>Stichtagswerte in ${s.years.join(', ')} · keine Hochrechnung auf die Dekade</small></div>`;
+                    <small>${s.official_volume ? 'Amtlich verkettete Jahreswerte' : 'Stichtagswerte'} in ${s.years.join(', ')} · keine Hochrechnung auf die Dekade</small></div>`;
                 return `<div class="ev-row"><b>${esc(metrics[raw.metric].label)}</b>
                     <small>${s.annual_count}/10 Jahre · ${esc(s.years.join(', '))}${status}</small>
                     ${totals.map(([label, value, unit]) => `<small>${label} · ${format(value, unit)}</small>`).join('')}
@@ -309,7 +310,7 @@ const AtlasImpact = (() => {
                 const secondName = temporal ? `${right.profile.title} · ${decadeLabel(right.decade)}` : right.profile.title;
                 const pick = (profile, raw, d, label) => {
                     const row = raw?.observations[y];
-                    if (!temporal) return {label, value: row?.value, status: row?.status, details: raw?.definition};
+                    if (!temporal) return {label, value: row?.value, status: row?.status, details: raw?.definition, row};
                     const s = profile.decades[d]?.[metric];
                     const snapshotYear = raw?.kind === 'point' && s?.annual_count === 1 ? s.years[0] : null;
                     const snapshot = snapshotYear ? raw.observations[snapshotYear].value : null;
@@ -326,7 +327,7 @@ const AtlasImpact = (() => {
                 results = `<div class="impact-compare-results">${points.map(p =>
                     `<div class="metric"><small>${esc(p.label)}</small><strong>${format(p.value, metrics[metric].unit)}</strong>
                     <small>${esc(p.details || 'Keine vergleichbare Beobachtung erschlossen.')}</small>
-                    ${p.status === 'estimated' ? '<small>Enthält Schätzwerte</small>' : ''}</div>`).join('')}</div>
+                    ${p.status === 'estimated' ? '<small>Enthält Schätzwerte</small>' : ''}${valuation?.(p.row,p.value,metrics[metric].unit,y) ?? ''}</div>`).join('')}</div>
                     ${commensurate ? chart(points, metrics[metric].unit)
                         : '<p class="notice">Eingeschränkte Vergleichbarkeit durch Gebietsstand, Erhebungskonzept, Preisbasis oder Jahresabdeckung. Die Einzelwerte stehen zur Einordnung nebeneinander.</p>'}`;
             }

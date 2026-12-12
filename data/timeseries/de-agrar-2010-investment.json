@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 8048.11,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 9840.24,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 9522.55,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 9454.78,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 9447.93,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 9292.57,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 9123.72,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 9302.35,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 9421.67,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 9838.08,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 9690.04,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-investment:2020",
+        {}
+      ]
     }
   },
   "import": {

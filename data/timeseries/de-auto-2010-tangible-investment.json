@@ -14,49 +14,72 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 10482.5,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 12502.5,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 13642.7,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 13867.1,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 13633.5,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 14328.8,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 15428.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 15666.2,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 17065.1,
-      "status": "documented",
-      "flag": "b"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2018",
+        {
+          "flag": "b"
+        }
+      ]
     },
     "2019": {
-      "value": 17218.5,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 14132.2,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-tangible-investment:2020",
+        {}
+      ]
     }
   },
   "import": {

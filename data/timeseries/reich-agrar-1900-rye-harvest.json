@@ -14,44 +14,64 @@
   "price_basis": "none",
   "observations": {
     "1900": {
-      "value": 8550659,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1900",
+        {}
+      ]
     },
     "1901": {
-      "value": 8162660,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1901",
+        {}
+      ]
     },
     "1902": {
-      "value": 9494150,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1902",
+        {}
+      ]
     },
     "1903": {
-      "value": 9904493,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1903",
+        {}
+      ]
     },
     "1904": {
-      "value": 10060762,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1904",
+        {}
+      ]
     },
     "1905": {
-      "value": 9606827,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1905",
+        {}
+      ]
     },
     "1906": {
-      "value": 9625738,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1906",
+        {}
+      ]
     },
     "1907": {
-      "value": 9757859,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1907",
+        {}
+      ]
     },
     "1908": {
-      "value": 10736874,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1908",
+        {}
+      ]
     },
     "1909": {
-      "value": 11348415,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-harvest:1909",
+        {}
+      ]
     }
   }
 }

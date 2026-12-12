@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 46743.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 49776.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 52740.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 56376.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 59814.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 63158.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 64839.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 66959.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 71124.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 73726.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 67479.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-employee-compensation:2020",
+        {}
+      ]
     }
   },
   "import": {

@@ -12,40 +12,40 @@
   "scope": "Analytische Rekonstruktion des Geschäftsmodells der Marke Volkswagen Pkw; ergänzende Finanzkennzahlen des Konzerns und des Konzernbereichs Automobile sind ausdrücklich als solche markiert. 2019 dient als Referenzjahr, nicht als Durchschnitt der gesamten Periode.",
   "sources": [
     {
-      "id": "vw19",
-      "title": "Volkswagen Konzern – Geschäftsbericht 2019: Wesentliche Zahlen",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/weitere-informationen/wesentliche-zahlen.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:vw-2010-2020:vw19",
+        "vw19"
+      ]
     },
     {
-      "id": "vwbrand",
-      "title": "Volkswagen Pkw – Geschäftsbericht 2019",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernbereiche/volkswagen-pkw.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:vw-2010-2020:vwbrand",
+        "vwbrand"
+      ]
     },
     {
-      "id": "vwcost",
-      "title": "Gewinn- und Verlustrechnung 2019",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernabschluss/gewinn-und-verlustrechnung.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:vw-2010-2020:vwcost",
+        "vwcost"
+      ]
     },
     {
-      "id": "vwrnd",
-      "title": "Forschung und Entwicklung – F&E-Kennzahlen 2019",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/nachhaltige-wertsteigerung/forschung-und-entwicklung/f-e-kennzahlen.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:vw-2010-2020:vwrnd",
+        "vwrnd"
+      ]
     },
     {
-      "id": "vwstructure",
-      "title": "Structure and Business Activities 2019",
-      "url": "https://annualreport2019.volkswagenag.com/group-management-report/structure-and-business-activities.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:vw-2010-2020:vwstructure",
+        "vwstructure"
+      ]
     },
     {
-      "id": "vwrev",
-      "title": "Umsatzerlöse nach Aktivitäten 2019",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/anhang/erlaeuterungen-guv/umsatzerloese.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:vw-2010-2020:vwrev",
+        "vwrev"
+      ]
     }
   ],
   "blocks": {
@@ -92,7 +92,9 @@
       "metrics": [
         {
           "label": "Forschungs- und Entwicklungskosten",
-          "value": 14.306,
+          "value": {
+            "$value": "obs:vw-2010-2020:e1"
+          },
           "unit": "Mrd. EUR",
           "year": 2019,
           "scope": "Konzernbereich Automobile",
@@ -176,7 +178,9 @@
       "metrics": [
         {
           "label": "Kosten der Umsatzerlöse",
-          "value": 203.49,
+          "value": {
+            "$value": "obs:vw-2010-2020:e2"
+          },
           "unit": "Mrd. EUR",
           "year": 2019,
           "scope": "Volkswagen Konzern; positiver Aufwandsbetrag",
@@ -204,7 +208,9 @@
       "metrics": [
         {
           "label": "Umsatzerlöse",
-          "value": 88.4,
+          "value": {
+            "$value": "obs:vw-2010-2020:e3"
+          },
           "unit": "Mrd. EUR",
           "year": 2019,
           "scope": "Marke Volkswagen Pkw",
@@ -214,7 +220,9 @@
         },
         {
           "label": "Umsatzerlöse",
-          "value": 252.632,
+          "value": {
+            "$value": "obs:vw-2010-2020:e4"
+          },
           "unit": "Mrd. EUR",
           "year": 2019,
           "scope": "Volkswagen Konzern",
@@ -233,7 +241,9 @@
   "highlights": [
     {
       "label": "Umsatz",
-      "value": 88.4,
+      "value": {
+        "$value": "obs:vw-2010-2020:e5"
+      },
       "unit": "Mrd. EUR",
       "year": 2019,
       "scope": "Marke Volkswagen Pkw",
@@ -243,7 +253,9 @@
     },
     {
       "label": "Auslieferungen",
-      "value": 6.3,
+      "value": {
+        "$value": "obs:vw-2010-2020:e6"
+      },
       "unit": "Mio. Fahrzeuge",
       "year": 2019,
       "scope": "Marke Volkswagen Pkw",
@@ -253,7 +265,9 @@
     },
     {
       "label": "F&E",
-      "value": 14.306,
+      "value": {
+        "$value": "obs:vw-2010-2020:e7"
+      },
       "unit": "Mrd. EUR",
       "year": 2019,
       "scope": "Konzernbereich Automobile",

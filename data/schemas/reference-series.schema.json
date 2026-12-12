@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verified reference series for valuation",
+  "type": "object",
+  "required": ["schema_version", "series"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 7},
+    "series": {"type": "array", "items": {"$ref": "#/$defs/series"}}
+  },
+  "$defs": {
+    "series": {
+      "type": "object",
+      "required": ["id", "method", "release_id", "geography_id", "definition", "source_currency_id", "target_currency_id",
+        "target_year", "index_base_year", "direction", "display_significant_digits", "geography_coverage", "frequency", "uncertainty", "values"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^ref-series:"},
+        "method": {"enum": ["legal_conversion", "market_fx", "cpi_deflation", "historical_purchasing_power", "sector_deflation", "ppp", "labor_time_equivalent"]},
+        "release_id": {"type": "string", "pattern": "^rel:"},
+        "geography_id": {"type": "string", "pattern": "^geo:"},
+        "definition": {"type": "string", "minLength": 1},
+        "source_currency_id": {"type": ["string", "null"], "pattern": "^cur:"},
+        "target_currency_id": {"type": ["string", "null"], "pattern": "^cur:"},
+        "target_year": {"type": ["integer", "null"]},
+        "index_base_year": {"type": ["integer", "null"]},
+        "direction": {"enum": ["index", "source_per_target", "target_per_source"]},
+        "display_significant_digits": {"type": "integer", "minimum": 1, "maximum": 15},
+        "geography_coverage": {"type": "object", "additionalProperties": {"type": ["string", "null"]}},
+        "frequency": {"enum": ["annual", "legal_event"]},
+        "uncertainty": {"type": ["string", "null"]},
+        "values": {"type": "array", "items": {"$ref": "#/$defs/value"}}
+      }
+    },
+    "value": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "year", "value_decimal", "locator", "quality"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^ref:"},
+        "year": {"type": "integer"},
+        "value_decimal": {"type": "string", "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"},
+        "locator": {"type": "string", "minLength": 1},
+        "quality": {"enum": ["verified", "pending"]}
+      }
+    }
+  }
+}

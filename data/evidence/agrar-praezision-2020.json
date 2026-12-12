@@ -2,41 +2,13 @@
   "model_id": "agrar-praezision-2020",
   "items": [
     {
-      "id": "farm-digital-2022",
-      "source_id": "farm-digital",
-      "year": 2022,
-      "scope": "Deutschland",
-      "locator": "PDF-S. 105, Auswertungsvergleich zu Precision Farming und Farmmanagementsystemen",
-      "claim": "Satellitennavigation war in den ausgewerteten Studien breiter verbreitet als Verfahren zur teilflächenspezifischen Bewirtschaftung.",
-      "status": "documented"
+      "$evidence": "ev:agrar-praezision-2020:farm-digital-2022"
     },
     {
-      "id": "farm-census-2020",
-      "source_id": "farm-census",
-      "year": 2020,
-      "scope": "Deutschland",
-      "locator": "GENESIS 41271-0001 · Deutschland · Landwirtschaftszählung · Zeile 2020",
-      "claim": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
-      "status": "documented",
-      "metric": {
-        "label": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
-        "value": 262776,
-        "unit": "Betriebe"
-      }
+      "$evidence": "ev:agrar-praezision-2020:farm-census-2020"
     },
     {
-      "id": "farm-area-2020",
-      "source_id": "farm-census",
-      "year": 2020,
-      "scope": "Deutschland",
-      "locator": "GENESIS 41271-0001 · Deutschland · Landwirtschaftszählung · Zeile 2020",
-      "claim": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
-      "status": "documented",
-      "metric": {
-        "label": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
-        "value": 16595024,
-        "unit": "ha"
-      }
+      "$evidence": "ev:agrar-praezision-2020:farm-area-2020"
     }
   ]
 }

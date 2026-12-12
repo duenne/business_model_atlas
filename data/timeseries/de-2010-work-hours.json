@@ -14,48 +14,70 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 58581224000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 59328001000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 59143211000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 59148407000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 59858672000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 60460401000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 60978246000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 61483908000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 61964170000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 62141255000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 59065847000.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-2010-work-hours:2020",
+        {}
+      ]
     }
   },
   "import": {

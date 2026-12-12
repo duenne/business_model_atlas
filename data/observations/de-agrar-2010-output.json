@@ -1,0 +1,357 @@
+{
+  "schema_version": 7,
+  "observations": [
+    {
+      "id": "obs:de-agrar-2010-output:2010",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2010:r1",
+          "revision_no": 1,
+          "value_decimal": "50051.85",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2010"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2011",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2011",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2011:r1",
+          "revision_no": 1,
+          "value_decimal": "57256.41",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2011"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2012",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2012:r1",
+          "revision_no": 1,
+          "value_decimal": "60023.01",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2012"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2013",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2013",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2013:r1",
+          "revision_no": 1,
+          "value_decimal": "61820.65",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2013"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2014",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2014:r1",
+          "revision_no": 1,
+          "value_decimal": "61008.32",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2014"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2015",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2015:r1",
+          "revision_no": 1,
+          "value_decimal": "54533.95",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2015"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2016",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2016:r1",
+          "revision_no": 1,
+          "value_decimal": "54163.0",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2016"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2017",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2017:r1",
+          "revision_no": 1,
+          "value_decimal": "58981.88",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2017"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2018",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2018:r1",
+          "revision_no": 1,
+          "value_decimal": "55149.04",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2018"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2019",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2019:r1",
+          "revision_no": 1,
+          "value_decimal": "60516.08",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2019"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-agrar-2010-output:2020",
+      "subject_id": "sub:industry:de-agrar-2010",
+      "metric_id": "metric:gross_output",
+      "period_id": "period:2020",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b9812cf9840443311933",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-agrar-2010-output:2020:r1",
+          "revision_no": 1,
+          "value_decimal": "58832.58",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:EUR",
+          "price_basis": "nominal",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-agrar-2010-output:2020"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    }
+  ]
+}

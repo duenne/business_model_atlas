@@ -36,7 +36,7 @@ jobs:
       - name: Validate proposal and create data-only patch
         run: |
           python scripts/build.py
-          git add -- data/index.json data/models/ data/evidence/
+          git add -- research/model-proposals/
           git diff --cached --binary > "$RUNNER_TEMP/research.patch"
       - uses: actions/upload-artifact@v4
         with:
@@ -61,9 +61,9 @@ jobs:
           git apply --check research.patch
           git apply research.patch
           python scripts/validate.py
-          git add -- data/index.json data/models/ data/evidence/
+          git add -- research/model-proposals/
           # Fail closed if anything outside the allowed data paths was modified.
-          if git status --porcelain --untracked-files=no | grep -Ev '^M  data/index\.json$|^A  data/(models|evidence)/[a-z0-9-]+\.json$'; then exit 1; fi
+          if git status --porcelain --untracked-files=no | grep -Ev '^A  research/model-proposals/[a-z0-9-]+\.json$'; then exit 1; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           branch="research/run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"

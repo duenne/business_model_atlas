@@ -13,10 +13,10 @@
   "to": 2026,
   "sources": [
     {
-      "id": "apple-iphone-original",
-      "title": "Ankündigung des ersten iPhone",
-      "type": "Primärquelle",
-      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+      "$source": [
+        "src:fotografie-smartphone-2007:apple-iphone-original",
+        "apple-iphone-original"
+      ]
     }
   ],
   "blocks": {

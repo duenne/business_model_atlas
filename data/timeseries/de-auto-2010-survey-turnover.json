@@ -14,8 +14,10 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 317054.234,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-survey-turnover:2010",
+        {}
+      ]
     }
   }
 }

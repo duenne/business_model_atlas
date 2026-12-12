@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 134073.065,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 161345.675,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 156691.302,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 165536.818,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 185037.972,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 164923.221,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 163172.482,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 167154.734,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 168016.386,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 151522.634,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 129731.111,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-domestic-export-gva:2020",
+        {}
+      ]
     }
   }
 }

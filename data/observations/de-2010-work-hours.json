@@ -1,0 +1,357 @@
+{
+  "schema_version": 7,
+  "observations": [
+    {
+      "id": "obs:de-2010-work-hours:2010",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2010:r1",
+          "revision_no": 1,
+          "value_decimal": "58581224000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2010"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2011",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2011",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2011:r1",
+          "revision_no": 1,
+          "value_decimal": "59328001000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2011"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2012",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2012:r1",
+          "revision_no": 1,
+          "value_decimal": "59143211000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2012"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2013",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2013",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2013:r1",
+          "revision_no": 1,
+          "value_decimal": "59148407000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2013"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2014",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2014:r1",
+          "revision_no": 1,
+          "value_decimal": "59858672000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2014"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2015",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2015:r1",
+          "revision_no": 1,
+          "value_decimal": "60460401000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2015"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2016",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2016:r1",
+          "revision_no": 1,
+          "value_decimal": "60978246000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2016"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2017",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2017:r1",
+          "revision_no": 1,
+          "value_decimal": "61483908000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2017"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2018",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2018:r1",
+          "revision_no": 1,
+          "value_decimal": "61964170000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2018"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2019",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2019:r1",
+          "revision_no": 1,
+          "value_decimal": "62141255000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2019"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:de-2010-work-hours:2020",
+      "subject_id": "sub:economy:de-2010",
+      "metric_id": "metric:hours_worked",
+      "period_id": "period:2020",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:9f2729ad8f33d6613d6a",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:de-2010-work-hours:2020:r1",
+          "revision_no": 1,
+          "value_decimal": "59065847000.0",
+          "unit_id": "unit:21496bb58aa02a4e3abb",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:impact:de-2010-work-hours:2020"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    }
+  ]
+}

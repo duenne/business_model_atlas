@@ -1,0 +1,233 @@
+{
+  "schema_version": 7,
+  "series": [
+    {
+      "id": "ref-series:bb-reich-mark:1",
+      "method": "historical_purchasing_power",
+      "release_id": "rel:reference:bundesbank-kaufkraft:1",
+      "geography_id": "geo:de-reich",
+      "definition": "Verbraucher-Kaufkraftäquivalent zu Preisen 2025. Für 1881–1913 stützt sich die Reihe auf Ernährungspreise.",
+      "source_currency_id": "cur:DE_MARK_1873",
+      "target_currency_id": "cur:EUR",
+      "target_year": 2025,
+      "index_base_year": null,
+      "direction": "target_per_source",
+      "display_significant_digits": 2,
+      "geography_coverage": {
+        "geo:de-reich": null,
+        "geo:berlin-empire": "Reichsweite Näherung für einen Berliner Marktpreis."
+      },
+      "frequency": "annual",
+      "uncertainty": "Historischer Ernährungswarenkorb. Der Wert misst allgemeine Kaufkraft relativ zu diesem Korb; für reale Roggenpreisentwicklung ist ein fachlicher Deflator nötig.",
+      "values": [
+        {
+          "id": "ref:bb-reich-mark:1900:1",
+          "year": 1900,
+          "value_decimal": "8.5",
+          "locator": "S. 1 · Mark · Zeile 1900",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:bb-reich-mark:1901:1",
+          "year": 1901,
+          "value_decimal": "8.3",
+          "locator": "S. 1 · Mark · Zeile 1901",
+          "quality": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ref-series:bb-dm-west:1",
+      "method": "historical_purchasing_power",
+      "release_id": "rel:reference:bundesbank-kaufkraft:1",
+      "geography_id": "geo:de-west",
+      "definition": "Verbraucher-Kaufkraftäquivalent zu Preisen 2025. Basis 1945–1961 ist der Lebenshaltungsindex für Vierpersonenhaushalte mit mittlerem Einkommen.",
+      "source_currency_id": "cur:DE_DEUTSCHE_MARK",
+      "target_currency_id": "cur:EUR",
+      "target_year": 2025,
+      "index_base_year": null,
+      "direction": "target_per_source",
+      "display_significant_digits": 3,
+      "geography_coverage": {
+        "geo:de-west": null
+      },
+      "frequency": "annual",
+      "uncertainty": "Historischer Haushaltswarenkorb. Fahrzeugqualität, Modelländerungen und tatsächliche Verkaufspreise werden dadurch nicht harmonisiert.",
+      "values": [
+        {
+          "id": "ref:bb-dm-west:1954:1",
+          "year": 1954,
+          "value_decimal": "3.12",
+          "locator": "S. 1 · D-Mark · Zeile 1954",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:bb-dm-west:1957:1",
+          "year": 1957,
+          "value_decimal": "2.93",
+          "locator": "S. 1 · D-Mark · Zeile 1957",
+          "quality": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ref-series:de-vpi-2020:1",
+      "method": "cpi_deflation",
+      "release_id": "rel:reference:destatis-vpi:1",
+      "geography_id": "geo:de-modern",
+      "definition": "Verbraucherpreisindex für Deutschland, Gesamtindex, Jahresmittel.",
+      "source_currency_id": "cur:EUR",
+      "target_currency_id": "cur:EUR",
+      "target_year": null,
+      "index_base_year": 2020,
+      "direction": "index",
+      "display_significant_digits": 4,
+      "geography_coverage": {
+        "geo:de-modern": null
+      },
+      "frequency": "annual",
+      "uncertainty": "Konsumkaufkraft nach Verbraucherwarenkorb. Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen ist kein verfügbares Haushaltseinkommen.",
+      "values": [
+        {
+          "id": "ref:de-vpi-2020:2010:1",
+          "year": 2010,
+          "value_decimal": "88.1",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2010 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2011:1",
+          "year": 2011,
+          "value_decimal": "90.0",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2011 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2012:1",
+          "year": 2012,
+          "value_decimal": "91.7",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2012 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2013:1",
+          "year": 2013,
+          "value_decimal": "93.1",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2013 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2014:1",
+          "year": 2014,
+          "value_decimal": "94.0",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2014 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2015:1",
+          "year": 2015,
+          "value_decimal": "94.5",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2015 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2016:1",
+          "year": 2016,
+          "value_decimal": "95.0",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2016 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2017:1",
+          "year": 2017,
+          "value_decimal": "96.4",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2017 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2018:1",
+          "year": 2018,
+          "value_decimal": "98.1",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2018 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2019:1",
+          "year": 2019,
+          "value_decimal": "99.5",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2019 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2020:1",
+          "year": 2020,
+          "value_decimal": "100.0",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2020 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2021:1",
+          "year": 2021,
+          "value_decimal": "103.1",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2021 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2022:1",
+          "year": 2022,
+          "value_decimal": "110.2",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2022 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2023:1",
+          "year": 2023,
+          "value_decimal": "116.7",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2023 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2024:1",
+          "year": 2024,
+          "value_decimal": "119.3",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2024 (2020 = 100)",
+          "quality": "verified"
+        },
+        {
+          "id": "ref:de-vpi-2020:2025:1",
+          "year": 2025,
+          "value_decimal": "121.9",
+          "locator": "GENESIS 61111-0001 · Deutschland · Gesamtindex · Jahresdurchschnitt 2025 (2020 = 100)",
+          "quality": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ref-series:dm-euro-fixing:1",
+      "method": "legal_conversion",
+      "release_id": "rel:reference:eur-lex-2866-98:1",
+      "geography_id": "geo:de-modern",
+      "definition": "Unwiderruflicher Kurs des Übergangs von Deutscher Mark zu Euro.",
+      "source_currency_id": "cur:DE_DEUTSCHE_MARK",
+      "target_currency_id": "cur:EUR",
+      "target_year": null,
+      "index_base_year": null,
+      "direction": "source_per_target",
+      "display_significant_digits": 6,
+      "geography_coverage": {
+        "geo:de-modern": null
+      },
+      "frequency": "legal_event",
+      "uncertainty": "Rechtsverbindlicher Wechsel im Euro-Übergang. Keine Kaufkraftangleichung und keine Rückrechnung historischer Listenpreise.",
+      "values": [
+        {
+          "id": "ref:dm-euro-fixing:1999:1",
+          "year": 1999,
+          "value_decimal": "1.95583",
+          "locator": "Art. 1 · 1 Euro = 1,95583 Deutsche Mark",
+          "quality": "verified"
+        }
+      ]
+    }
+  ]
+}

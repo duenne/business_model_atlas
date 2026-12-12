@@ -13,10 +13,10 @@
   "to": 2026,
   "sources": [
     {
-      "id": "ilford-manufacturing",
-      "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
-      "type": "Primärquelle",
-      "url": "https://www.ilfordphoto.com/about-us/"
+      "$source": [
+        "src:fotografie-filmnische-2015:ilford-manufacturing",
+        "ilford-manufacturing"
+      ]
     }
   ],
   "blocks": {

@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 7613.31,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 8050.63,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 7466.01,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 7442.31,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 7834.53,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 7055.6,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 6739.76,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 7680.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 7288.59,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 8065.25,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 7689.57,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-subsidies:2020",
+        {}
+      ]
     }
   },
   "import": {

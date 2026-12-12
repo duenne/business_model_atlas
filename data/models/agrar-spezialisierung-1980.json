@@ -13,10 +13,10 @@
   "to": 1989,
   "sources": [
     {
-      "id": "ec-milk-quota",
-      "title": "Evaluierung der EU-Milchquoten",
-      "type": "Evaluierungsbericht",
-      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3"
+      "$source": [
+        "src:agrar-spezialisierung-1980:ec-milk-quota",
+        "ec-milk-quota"
+      ]
     }
   ],
   "blocks": {

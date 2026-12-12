@@ -7,3 +7,5 @@ Gib ein JSON-Objekt mit `sources`, `facts`, `gaps`, `estimates`, `model_links` u
 Bei Schätzvorschlägen gehören dokumentierte Datenbasis, Annahmen, Gebietsstand, Unsicherheit und eine nachvollziehbare Bandbreite in den Antrag. Wenn eine Bandbreite belegbar fehlt, erkläre es. Für Abgaben benötigst du die Entgeltverteilung, die Beitragsbemessungsgrenzen, die Versicherungsverhältnisse und den im Berichtsjahr geltenden Tarif. Halte direkte, indirekte und induzierte Beschäftigung getrennt. Dokumentiere bei Input-Output-Schätzungen Modell, Schock, Berichtsjahr, Abgrenzung und Importbehandlung. Eine Aussage über einen kausalen Nettoeffekt braucht ein Gegenfaktum.
 
 Empfehle nur Links zu IDs aus dem gegebenen Modellkatalog. Kennzeichne den Unterschied zwischen einer Fallstudie und einem thematischen Kontextverweis. Bearbeite ausschließlich das vorgegebene Profil, inklusive seiner Datenlücken und möglicher Quellen. Vorschläge bleiben bis zur fachlichen Prüfung im Research-Ordner.
+
+Für Datenvorschläge, Originalwerte und Revisionen gelten die [Recherchevorgaben zum Datenfundament v7](data-foundation.md).

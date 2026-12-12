@@ -14,48 +14,70 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 2632.57422,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 2604.34591,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 2560.78168,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 2803.22649,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 2980.12938,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 3203.15212,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 5725.58717,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 6121.38831,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 5943.14852,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 6252.81958,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 6328.16822,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-emissions:2020",
+        {}
+      ]
     }
   },
   "import": {

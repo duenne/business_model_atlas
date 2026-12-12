@@ -1,0 +1,2542 @@
+{
+  "schema_version": 7,
+  "sources": [
+    {
+      "id": "src:economic-impact:eurostat-nama-10-a64",
+      "title": "Volkswirtschaftliche Gesamtrechnungen nach detaillierten Wirtschaftszweigen (nama_10_a64)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Volkswirtschaftliche Gesamtrechnungen nach detaillierten Wirtschaftszweigen (nama_10_a64)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-nama-10-a64-e",
+      "title": "Erwerbstätigkeit nach detaillierten Wirtschaftszweigen (nama_10_a64_e)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_e/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Erwerbstätigkeit nach detaillierten Wirtschaftszweigen (nama_10_a64_e)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_e/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-nama-10-gdp",
+      "title": "Bruttoinlandsprodukt und Hauptaggregate (nama_10_gdp)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Bruttoinlandsprodukt und Hauptaggregate (nama_10_gdp)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-env-ac-ainah-r2",
+      "title": "Luftemissionsrechnungen nach Wirtschaftszweig (env_ac_ainah_r2)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_ainah_r2/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Luftemissionsrechnungen nach Wirtschaftszweig (env_ac_ainah_r2)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_ainah_r2/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-env-ac-pefasu",
+      "title": "Physische Energieflussrechnungen (env_ac_pefasu)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_pefasu/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Physische Energieflussrechnungen (env_ac_pefasu)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_pefasu/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-rd-e-berdindr2",
+      "title": "Intramurale FuE-Ausgaben des Unternehmenssektors (rd_e_berdindr2)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_berdindr2/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Intramurale FuE-Ausgaben des Unternehmenssektors (rd_e_berdindr2)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_berdindr2/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-sbs-na-ind-r2",
+      "title": "Jährliche Unternehmensstatistik der Industrie (sbs_na_ind_r2)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/sbs_na_ind_r2/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Jährliche Unternehmensstatistik der Industrie (sbs_na_ind_r2)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/sbs_na_ind_r2/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-aact-eaa01",
+      "title": "Landwirtschaftliche Gesamtrechnung (aact_eaa01)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table?lang=de",
+      "publisher": "Eurostat / nationale Statistiklieferung",
+      "type": "official statistics",
+      "original": {
+        "title": "Landwirtschaftliche Gesamtrechnung (aact_eaa01)",
+        "publisher": "Eurostat / nationale Statistiklieferung",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:destatis-auto",
+      "title": "GENESIS 42111-0003 · Jahresergebnisse der Industriebetriebe",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/421%2A/table/42111-0003",
+      "publisher": "Statistisches Bundesamt",
+      "type": "official statistics",
+      "original": {
+        "title": "GENESIS 42111-0003 · Jahresergebnisse der Industriebetriebe",
+        "publisher": "Statistisches Bundesamt",
+        "url": "https://genesis.destatis.de/datenbank/online/statistic/421%2A/table/42111-0003",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:destatis-vgr",
+      "title": "GENESIS 81000 · Volkswirtschaftliche Gesamtrechnungen des Bundes",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/81000/details",
+      "publisher": "Statistisches Bundesamt",
+      "type": "official statistics",
+      "original": {
+        "title": "GENESIS 81000 · Volkswirtschaftliche Gesamtrechnungen des Bundes",
+        "publisher": "Statistisches Bundesamt",
+        "url": "https://genesis.destatis.de/datenbank/online/statistic/81000/details",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:destatis-io",
+      "title": "Input-Output-Rechnungen",
+      "url": "https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/input-output-accounts.html",
+      "publisher": "Statistisches Bundesamt",
+      "type": "official statistics",
+      "original": {
+        "title": "Input-Output-Rechnungen",
+        "publisher": "Statistisches Bundesamt",
+        "url": "https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/input-output-accounts.html",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:ba-employment",
+      "title": "Beschäftigte nach Wirtschaftszweigen",
+      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Beschaeftigte/Beschaeftigte-Nav.html",
+      "publisher": "Bundesagentur für Arbeit",
+      "type": "official statistics",
+      "original": {
+        "title": "Beschäftigte nach Wirtschaftszweigen",
+        "publisher": "Bundesagentur für Arbeit",
+        "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Beschaeftigte/Beschaeftigte-Nav.html",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:ba-wage",
+      "title": "Sozialversicherungspflichtige Bruttoarbeitsentgelte",
+      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Entgelt/Entgelt-Nav.html",
+      "publisher": "Bundesagentur für Arbeit",
+      "type": "official statistics",
+      "original": {
+        "title": "Sozialversicherungspflichtige Bruttoarbeitsentgelte",
+        "publisher": "Bundesagentur für Arbeit",
+        "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Entgelt/Entgelt-Nav.html",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:bmf-tax",
+      "title": "Historische kassenmäßige Steuereinnahmen",
+      "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/entwicklung-der-steuereinnahmen.html",
+      "publisher": "Bundesministerium der Finanzen",
+      "type": "official statistics",
+      "original": {
+        "title": "Historische kassenmäßige Steuereinnahmen",
+        "publisher": "Bundesministerium der Finanzen",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/entwicklung-der-steuereinnahmen.html",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:drv-pension",
+      "title": "Historische Beitragsbemessungsgrenzen der Rentenversicherung",
+      "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgz.html",
+      "publisher": "Deutsche Rentenversicherung",
+      "type": "official statistics",
+      "original": {
+        "title": "Historische Beitragsbemessungsgrenzen der Rentenversicherung",
+        "publisher": "Deutsche Rentenversicherung",
+        "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgz.html",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:drv-health",
+      "title": "Historische Beitragsbemessungsgrenzen der Kranken- und Pflegeversicherung",
+      "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgzkvpv.html",
+      "publisher": "Deutsche Rentenversicherung",
+      "type": "official statistics",
+      "original": {
+        "title": "Historische Beitragsbemessungsgrenzen der Kranken- und Pflegeversicherung",
+        "publisher": "Deutsche Rentenversicherung",
+        "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgzkvpv.html",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:eu-klems",
+      "title": "EUKLEMS & INTANProd, Ausgabe 2025",
+      "url": "https://euklems-intanprod-llee.luiss.it/",
+      "publisher": "Luiss Lab of European Economics",
+      "type": "official statistics",
+      "original": {
+        "title": "EUKLEMS & INTANProd, Ausgabe 2025",
+        "publisher": "Luiss Lab of European Economics",
+        "url": "https://euklems-intanprod-llee.luiss.it/",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:oecd-tiva",
+      "title": "TiVA 2025 · Principal Indicators, levels",
+      "url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.PIE&df%5Bid%5D=DSD_TIVA_MAINLV%40DF_MAINLV&df%5Bvs%5D=1.1&dq=EXGR%2BEXGR_DVA%2BIMGR.DEU.C29.W..A&pd=2010%2C2020",
+      "publisher": "OECD",
+      "type": "official statistics",
+      "original": {
+        "title": "TiVA 2025 · Principal Indicators, levels",
+        "publisher": "OECD",
+        "url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.PIE&df%5Bid%5D=DSD_TIVA_MAINLV%40DF_MAINLV&df%5Bvs%5D=1.1&dq=EXGR%2BEXGR_DVA%2BIMGR.DEU.C29.W..A&pd=2010%2C2020",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:bmel-lgr",
+      "title": "Landwirtschaftliche Gesamtrechnung",
+      "url": "https://www.bmel-statistik.de/landwirtschaft/landwirtschaftliche-gesamtrechnung/landwirtschaftliche-gesamtrechnung-in-der-eu",
+      "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "type": "official statistics",
+      "original": {
+        "title": "Landwirtschaftliche Gesamtrechnung",
+        "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+        "url": "https://www.bmel-statistik.de/landwirtschaft/landwirtschaftliche-gesamtrechnung/landwirtschaftliche-gesamtrechnung-in-der-eu",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:zew-ikt-2022",
+      "title": "IKT-Branchenbild 2022",
+      "url": "https://www.zew.de/fileadmin/FTP/gutachten/IKTMonitoring/IKT-Branchenbild2022.pdf",
+      "publisher": "BMWK / ZEW Mannheim",
+      "type": "research report",
+      "original": {
+        "title": "IKT-Branchenbild 2022",
+        "publisher": "BMWK / ZEW Mannheim",
+        "url": "https://www.zew.de/fileadmin/FTP/gutachten/IKTMonitoring/IKT-Branchenbild2022.pdf",
+        "type": "research report"
+      }
+    },
+    {
+      "id": "src:economic-impact:reich-jahrbuch-1911",
+      "title": "Statistisches Jahrbuch für das Deutsche Reich, Jahrgang 1911",
+      "url": "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1911/514401303_1911.pdf",
+      "publisher": "Kaiserliches Statistisches Amt · Universitätsbibliothek Mannheim",
+      "type": "historical official statistics",
+      "original": {
+        "title": "Statistisches Jahrbuch für das Deutsche Reich, Jahrgang 1911",
+        "publisher": "Kaiserliches Statistisches Amt · Universitätsbibliothek Mannheim",
+        "url": "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1911/514401303_1911.pdf",
+        "type": "historical official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:reich-zensus-1907",
+      "title": "Berufszählung 1907 · historische Beschäftigungsstatistik",
+      "url": "https://api.deutsche-digitale-bibliothek.de/binary/679f8bab-203f-47dc-aad3-6a8cea8f914e.pdf#page=161",
+      "publisher": "Kaiserliches Statistisches Amt, 1909 · Deutsche Digitale Bibliothek",
+      "type": "historical official statistics",
+      "original": {
+        "title": "Berufszählung 1907 · historische Beschäftigungsstatistik",
+        "publisher": "Kaiserliches Statistisches Amt, 1909 · Deutsche Digitale Bibliothek",
+        "url": "https://api.deutsche-digitale-bibliothek.de/binary/679f8bab-203f-47dc-aad3-6a8cea8f914e.pdf#page=161",
+        "type": "historical official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:reich-berufsgruppen",
+      "title": "Berufsgruppen im Reich 1907, 1895, 1882",
+      "url": "https://de.wikisource.org/wiki/Seite:Handbuch_der_Politik_Band_2.pdf/213",
+      "publisher": "Handbuch der Politik, Band 2 · Digitalisat",
+      "type": "historical reference",
+      "original": {
+        "title": "Berufsgruppen im Reich 1907, 1895, 1882",
+        "publisher": "Handbuch der Politik, Band 2 · Digitalisat",
+        "url": "https://de.wikisource.org/wiki/Seite:Handbuch_der_Politik_Band_2.pdf/213",
+        "type": "historical reference"
+      }
+    },
+    {
+      "id": "src:economic-impact:eurostat-apro-cpsh1",
+      "title": "Pflanzliche Erzeugung bei Standardfeuchtigkeit (apro_cpsh1)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table?lang=de",
+      "publisher": "Eurostat / nationale Agrarstatistik",
+      "type": "official statistics",
+      "original": {
+        "title": "Pflanzliche Erzeugung bei Standardfeuchtigkeit (apro_cpsh1)",
+        "publisher": "Eurostat / nationale Agrarstatistik",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table?lang=de",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:economic-impact:destatis-crops",
+      "title": "GENESIS 41241-0005 · Anbaufläche, Erntemenge und Hektarertrag",
+      "url": "https://genesis.destatis.de/datenbank/online/url/39ef4c7d",
+      "publisher": "Statistisches Bundesamt",
+      "type": "official statistics",
+      "original": {
+        "title": "GENESIS 41241-0005 · Anbaufläche, Erntemenge und Hektarertrag",
+        "publisher": "Statistisches Bundesamt",
+        "url": "https://genesis.destatis.de/datenbank/online/url/39ef4c7d",
+        "type": "official statistics"
+      }
+    },
+    {
+      "id": "src:evolution:mercedes-archive",
+      "title": "Anfänge des Automobils und Vorgängerunternehmen",
+      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html",
+      "publisher": "Mercedes-Benz Group",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Mercedes-Benz Group",
+        "title": "Anfänge des Automobils und Vorgängerunternehmen",
+        "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:ford-highland",
+      "title": "Highland Park Plant Legacy",
+      "url": "https://corporate.ford.com/corporate/corporate/articles/history/highland-park/",
+      "publisher": "Ford Motor Company",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Ford Motor Company",
+        "title": "Highland Park Plant Legacy",
+        "url": "https://corporate.ford.com/corporate/corporate/articles/history/highland-park/",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:ford-museum",
+      "title": "Ende und fünfzehnmillionstes Exemplar des Ford Model T",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/165857",
+      "publisher": "The Henry Ford",
+      "type": "Museumsobjekt",
+      "original": {
+        "publisher": "The Henry Ford",
+        "title": "Ende und fünfzehnmillionstes Exemplar des Ford Model T",
+        "url": "https://www.thehenryford.org/collections/explore/artifact/165857",
+        "type": "Museumsobjekt"
+      }
+    },
+    {
+      "id": "src:evolution:vw-beetle-history",
+      "title": "VW Käfer, das wahre Wunder",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356",
+      "publisher": "Volkswagen",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "VW Käfer, das wahre Wunder",
+        "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:vw-beetle-series",
+      "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732",
+      "publisher": "Volkswagen",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
+        "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:toyota-production",
+      "title": "Toyota Production System",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "publisher": "Toyota Motor Corporation",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Toyota Motor Corporation",
+        "title": "Toyota Production System",
+        "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:toyota-history",
+      "title": "History of Toyota · Inheritance and Evolution",
+      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/",
+      "publisher": "Toyota Motor Corporation",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Toyota Motor Corporation",
+        "title": "History of Toyota · Inheritance and Evolution",
+        "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:vw-production-2019",
+      "title": "Geschäftsbericht 2019 · Produktion",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/geschaeftsverlauf/produktion.html",
+      "publisher": "Volkswagen",
+      "type": "Geschäftsbericht",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "Geschäftsbericht 2019 · Produktion",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/geschaeftsverlauf/produktion.html",
+        "type": "Geschäftsbericht"
+      }
+    },
+    {
+      "id": "src:evolution:vw-ownership-2019",
+      "title": "Geschäftsbericht 2019 · Aktionärsstruktur",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/aktie-und-anleihen/aktionaersstruktur.html",
+      "publisher": "Volkswagen",
+      "type": "Geschäftsbericht",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "Geschäftsbericht 2019 · Aktionärsstruktur",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/aktie-und-anleihen/aktionaersstruktur.html",
+        "type": "Geschäftsbericht"
+      }
+    },
+    {
+      "id": "src:evolution:vw-deliveries-2019",
+      "title": "Auslieferungen 2019 nach Absatzregion",
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-records-higher-deliveries-in-2019-16668",
+      "publisher": "Volkswagen",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "Auslieferungen 2019 nach Absatzregion",
+        "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-records-higher-deliveries-in-2019-16668",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:vw-electric",
+      "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
+      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154",
+      "publisher": "Volkswagen",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
+        "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:bmel-mechanization",
+      "title": "Grüner Bericht 1958",
+      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18",
+      "publisher": "Bundesregierung / BMEL",
+      "type": "Amtlicher Bericht",
+      "original": {
+        "publisher": "Bundesregierung / BMEL",
+        "title": "Grüner Bericht 1958",
+        "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18",
+        "type": "Amtlicher Bericht"
+      }
+    },
+    {
+      "id": "src:evolution:ec-milk-quota",
+      "title": "Evaluierung der EU-Milchquoten",
+      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3",
+      "publisher": "Europäische Kommission",
+      "type": "Evaluierungsbericht",
+      "original": {
+        "publisher": "Europäische Kommission",
+        "title": "Evaluierung der EU-Milchquoten",
+        "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3",
+        "type": "Evaluierungsbericht"
+      }
+    },
+    {
+      "id": "src:evolution:farm-census",
+      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+      "publisher": "Destatis",
+      "type": "Amtliche Statistik",
+      "original": {
+        "publisher": "Destatis",
+        "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+        "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+        "type": "Amtliche Statistik"
+      }
+    },
+    {
+      "id": "src:evolution:farm-thresholds",
+      "title": "Landwirtschaftszählung · Erhebungsgrenzen",
+      "url": "https://www.forschungsdatenzentrum.de/de/agrar/lwz-h",
+      "publisher": "Forschungsdatenzentren der Statistischen Ämter",
+      "type": "Amtliche Metadaten",
+      "original": {
+        "publisher": "Forschungsdatenzentren der Statistischen Ämter",
+        "title": "Landwirtschaftszählung · Erhebungsgrenzen",
+        "url": "https://www.forschungsdatenzentrum.de/de/agrar/lwz-h",
+        "type": "Amtliche Metadaten"
+      }
+    },
+    {
+      "id": "src:evolution:farm-digital",
+      "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
+      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105",
+      "publisher": "Deutscher Bundestag / TAB",
+      "type": "Forschungsbericht",
+      "original": {
+        "publisher": "Deutscher Bundestag / TAB",
+        "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
+        "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105",
+        "type": "Forschungsbericht"
+      }
+    },
+    {
+      "id": "src:evolution:aldi-chronicle",
+      "title": "ALDI Nord Chronik",
+      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html",
+      "publisher": "ALDI Nord",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "ALDI Nord",
+        "title": "ALDI Nord Chronik",
+        "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:aldi-south-history",
+      "title": "Geschichte des Unternehmens",
+      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns",
+      "publisher": "ALDI SÜD",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "ALDI SÜD",
+        "title": "Geschichte des Unternehmens",
+        "url": "https://www.aldi-sued.de/unternehmen/ueber-uns",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:retail-self-service",
+      "title": "Am Beginn der Konsumgesellschaft · Einkauf",
+      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184",
+      "publisher": "Forschungsstelle für Zeitgeschichte in Hamburg / Michael Wildt",
+      "type": "Historische Forschung",
+      "original": {
+        "publisher": "Forschungsstelle für Zeitgeschichte in Hamburg / Michael Wildt",
+        "title": "Am Beginn der Konsumgesellschaft · Einkauf",
+        "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184",
+        "type": "Historische Forschung"
+      }
+    },
+    {
+      "id": "src:evolution:retail-competition",
+      "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
+      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72",
+      "publisher": "Bundeskartellamt / Deutscher Bundestag",
+      "type": "Amtlicher Bericht",
+      "original": {
+        "publisher": "Bundeskartellamt / Deutscher Bundestag",
+        "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
+        "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72",
+        "type": "Amtlicher Bericht"
+      }
+    },
+    {
+      "id": "src:evolution:lidl-history",
+      "title": "Unternehmenshistorie",
+      "url": "https://unternehmen.lidl.de/unser-antrieb/historie",
+      "publisher": "Lidl",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Lidl",
+        "title": "Unternehmenshistorie",
+        "url": "https://unternehmen.lidl.de/unser-antrieb/historie",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:rewe-digital",
+      "title": "Interview zur Entwicklung von Liefer- und Abholservice",
+      "url": "https://www.presseportal.de/pm/66749/4893148",
+      "publisher": "Kölner Stadt-Anzeiger / REWE",
+      "type": "Unternehmensauskunft",
+      "original": {
+        "publisher": "Kölner Stadt-Anzeiger / REWE",
+        "title": "Interview zur Entwicklung von Liefer- und Abholservice",
+        "url": "https://www.presseportal.de/pm/66749/4893148",
+        "type": "Unternehmensauskunft"
+      }
+    },
+    {
+      "id": "src:evolution:kodak-milestones",
+      "title": "Kodak Milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "publisher": "Eastman Kodak",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Eastman Kodak",
+        "title": "Kodak Milestones",
+        "url": "https://www.kodak.com/en/company/page/milestones/",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:apple-iphone-original",
+      "title": "Ankündigung des ersten iPhone",
+      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "publisher": "Apple",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "Apple",
+        "title": "Ankündigung des ersten iPhone",
+        "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:ilford-manufacturing",
+      "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
+      "url": "https://www.ilfordphoto.com/about-us/",
+      "publisher": "HARMAN Technology",
+      "type": "Primärquelle",
+      "original": {
+        "publisher": "HARMAN Technology",
+        "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
+        "url": "https://www.ilfordphoto.com/about-us/",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:evolution:oecd-amne-2026",
+      "title": "Analytical AMNE 2026 · Output, Value Added and Trade (XVEM)",
+      "url": "https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html",
+      "publisher": "OECD",
+      "type": "Amtliches Input-Output-Modell",
+      "original": {
+        "publisher": "OECD",
+        "title": "Analytical AMNE 2026 · Output, Value Added and Trade (XVEM)",
+        "url": "https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html",
+        "type": "Amtliches Input-Output-Modell"
+      }
+    },
+    {
+      "id": "src:evolution:vda-exports",
+      "title": "Jahreszahlen zum Export von Pkw aus Deutschland",
+      "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/export",
+      "publisher": "VDA",
+      "type": "Verbandsstatistik",
+      "original": {
+        "publisher": "VDA",
+        "title": "Jahreszahlen zum Export von Pkw aus Deutschland",
+        "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/export",
+        "type": "Verbandsstatistik"
+      }
+    },
+    {
+      "id": "src:evolution:vda-production",
+      "title": "Jahreszahlen zur Automobilproduktion",
+      "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/automobilproduktion",
+      "publisher": "VDA",
+      "type": "Verbandsstatistik",
+      "original": {
+        "publisher": "VDA",
+        "title": "Jahreszahlen zur Automobilproduktion",
+        "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/automobilproduktion",
+        "type": "Verbandsstatistik"
+      }
+    },
+    {
+      "id": "src:evolution:un-comtrade",
+      "title": "UN Comtrade · veröffentlichte Warenhandelsdaten",
+      "url": "https://comtrade.un.org/en/",
+      "publisher": "United Nations Statistics Division",
+      "type": "Amtliche Außenhandelsstatistik",
+      "original": {
+        "publisher": "United Nations Statistics Division",
+        "title": "UN Comtrade · veröffentlichte Warenhandelsdaten",
+        "url": "https://comtrade.un.org/en/",
+        "type": "Amtliche Außenhandelsstatistik"
+      }
+    },
+    {
+      "id": "src:evolution:bundesbank-mne",
+      "title": "Bestandsangaben zu Direktinvestitionen",
+      "url": "https://www.bundesbank.de/de/statistiken/aussenwirtschaft/direktinvestitionen/bestandsangaben-772320",
+      "publisher": "Deutsche Bundesbank",
+      "type": "Amtliche Statistik",
+      "original": {
+        "publisher": "Deutsche Bundesbank",
+        "title": "Bestandsangaben zu Direktinvestitionen",
+        "url": "https://www.bundesbank.de/de/statistiken/aussenwirtschaft/direktinvestitionen/bestandsangaben-772320",
+        "type": "Amtliche Statistik"
+      }
+    },
+    {
+      "id": "src:vw-beetle-pricelist",
+      "title": "Käfer Preisentwicklung in Deutschland",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/download#page=30",
+      "publisher": "Volkswagen",
+      "type": "Unternehmensarchiv",
+      "original": {
+        "publisher": "Volkswagen",
+        "title": "Käfer Preisentwicklung in Deutschland",
+        "type": "Unternehmensarchiv",
+        "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/download#page=30"
+      }
+    },
+    {
+      "id": "src:evolution:nber-model-t",
+      "title": "The Model T · Annual production",
+      "url": "https://www.nber.org/system/files/working_papers/w31454/w31454.pdf#page=24",
+      "publisher": "Eli, Hausman und Rhode / NBER",
+      "type": "Wirtschaftshistorische Forschung",
+      "original": {
+        "publisher": "Eli, Hausman und Rhode / NBER",
+        "title": "The Model T · Annual production",
+        "url": "https://www.nber.org/system/files/working_papers/w31454/w31454.pdf#page=24",
+        "type": "Wirtschaftshistorische Forschung"
+      }
+    },
+    {
+      "id": "src:agrar-kapital-2010:farm-census",
+      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+      "publisher": null,
+      "type": "Amtliche Statistik",
+      "original": {
+        "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+        "type": "Amtliche Statistik",
+        "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001"
+      }
+    },
+    {
+      "id": "src:agrar-mechanisierung-1950:bmel-mechanization",
+      "title": "Grüner Bericht 1958",
+      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18",
+      "publisher": null,
+      "type": "Amtlicher Bericht",
+      "original": {
+        "title": "Grüner Bericht 1958",
+        "type": "Amtlicher Bericht",
+        "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18"
+      }
+    },
+    {
+      "id": "src:agrar-praezision-2020:farm-digital",
+      "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
+      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105",
+      "publisher": null,
+      "type": "Forschungsbericht",
+      "original": {
+        "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
+        "type": "Forschungsbericht",
+        "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105"
+      }
+    },
+    {
+      "id": "src:agrar-praezision-2020:farm-census",
+      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+      "publisher": null,
+      "type": "Amtliche Statistik",
+      "original": {
+        "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
+        "type": "Amtliche Statistik",
+        "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001"
+      }
+    },
+    {
+      "id": "src:agrar-spezialisierung-1980:ec-milk-quota",
+      "title": "Evaluierung der EU-Milchquoten",
+      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3",
+      "publisher": null,
+      "type": "Evaluierungsbericht",
+      "original": {
+        "title": "Evaluierung der EU-Milchquoten",
+        "type": "Evaluierungsbericht",
+        "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3"
+      }
+    },
+    {
+      "id": "src:auto-elektrifizierung-2020:vw-electric",
+      "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
+      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
+        "type": "Primärquelle",
+        "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154"
+      }
+    },
+    {
+      "id": "src:auto-flexible-serie-1980:toyota-history",
+      "title": "History of Toyota · Inheritance and Evolution",
+      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "History of Toyota · Inheritance and Evolution",
+        "type": "Primärquelle",
+        "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/"
+      }
+    },
+    {
+      "id": "src:auto-flexible-serie-1980:toyota-production",
+      "title": "Toyota Production System",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Toyota Production System",
+        "type": "Primärquelle",
+        "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+      }
+    },
+    {
+      "id": "src:automobil-manufaktur-1900:mercedes-archive",
+      "title": "Anfänge des Automobils und Vorgängerunternehmen",
+      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Anfänge des Automobils und Vorgängerunternehmen",
+        "type": "Primärquelle",
+        "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html"
+      }
+    },
+    {
+      "id": "src:ford-1920-1927:ford",
+      "title": "Ford Motor Company – Moving Assembly Line and Five-Dollar Workday",
+      "url": "https://corporate.ford.com//articles/history/moving-assembly-line/",
+      "publisher": null,
+      "type": "Unternehmenshistorie",
+      "original": {
+        "title": "Ford Motor Company – Moving Assembly Line and Five-Dollar Workday",
+        "url": "https://corporate.ford.com//articles/history/moving-assembly-line/",
+        "type": "Unternehmenshistorie"
+      }
+    },
+    {
+      "id": "src:ford-1920-1927:museum",
+      "title": "The Henry Ford – Model T",
+      "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2015/01/28/fords-model-t",
+      "publisher": null,
+      "type": "Museum / Sekundärquelle",
+      "original": {
+        "title": "The Henry Ford – Model T",
+        "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2015/01/28/fords-model-t",
+        "type": "Museum / Sekundärquelle"
+      }
+    },
+    {
+      "id": "src:ford-1920-1927:jeh",
+      "title": "The Model T – Journal of Economic History",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/model-t/A783993184F1741EDC6F6A76B9D6D98D",
+      "publisher": null,
+      "type": "Forschung",
+      "original": {
+        "title": "The Model T – Journal of Economic History",
+        "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/model-t/A783993184F1741EDC6F6A76B9D6D98D",
+        "type": "Forschung"
+      }
+    },
+    {
+      "id": "src:fotografie-digital-1975:kodak-milestones",
+      "title": "Kodak Milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Kodak Milestones",
+        "type": "Primärquelle",
+        "url": "https://www.kodak.com/en/company/page/milestones/"
+      }
+    },
+    {
+      "id": "src:fotografie-filmnische-2015:ilford-manufacturing",
+      "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
+      "url": "https://www.ilfordphoto.com/about-us/",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
+        "type": "Primärquelle",
+        "url": "https://www.ilfordphoto.com/about-us/"
+      }
+    },
+    {
+      "id": "src:fotografie-smartphone-2007:apple-iphone-original",
+      "title": "Ankündigung des ersten iPhone",
+      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Ankündigung des ersten iPhone",
+        "type": "Primärquelle",
+        "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+      }
+    },
+    {
+      "id": "src:google-2000-2009:sec",
+      "title": "Google Form 10-K 2004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312505065298/d10k.htm",
+      "publisher": null,
+      "type": "Primärquelle – SEC-Geschäftsbericht",
+      "original": {
+        "title": "Google Form 10-K 2004",
+        "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312505065298/d10k.htm",
+        "type": "Primärquelle – SEC-Geschäftsbericht"
+      }
+    },
+    {
+      "id": "src:google-2000-2009:s1",
+      "title": "Google Form S-1/A 2004",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504116608/ds1a.htm",
+      "publisher": null,
+      "type": "Primärquelle – Börsenprospekt",
+      "original": {
+        "title": "Google Form S-1/A 2004",
+        "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504116608/ds1a.htm",
+        "type": "Primärquelle – Börsenprospekt"
+      }
+    },
+    {
+      "id": "src:handel-aldi-lidl-2010:retail-competition",
+      "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
+      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72",
+      "publisher": null,
+      "type": "Amtlicher Bericht",
+      "original": {
+        "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
+        "type": "Amtlicher Bericht",
+        "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72"
+      }
+    },
+    {
+      "id": "src:handel-digital-2020:rewe-digital",
+      "title": "Interview zur Entwicklung von Liefer- und Abholservice",
+      "url": "https://www.presseportal.de/pm/66749/4893148",
+      "publisher": null,
+      "type": "Unternehmensauskunft",
+      "original": {
+        "title": "Interview zur Entwicklung von Liefer- und Abholservice",
+        "type": "Unternehmensauskunft",
+        "url": "https://www.presseportal.de/pm/66749/4893148"
+      }
+    },
+    {
+      "id": "src:handel-discount-1980:aldi-south-history",
+      "title": "Geschichte des Unternehmens",
+      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Geschichte des Unternehmens",
+        "type": "Primärquelle",
+        "url": "https://www.aldi-sued.de/unternehmen/ueber-uns"
+      }
+    },
+    {
+      "id": "src:handel-discount-1980:lidl-history",
+      "title": "Unternehmenshistorie",
+      "url": "https://unternehmen.lidl.de/unser-antrieb/historie",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Unternehmenshistorie",
+        "type": "Primärquelle",
+        "url": "https://unternehmen.lidl.de/unser-antrieb/historie"
+      }
+    },
+    {
+      "id": "src:handel-nachbarschaft-1930:aldi-chronicle",
+      "title": "ALDI Nord Chronik",
+      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "ALDI Nord Chronik",
+        "type": "Primärquelle",
+        "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html"
+      }
+    },
+    {
+      "id": "src:handel-supermarkt-1960:retail-self-service",
+      "title": "Am Beginn der Konsumgesellschaft · Einkauf",
+      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184",
+      "publisher": null,
+      "type": "Historische Forschung",
+      "original": {
+        "title": "Am Beginn der Konsumgesellschaft · Einkauf",
+        "type": "Historische Forschung",
+        "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184"
+      }
+    },
+    {
+      "id": "src:kleinbauer-1900:ghdi",
+      "title": "Organisation der deutschen Landwirtschaft 1882 und 1907",
+      "url": "https://germanhistorydocs.org/de/das-wilhelminische-kaiserreich-und-der-erste-weltkrieg-1890-1918/organisation-der-deutschen-landwirtschaft-1882-und-1907",
+      "publisher": null,
+      "type": "Historische Statistik, ediert",
+      "original": {
+        "title": "Organisation der deutschen Landwirtschaft 1882 und 1907",
+        "url": "https://germanhistorydocs.org/de/das-wilhelminische-kaiserreich-und-der-erste-weltkrieg-1890-1918/organisation-der-deutschen-landwirtschaft-1882-und-1907",
+        "type": "Historische Statistik, ediert"
+      }
+    },
+    {
+      "id": "src:kleinbauer-1900:handbuch",
+      "title": "Die Landwirtschaft mit ihren Nebengewerben (Handbuch der Politik, 1913)",
+      "url": "https://de.wikisource.org/wiki/Die_Landwirtschaft_mit_ihren_Nebengewerben",
+      "publisher": null,
+      "type": "Zeitgenössisches Handbuch, Transkription",
+      "original": {
+        "title": "Die Landwirtschaft mit ihren Nebengewerben (Handbuch der Politik, 1913)",
+        "url": "https://de.wikisource.org/wiki/Die_Landwirtschaft_mit_ihren_Nebengewerben",
+        "type": "Zeitgenössisches Handbuch, Transkription"
+      }
+    },
+    {
+      "id": "src:kleinbauer-1900:gesis",
+      "title": "Getreidepreise 1791–1934, ZA8296",
+      "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+      "publisher": null,
+      "type": "Forschungsdatenkatalog – weiterführend",
+      "original": {
+        "title": "Getreidepreise 1791–1934, ZA8296",
+        "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+        "type": "Forschungsdatenkatalog – weiterführend"
+      }
+    },
+    {
+      "id": "src:kleinbauer-1900:jahrbuch",
+      "title": "Statistische Jahrbücher, UB Mannheim",
+      "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+      "publisher": null,
+      "type": "Primärquellenarchiv – weiterführend",
+      "original": {
+        "title": "Statistische Jahrbücher, UB Mannheim",
+        "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+        "type": "Primärquellenarchiv – weiterführend"
+      }
+    },
+    {
+      "id": "src:kodak-1888-1910:kodak",
+      "title": "Kodak – Milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "publisher": null,
+      "type": "Unternehmenshistorie",
+      "original": {
+        "title": "Kodak – Milestones",
+        "url": "https://www.kodak.com/en/company/page/milestones/",
+        "type": "Unternehmenshistorie"
+      }
+    },
+    {
+      "id": "src:kodak-1888-1910:si",
+      "title": "Smithsonian – Original Kodak Camera",
+      "url": "https://www.si.edu/object/original-kodak-camera-serial-no-2443%3Anmah_760247",
+      "publisher": null,
+      "type": "Museumsobjekt und Dokumentation",
+      "original": {
+        "title": "Smithsonian – Original Kodak Camera",
+        "url": "https://www.si.edu/object/original-kodak-camera-serial-no-2443%3Anmah_760247",
+        "type": "Museumsobjekt und Dokumentation"
+      }
+    },
+    {
+      "id": "src:kodak-1888-1910:bhr",
+      "title": "Vinokurova & Kapoor (2025): The Problem of Sustaining a Successful Enterprise",
+      "url": "https://www.cambridge.org/core/journals/business-history-review/article/problem-of-sustaining-a-successful-enterprise-kodaks-multiple-takes-at-strategic-renewal-that-culminated-in-failure/BE8CCCEC173E0D91B1E7F0BBE2BF2744",
+      "publisher": null,
+      "type": "Begutachteter Forschungsartikel",
+      "original": {
+        "title": "Vinokurova & Kapoor (2025): The Problem of Sustaining a Successful Enterprise",
+        "url": "https://www.cambridge.org/core/journals/business-history-review/article/problem-of-sustaining-a-successful-enterprise-kodaks-multiple-takes-at-strategic-renewal-that-culminated-in-failure/BE8CCCEC173E0D91B1E7F0BBE2BF2744",
+        "type": "Begutachteter Forschungsartikel"
+      }
+    },
+    {
+      "id": "src:kodak-1888-1910:archive",
+      "title": "Toronto Metropolitan University – Cameras for the Masses",
+      "url": "https://library.torontomu.ca/asc/2011/02/feature-of-the-week-cameras-for-the-masses-kodak-the-snapshot/",
+      "publisher": null,
+      "type": "Universitätsarchiv",
+      "original": {
+        "title": "Toronto Metropolitan University – Cameras for the Masses",
+        "url": "https://library.torontomu.ca/asc/2011/02/feature-of-the-week-cameras-for-the-masses-kodak-the-snapshot/",
+        "type": "Universitätsarchiv"
+      }
+    },
+    {
+      "id": "src:openai-2022-2026:fund",
+      "title": "OpenAI – Accelerating the next phase of AI, 31.03.2026",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+      "publisher": null,
+      "type": "Primärquelle – Unternehmensmitteilung, nicht testiert",
+      "original": {
+        "title": "OpenAI – Accelerating the next phase of AI, 31.03.2026",
+        "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+        "type": "Primärquelle – Unternehmensmitteilung, nicht testiert"
+      }
+    },
+    {
+      "id": "src:openai-2022-2026:price",
+      "title": "OpenAI API Pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "publisher": null,
+      "type": "Primärquelle – dynamische Preisliste; Abruf 12.12.2026",
+      "original": {
+        "title": "OpenAI API Pricing",
+        "url": "https://developers.openai.com/api/docs/pricing",
+        "type": "Primärquelle – dynamische Preisliste; Abruf 12.12.2026"
+      }
+    },
+    {
+      "id": "src:openai-2022-2026:stanford",
+      "title": "Stanford HAI – AI Index 2026, Economy",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "publisher": null,
+      "type": "Forschungsbericht – Branchenkontext",
+      "original": {
+        "title": "Stanford HAI – AI Index 2026, Economy",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+        "type": "Forschungsbericht – Branchenkontext"
+      }
+    },
+    {
+      "id": "src:vw-2010-2020:vw19",
+      "title": "Volkswagen Konzern – Geschäftsbericht 2019: Wesentliche Zahlen",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/weitere-informationen/wesentliche-zahlen.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Volkswagen Konzern – Geschäftsbericht 2019: Wesentliche Zahlen",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/weitere-informationen/wesentliche-zahlen.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:vw-2010-2020:vwbrand",
+      "title": "Volkswagen Pkw – Geschäftsbericht 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernbereiche/volkswagen-pkw.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Volkswagen Pkw – Geschäftsbericht 2019",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernbereiche/volkswagen-pkw.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:vw-2010-2020:vwcost",
+      "title": "Gewinn- und Verlustrechnung 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernabschluss/gewinn-und-verlustrechnung.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Gewinn- und Verlustrechnung 2019",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernabschluss/gewinn-und-verlustrechnung.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:vw-2010-2020:vwrnd",
+      "title": "Forschung und Entwicklung – F&E-Kennzahlen 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/nachhaltige-wertsteigerung/forschung-und-entwicklung/f-e-kennzahlen.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Forschung und Entwicklung – F&E-Kennzahlen 2019",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/nachhaltige-wertsteigerung/forschung-und-entwicklung/f-e-kennzahlen.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:vw-2010-2020:vwstructure",
+      "title": "Structure and Business Activities 2019",
+      "url": "https://annualreport2019.volkswagenag.com/group-management-report/structure-and-business-activities.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Structure and Business Activities 2019",
+        "url": "https://annualreport2019.volkswagenag.com/group-management-report/structure-and-business-activities.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:vw-2010-2020:vwrev",
+      "title": "Umsatzerlöse nach Aktivitäten 2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/anhang/erlaeuterungen-guv/umsatzerloese.html",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Umsatzerlöse nach Aktivitäten 2019",
+        "url": "https://geschaeftsbericht2019.volkswagenag.com/anhang/erlaeuterungen-guv/umsatzerloese.html",
+        "type": "Primärquelle"
+      }
+    },
+    {
+      "id": "src:vw-kaefer-1950-1960:vw-beetle-history",
+      "title": "VW Käfer, das wahre Wunder",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "VW Käfer, das wahre Wunder",
+        "type": "Primärquelle",
+        "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356"
+      }
+    },
+    {
+      "id": "src:vw-kaefer-1950-1960:vw-beetle-series",
+      "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732",
+      "publisher": null,
+      "type": "Primärquelle",
+      "original": {
+        "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
+        "type": "Primärquelle",
+        "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732"
+      }
+    },
+    {
+      "id": "src:decade:1900:0",
+      "title": "Anteil primärer Sektor an Erwerbstätigen: 35 %",
+      "url": "https://www.bpb.de/shop/zeitschriften/izpb/laendliche-raeume-343/312706/wirtschaftliche-vielfalt-laendlicher-raeume/",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Anteil primärer Sektor an Erwerbstätigen: 35 %",
+        "url": "https://www.bpb.de/shop/zeitschriften/izpb/laendliche-raeume-343/312706/wirtschaftliche-vielfalt-laendlicher-raeume/",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:1950:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:1960:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:1970:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:1980:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:1990:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:2000:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:2010:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:2020:0",
+      "title": "Beschäftigungsstruktur, %",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Beschäftigungsstruktur, %",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:decade:2020:1",
+      "title": "Private KI-Investitionen: 344,66 Mrd. USD (alle KI, nicht nur generative KI)",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "publisher": null,
+      "type": "decade context",
+      "original": {
+        "title": "Private KI-Investitionen: 344,66 Mrd. USD (alle KI, nicht nur generative KI)",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+        "type": "decade context"
+      }
+    },
+    {
+      "id": "src:archive:0",
+      "title": "FES: Die Arbeit (Archiv)",
+      "url": "https://library.fes.de/arbeit/pdf/",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "FES: Die Arbeit (Archiv)",
+        "url": "https://library.fes.de/arbeit/pdf/",
+        "focus": "Löhne, Arbeitszeiten, Rationalisierung, 1920er"
+      }
+    },
+    {
+      "id": "src:archive:1",
+      "title": "Wirtschaftsdienst: Jahrgang 1927 (Einstieg)",
+      "url": "https://www.wirtschaftsdienst.eu/archiv/jahr/1927.html",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "Wirtschaftsdienst: Jahrgang 1927 (Einstieg)",
+        "url": "https://www.wirtschaftsdienst.eu/archiv/jahr/1927.html",
+        "focus": "Branchen, Preise, Konjunktur; weitere Jahrgänge suchen"
+      }
+    },
+    {
+      "id": "src:archive:2",
+      "title": "DIW: Wochenbericht retrospektiv",
+      "url": "https://www.diw.de/de/diw_01.c.741220.de/publikationen/wochenbericht_retrospektiv__1928-2004.html",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "DIW: Wochenbericht retrospektiv",
+        "url": "https://www.diw.de/de/diw_01.c.741220.de/publikationen/wochenbericht_retrospektiv__1928-2004.html",
+        "focus": "Produktion, Absatz, Statistik ab 1928"
+      }
+    },
+    {
+      "id": "src:archive:3",
+      "title": "Statistische Jahrbücher, Mannheim",
+      "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "Statistische Jahrbücher, Mannheim",
+        "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+        "focus": "Betriebsgrößen, Beschäftigung, Erträge, Preise, Reich/BRD/DDR"
+      }
+    },
+    {
+      "id": "src:archive:4",
+      "title": "Historische Agrarstatistik",
+      "url": "https://www.bmel-statistik.de/publikationen/historische-agrarstatistik",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "Historische Agrarstatistik",
+        "url": "https://www.bmel-statistik.de/publikationen/historische-agrarstatistik",
+        "focus": "Erträge, Tierhaltung und Archivzugänge"
+      }
+    },
+    {
+      "id": "src:archive:5",
+      "title": "GESIS ZA8296",
+      "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "GESIS ZA8296",
+        "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+        "focus": "Historische Getreidepreise"
+      }
+    },
+    {
+      "id": "src:archive:6",
+      "title": "SEC EDGAR",
+      "url": "https://www.sec.gov/edgar/search/",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "SEC EDGAR",
+        "url": "https://www.sec.gov/edgar/search/",
+        "focus": "Börsenprospekte und Geschäftsberichte"
+      }
+    },
+    {
+      "id": "src:archive:7",
+      "title": "Destatis lange Reihen",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "Destatis lange Reihen",
+        "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+        "focus": "Erwerbstätigkeit nach Sektoren; Gebietswechsel beachten"
+      }
+    },
+    {
+      "id": "src:archive:8",
+      "title": "Stanford AI Index 2026",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "publisher": null,
+      "type": null,
+      "original": {
+        "title": "Stanford AI Index 2026",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+        "focus": "KI-Kapitaldynamik, methodische Abgrenzung"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "rel:economic-impact:eurostat-nama-10-a64:v6",
+      "source_id": "src:economic-impact:eurostat-nama-10-a64",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-nama-10-a64-e:v6",
+      "source_id": "src:economic-impact:eurostat-nama-10-a64-e",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_e/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-nama-10-gdp:v6",
+      "source_id": "src:economic-impact:eurostat-nama-10-gdp",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-env-ac-ainah-r2:v6",
+      "source_id": "src:economic-impact:eurostat-env-ac-ainah-r2",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_ainah_r2/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-env-ac-pefasu:v6",
+      "source_id": "src:economic-impact:eurostat-env-ac-pefasu",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_pefasu/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-rd-e-berdindr2:v6",
+      "source_id": "src:economic-impact:eurostat-rd-e-berdindr2",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_berdindr2/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-sbs-na-ind-r2:v6",
+      "source_id": "src:economic-impact:eurostat-sbs-na-ind-r2",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/sbs_na_ind_r2/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-aact-eaa01:v6",
+      "source_id": "src:economic-impact:eurostat-aact-eaa01",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:destatis-auto:v6",
+      "source_id": "src:economic-impact:destatis-auto",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/421%2A/table/42111-0003",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:destatis-vgr:v6",
+      "source_id": "src:economic-impact:destatis-vgr",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/81000/details",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:destatis-io:v6",
+      "source_id": "src:economic-impact:destatis-io",
+      "url": "https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/input-output-accounts.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:ba-employment:v6",
+      "source_id": "src:economic-impact:ba-employment",
+      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Beschaeftigte/Beschaeftigte-Nav.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:ba-wage:v6",
+      "source_id": "src:economic-impact:ba-wage",
+      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Entgelt/Entgelt-Nav.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:bmf-tax:v6",
+      "source_id": "src:economic-impact:bmf-tax",
+      "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/entwicklung-der-steuereinnahmen.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:drv-pension:v6",
+      "source_id": "src:economic-impact:drv-pension",
+      "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgz.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:drv-health:v6",
+      "source_id": "src:economic-impact:drv-health",
+      "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgzkvpv.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eu-klems:v6",
+      "source_id": "src:economic-impact:eu-klems",
+      "url": "https://euklems-intanprod-llee.luiss.it/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:oecd-tiva:v6",
+      "source_id": "src:economic-impact:oecd-tiva",
+      "url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.PIE&df%5Bid%5D=DSD_TIVA_MAINLV%40DF_MAINLV&df%5Bvs%5D=1.1&dq=EXGR%2BEXGR_DVA%2BIMGR.DEU.C29.W..A&pd=2010%2C2020",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:bmel-lgr:v6",
+      "source_id": "src:economic-impact:bmel-lgr",
+      "url": "https://www.bmel-statistik.de/landwirtschaft/landwirtschaftliche-gesamtrechnung/landwirtschaftliche-gesamtrechnung-in-der-eu",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:zew-ikt-2022:v6",
+      "source_id": "src:economic-impact:zew-ikt-2022",
+      "url": "https://www.zew.de/fileadmin/FTP/gutachten/IKTMonitoring/IKT-Branchenbild2022.pdf",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:reich-jahrbuch-1911:v6",
+      "source_id": "src:economic-impact:reich-jahrbuch-1911",
+      "url": "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1911/514401303_1911.pdf",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:reich-zensus-1907:v6",
+      "source_id": "src:economic-impact:reich-zensus-1907",
+      "url": "https://api.deutsche-digitale-bibliothek.de/binary/679f8bab-203f-47dc-aad3-6a8cea8f914e.pdf#page=161",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:reich-berufsgruppen:v6",
+      "source_id": "src:economic-impact:reich-berufsgruppen",
+      "url": "https://de.wikisource.org/wiki/Seite:Handbuch_der_Politik_Band_2.pdf/213",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:eurostat-apro-cpsh1:v6",
+      "source_id": "src:economic-impact:eurostat-apro-cpsh1",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table?lang=de",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:economic-impact:destatis-crops:v6",
+      "source_id": "src:economic-impact:destatis-crops",
+      "url": "https://genesis.destatis.de/datenbank/online/url/39ef4c7d",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:mercedes-archive:v6",
+      "source_id": "src:evolution:mercedes-archive",
+      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:ford-highland:v6",
+      "source_id": "src:evolution:ford-highland",
+      "url": "https://corporate.ford.com/corporate/corporate/articles/history/highland-park/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:ford-museum:v6",
+      "source_id": "src:evolution:ford-museum",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/165857",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vw-beetle-history:v6",
+      "source_id": "src:evolution:vw-beetle-history",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vw-beetle-series:v6",
+      "source_id": "src:evolution:vw-beetle-series",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:toyota-production:v6",
+      "source_id": "src:evolution:toyota-production",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:toyota-history:v6",
+      "source_id": "src:evolution:toyota-history",
+      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vw-production-2019:v6",
+      "source_id": "src:evolution:vw-production-2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/geschaeftsverlauf/produktion.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vw-ownership-2019:v6",
+      "source_id": "src:evolution:vw-ownership-2019",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/aktie-und-anleihen/aktionaersstruktur.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vw-deliveries-2019:v6",
+      "source_id": "src:evolution:vw-deliveries-2019",
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-records-higher-deliveries-in-2019-16668",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vw-electric:v6",
+      "source_id": "src:evolution:vw-electric",
+      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:bmel-mechanization:v6",
+      "source_id": "src:evolution:bmel-mechanization",
+      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:ec-milk-quota:v6",
+      "source_id": "src:evolution:ec-milk-quota",
+      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:farm-census:v6",
+      "source_id": "src:evolution:farm-census",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:farm-thresholds:v6",
+      "source_id": "src:evolution:farm-thresholds",
+      "url": "https://www.forschungsdatenzentrum.de/de/agrar/lwz-h",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:farm-digital:v6",
+      "source_id": "src:evolution:farm-digital",
+      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:aldi-chronicle:v6",
+      "source_id": "src:evolution:aldi-chronicle",
+      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:aldi-south-history:v6",
+      "source_id": "src:evolution:aldi-south-history",
+      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:retail-self-service:v6",
+      "source_id": "src:evolution:retail-self-service",
+      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:retail-competition:v6",
+      "source_id": "src:evolution:retail-competition",
+      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:lidl-history:v6",
+      "source_id": "src:evolution:lidl-history",
+      "url": "https://unternehmen.lidl.de/unser-antrieb/historie",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:rewe-digital:v6",
+      "source_id": "src:evolution:rewe-digital",
+      "url": "https://www.presseportal.de/pm/66749/4893148",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:kodak-milestones:v6",
+      "source_id": "src:evolution:kodak-milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:apple-iphone-original:v6",
+      "source_id": "src:evolution:apple-iphone-original",
+      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:ilford-manufacturing:v6",
+      "source_id": "src:evolution:ilford-manufacturing",
+      "url": "https://www.ilfordphoto.com/about-us/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:oecd-amne-2026:v6",
+      "source_id": "src:evolution:oecd-amne-2026",
+      "url": "https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vda-exports:v6",
+      "source_id": "src:evolution:vda-exports",
+      "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/export",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:vda-production:v6",
+      "source_id": "src:evolution:vda-production",
+      "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/automobilproduktion",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:un-comtrade:v6",
+      "source_id": "src:evolution:un-comtrade",
+      "url": "https://comtrade.un.org/en/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:bundesbank-mne:v6",
+      "source_id": "src:evolution:bundesbank-mne",
+      "url": "https://www.bundesbank.de/de/statistiken/aussenwirtschaft/direktinvestitionen/bestandsangaben-772320",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-beetle-pricelist:v6",
+      "source_id": "src:vw-beetle-pricelist",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/download#page=30",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:evolution:nber-model-t:v6",
+      "source_id": "src:evolution:nber-model-t",
+      "url": "https://www.nber.org/system/files/working_papers/w31454/w31454.pdf#page=24",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:agrar-kapital-2010:farm-census:v6",
+      "source_id": "src:agrar-kapital-2010:farm-census",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:agrar-mechanisierung-1950:bmel-mechanization:v6",
+      "source_id": "src:agrar-mechanisierung-1950:bmel-mechanization",
+      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:agrar-praezision-2020:farm-digital:v6",
+      "source_id": "src:agrar-praezision-2020:farm-digital",
+      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:agrar-praezision-2020:farm-census:v6",
+      "source_id": "src:agrar-praezision-2020:farm-census",
+      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:agrar-spezialisierung-1980:ec-milk-quota:v6",
+      "source_id": "src:agrar-spezialisierung-1980:ec-milk-quota",
+      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:auto-elektrifizierung-2020:vw-electric:v6",
+      "source_id": "src:auto-elektrifizierung-2020:vw-electric",
+      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:auto-flexible-serie-1980:toyota-history:v6",
+      "source_id": "src:auto-flexible-serie-1980:toyota-history",
+      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:auto-flexible-serie-1980:toyota-production:v6",
+      "source_id": "src:auto-flexible-serie-1980:toyota-production",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:automobil-manufaktur-1900:mercedes-archive:v6",
+      "source_id": "src:automobil-manufaktur-1900:mercedes-archive",
+      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:ford-1920-1927:ford:v6",
+      "source_id": "src:ford-1920-1927:ford",
+      "url": "https://corporate.ford.com//articles/history/moving-assembly-line/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:ford-1920-1927:museum:v6",
+      "source_id": "src:ford-1920-1927:museum",
+      "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2015/01/28/fords-model-t",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:ford-1920-1927:jeh:v6",
+      "source_id": "src:ford-1920-1927:jeh",
+      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/model-t/A783993184F1741EDC6F6A76B9D6D98D",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:fotografie-digital-1975:kodak-milestones:v6",
+      "source_id": "src:fotografie-digital-1975:kodak-milestones",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:fotografie-filmnische-2015:ilford-manufacturing:v6",
+      "source_id": "src:fotografie-filmnische-2015:ilford-manufacturing",
+      "url": "https://www.ilfordphoto.com/about-us/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:fotografie-smartphone-2007:apple-iphone-original:v6",
+      "source_id": "src:fotografie-smartphone-2007:apple-iphone-original",
+      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:google-2000-2009:sec:v6",
+      "source_id": "src:google-2000-2009:sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312505065298/d10k.htm",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:google-2000-2009:s1:v6",
+      "source_id": "src:google-2000-2009:s1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504116608/ds1a.htm",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:handel-aldi-lidl-2010:retail-competition:v6",
+      "source_id": "src:handel-aldi-lidl-2010:retail-competition",
+      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:handel-digital-2020:rewe-digital:v6",
+      "source_id": "src:handel-digital-2020:rewe-digital",
+      "url": "https://www.presseportal.de/pm/66749/4893148",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:handel-discount-1980:aldi-south-history:v6",
+      "source_id": "src:handel-discount-1980:aldi-south-history",
+      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:handel-discount-1980:lidl-history:v6",
+      "source_id": "src:handel-discount-1980:lidl-history",
+      "url": "https://unternehmen.lidl.de/unser-antrieb/historie",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:handel-nachbarschaft-1930:aldi-chronicle:v6",
+      "source_id": "src:handel-nachbarschaft-1930:aldi-chronicle",
+      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:handel-supermarkt-1960:retail-self-service:v6",
+      "source_id": "src:handel-supermarkt-1960:retail-self-service",
+      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kleinbauer-1900:ghdi:v6",
+      "source_id": "src:kleinbauer-1900:ghdi",
+      "url": "https://germanhistorydocs.org/de/das-wilhelminische-kaiserreich-und-der-erste-weltkrieg-1890-1918/organisation-der-deutschen-landwirtschaft-1882-und-1907",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kleinbauer-1900:handbuch:v6",
+      "source_id": "src:kleinbauer-1900:handbuch",
+      "url": "https://de.wikisource.org/wiki/Die_Landwirtschaft_mit_ihren_Nebengewerben",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kleinbauer-1900:gesis:v6",
+      "source_id": "src:kleinbauer-1900:gesis",
+      "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kleinbauer-1900:jahrbuch:v6",
+      "source_id": "src:kleinbauer-1900:jahrbuch",
+      "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kodak-1888-1910:kodak:v6",
+      "source_id": "src:kodak-1888-1910:kodak",
+      "url": "https://www.kodak.com/en/company/page/milestones/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kodak-1888-1910:si:v6",
+      "source_id": "src:kodak-1888-1910:si",
+      "url": "https://www.si.edu/object/original-kodak-camera-serial-no-2443%3Anmah_760247",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kodak-1888-1910:bhr:v6",
+      "source_id": "src:kodak-1888-1910:bhr",
+      "url": "https://www.cambridge.org/core/journals/business-history-review/article/problem-of-sustaining-a-successful-enterprise-kodaks-multiple-takes-at-strategic-renewal-that-culminated-in-failure/BE8CCCEC173E0D91B1E7F0BBE2BF2744",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:kodak-1888-1910:archive:v6",
+      "source_id": "src:kodak-1888-1910:archive",
+      "url": "https://library.torontomu.ca/asc/2011/02/feature-of-the-week-cameras-for-the-masses-kodak-the-snapshot/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:openai-2022-2026:fund:v6",
+      "source_id": "src:openai-2022-2026:fund",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:openai-2022-2026:price:v6",
+      "source_id": "src:openai-2022-2026:price",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:openai-2022-2026:stanford:v6",
+      "source_id": "src:openai-2022-2026:stanford",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-2010-2020:vw19:v6",
+      "source_id": "src:vw-2010-2020:vw19",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/weitere-informationen/wesentliche-zahlen.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-2010-2020:vwbrand:v6",
+      "source_id": "src:vw-2010-2020:vwbrand",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernbereiche/volkswagen-pkw.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-2010-2020:vwcost:v6",
+      "source_id": "src:vw-2010-2020:vwcost",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernabschluss/gewinn-und-verlustrechnung.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-2010-2020:vwrnd:v6",
+      "source_id": "src:vw-2010-2020:vwrnd",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/nachhaltige-wertsteigerung/forschung-und-entwicklung/f-e-kennzahlen.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-2010-2020:vwstructure:v6",
+      "source_id": "src:vw-2010-2020:vwstructure",
+      "url": "https://annualreport2019.volkswagenag.com/group-management-report/structure-and-business-activities.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-2010-2020:vwrev:v6",
+      "source_id": "src:vw-2010-2020:vwrev",
+      "url": "https://geschaeftsbericht2019.volkswagenag.com/anhang/erlaeuterungen-guv/umsatzerloese.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-kaefer-1950-1960:vw-beetle-history:v6",
+      "source_id": "src:vw-kaefer-1950-1960:vw-beetle-history",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:vw-kaefer-1950-1960:vw-beetle-series:v6",
+      "source_id": "src:vw-kaefer-1950-1960:vw-beetle-series",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:1900:0:v6",
+      "source_id": "src:decade:1900:0",
+      "url": "https://www.bpb.de/shop/zeitschriften/izpb/laendliche-raeume-343/312706/wirtschaftliche-vielfalt-laendlicher-raeume/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:1950:0:v6",
+      "source_id": "src:decade:1950:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:1960:0:v6",
+      "source_id": "src:decade:1960:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:1970:0:v6",
+      "source_id": "src:decade:1970:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:1980:0:v6",
+      "source_id": "src:decade:1980:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:1990:0:v6",
+      "source_id": "src:decade:1990:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:2000:0:v6",
+      "source_id": "src:decade:2000:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:2010:0:v6",
+      "source_id": "src:decade:2010:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:2020:0:v6",
+      "source_id": "src:decade:2020:0",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:decade:2020:1:v6",
+      "source_id": "src:decade:2020:1",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:0:v6",
+      "source_id": "src:archive:0",
+      "url": "https://library.fes.de/arbeit/pdf/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:1:v6",
+      "source_id": "src:archive:1",
+      "url": "https://www.wirtschaftsdienst.eu/archiv/jahr/1927.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:2:v6",
+      "source_id": "src:archive:2",
+      "url": "https://www.diw.de/de/diw_01.c.741220.de/publikationen/wochenbericht_retrospektiv__1928-2004.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:3:v6",
+      "source_id": "src:archive:3",
+      "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:4:v6",
+      "source_id": "src:archive:4",
+      "url": "https://www.bmel-statistik.de/publikationen/historische-agrarstatistik",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:5:v6",
+      "source_id": "src:archive:5",
+      "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:6:v6",
+      "source_id": "src:archive:6",
+      "url": "https://www.sec.gov/edgar/search/",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:7:v6",
+      "source_id": "src:archive:7",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    },
+    {
+      "id": "rel:archive:8:v6",
+      "source_id": "src:archive:8",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "edition": null,
+      "retrieved_at": null,
+      "published_at": null,
+      "license": null
+    }
+  ]
+}

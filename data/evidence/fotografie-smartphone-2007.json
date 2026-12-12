@@ -2,13 +2,7 @@
   "model_id": "fotografie-smartphone-2007",
   "items": [
     {
-      "id": "apple-photo-2007",
-      "source_id": "apple-iphone-original",
-      "year": 2007,
-      "scope": "USA",
-      "locator": "Ankündigung vom 9. Januar 2007, Kamera und Fotoverwaltungssoftware",
-      "claim": "Apple integrierte eine Kamera und Fotoverwaltung in ein Telefon mit Internetfunktionen.",
-      "status": "documented"
+      "$evidence": "ev:fotografie-smartphone-2007:apple-photo-2007"
     }
   ]
 }

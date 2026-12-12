@@ -7,3 +7,5 @@ Beim Track `evolution` suche fehlende Versionen und unterscheide typisierte Gesc
 Beim Track `orientation` priorisiere Destatis, VDA, Destatis-Input-Output-Rechnungen, OECD TiVA und Analytical AMNE, UN Comtrade, Bundesbank, Bundeskartellamt und Geschäftsberichte. Prüfe den Unterschied zwischen Waren und Dienstleistungen, Endprodukten und Vorleistungen, Zollgebiet und Unternehmenssitz. Konzernumsatz im Ausland, Produktion im Ausland, Ausfuhr aus Deutschland und Bruttoexporte am Produktionsstandort sind eigenständige Größen. Nenne Zähler, Nenner, Preisbasis, Währung und Gebietsstand. Bei fehlender belastbarer Paarung hinterlege eine Datenlücke.
 
 Liefere das vorgegebene JSON. Dokumentierte Zahlen belegen eine Beobachtung in der angegebenen Abgrenzung. Rekonstruktionen und Schätzungen brauchen Annahmen und Unsicherheit. Frei gewählte Szenarien bleiben hypothetisch. Verwende unbekannt für fehlende Werte. Der Entwurf dient der fachlichen Prüfung im Pull Request.
+
+Für Datenvorschläge, Originalwerte und Revisionen gelten die [Recherchevorgaben zum Datenfundament v7](data-foundation.md).

@@ -2,22 +2,10 @@
   "model_id": "handel-discount-1980",
   "items": [
     {
-      "id": "aldi-discount-1980",
-      "source_id": "aldi-south-history",
-      "year": 1980,
-      "scope": "Früheres Bundesgebiet",
-      "locator": "Unternehmenschronik, Eintrag 1980 und Einführung des Discountkonzepts",
-      "claim": "Aldi verband das Discountformat mit standardisierten Filialen und ergänzte 1980 bei neuen Standorten größere Parkflächen.",
-      "status": "documented"
+      "$evidence": "ev:handel-discount-1980:aldi-discount-1980"
     },
     {
-      "id": "lidl-discount-1973",
-      "source_id": "lidl-history",
-      "year": 1973,
-      "scope": "Früheres Bundesgebiet",
-      "locator": "Abschnitt zur ersten Lidl-Filiale in Ludwigshafen-Mundenheim",
-      "claim": "Lidl eröffnete 1973 eine erste deutsche Discountfiliale in Ludwigshafen-Mundenheim.",
-      "status": "documented"
+      "$evidence": "ev:handel-discount-1980:lidl-discount-1973"
     }
   ]
 }

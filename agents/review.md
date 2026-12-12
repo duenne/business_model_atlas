@@ -6,3 +6,5 @@
 - Pull Request erst nach Kontrolle mergen; Schema-/Referenzprüfung allein bestätigt keine historischen Fakten.
 
 - Unit Economics: Bezugseinheit, Bezugsperiode, Scope, Herstellererlös vs. Endkundenpreis, Kostenabgrenzung und Einheiten der Formeln fachlich prüfen. Szenarien sind keine Schätzungen oder Istwerte; unbekannte Werte bleiben null.
+
+Für Datenvorschläge, Originalwerte und Revisionen gelten die [Recherchevorgaben zum Datenfundament v7](data-foundation.md).

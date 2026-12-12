@@ -2,228 +2,196 @@
   "schema_version": 1,
   "sources": [
     {
-      "id": "mercedes-archive",
-      "publisher": "Mercedes-Benz Group",
-      "title": "Anfänge des Automobils und Vorgängerunternehmen",
-      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:mercedes-archive",
+        "mercedes-archive"
+      ]
     },
     {
-      "id": "ford-highland",
-      "publisher": "Ford Motor Company",
-      "title": "Highland Park Plant Legacy",
-      "url": "https://corporate.ford.com/corporate/corporate/articles/history/highland-park/",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:ford-highland",
+        "ford-highland"
+      ]
     },
     {
-      "id": "ford-museum",
-      "publisher": "The Henry Ford",
-      "title": "Ende und fünfzehnmillionstes Exemplar des Ford Model T",
-      "url": "https://www.thehenryford.org/collections/explore/artifact/165857",
-      "type": "Museumsobjekt"
+      "$source": [
+        "src:evolution:ford-museum",
+        "ford-museum"
+      ]
     },
     {
-      "id": "vw-beetle-history",
-      "publisher": "Volkswagen",
-      "title": "VW Käfer, das wahre Wunder",
-      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:vw-beetle-history",
+        "vw-beetle-history"
+      ]
     },
     {
-      "id": "vw-beetle-series",
-      "publisher": "Volkswagen",
-      "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
-      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:vw-beetle-series",
+        "vw-beetle-series"
+      ]
     },
     {
-      "id": "toyota-production",
-      "publisher": "Toyota Motor Corporation",
-      "title": "Toyota Production System",
-      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:toyota-production",
+        "toyota-production"
+      ]
     },
     {
-      "id": "toyota-history",
-      "publisher": "Toyota Motor Corporation",
-      "title": "History of Toyota · Inheritance and Evolution",
-      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:toyota-history",
+        "toyota-history"
+      ]
     },
     {
-      "id": "vw-production-2019",
-      "publisher": "Volkswagen",
-      "title": "Geschäftsbericht 2019 · Produktion",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/geschaeftsverlauf/produktion.html",
-      "type": "Geschäftsbericht"
+      "$source": [
+        "src:evolution:vw-production-2019",
+        "vw-production-2019"
+      ]
     },
     {
-      "id": "vw-ownership-2019",
-      "publisher": "Volkswagen",
-      "title": "Geschäftsbericht 2019 · Aktionärsstruktur",
-      "url": "https://geschaeftsbericht2019.volkswagenag.com/konzernlagebericht/aktie-und-anleihen/aktionaersstruktur.html",
-      "type": "Geschäftsbericht"
+      "$source": [
+        "src:evolution:vw-ownership-2019",
+        "vw-ownership-2019"
+      ]
     },
     {
-      "id": "vw-deliveries-2019",
-      "publisher": "Volkswagen",
-      "title": "Auslieferungen 2019 nach Absatzregion",
-      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-records-higher-deliveries-in-2019-16668",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:vw-deliveries-2019",
+        "vw-deliveries-2019"
+      ]
     },
     {
-      "id": "vw-electric",
-      "publisher": "Volkswagen",
-      "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
-      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:vw-electric",
+        "vw-electric"
+      ]
     },
     {
-      "id": "bmel-mechanization",
-      "publisher": "Bundesregierung / BMEL",
-      "title": "Grüner Bericht 1958",
-      "url": "https://www.bmel-statistik.de/fileadmin/daten/1200000-1958.pdf#page=18",
-      "type": "Amtlicher Bericht"
+      "$source": [
+        "src:evolution:bmel-mechanization",
+        "bmel-mechanization"
+      ]
     },
     {
-      "id": "ec-milk-quota",
-      "publisher": "Europäische Kommission",
-      "title": "Evaluierung der EU-Milchquoten",
-      "url": "https://agriculture.ec.europa.eu/system/files/2020-02/ext-eval-milk-quot-ei-exsum_2008_en_0.pdf#page=3",
-      "type": "Evaluierungsbericht"
+      "$source": [
+        "src:evolution:ec-milk-quota",
+        "ec-milk-quota"
+      ]
     },
     {
-      "id": "farm-census",
-      "publisher": "Destatis",
-      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
-      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001",
-      "type": "Amtliche Statistik"
+      "$source": [
+        "src:evolution:farm-census",
+        "farm-census"
+      ]
     },
     {
-      "id": "farm-thresholds",
-      "publisher": "Forschungsdatenzentren der Statistischen Ämter",
-      "title": "Landwirtschaftszählung · Erhebungsgrenzen",
-      "url": "https://www.forschungsdatenzentrum.de/de/agrar/lwz-h",
-      "type": "Amtliche Metadaten"
+      "$source": [
+        "src:evolution:farm-thresholds",
+        "farm-thresholds"
+      ]
     },
     {
-      "id": "farm-digital",
-      "publisher": "Deutscher Bundestag / TAB",
-      "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
-      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105",
-      "type": "Forschungsbericht"
+      "$source": [
+        "src:evolution:farm-digital",
+        "farm-digital"
+      ]
     },
     {
-      "id": "aldi-chronicle",
-      "publisher": "ALDI Nord",
-      "title": "ALDI Nord Chronik",
-      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:aldi-chronicle",
+        "aldi-chronicle"
+      ]
     },
     {
-      "id": "aldi-south-history",
-      "publisher": "ALDI SÜD",
-      "title": "Geschichte des Unternehmens",
-      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:aldi-south-history",
+        "aldi-south-history"
+      ]
     },
     {
-      "id": "retail-self-service",
-      "publisher": "Forschungsstelle für Zeitgeschichte in Hamburg / Michael Wildt",
-      "title": "Am Beginn der Konsumgesellschaft · Einkauf",
-      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184",
-      "type": "Historische Forschung"
+      "$source": [
+        "src:evolution:retail-self-service",
+        "retail-self-service"
+      ]
     },
     {
-      "id": "retail-competition",
-      "publisher": "Bundeskartellamt / Deutscher Bundestag",
-      "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
-      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72",
-      "type": "Amtlicher Bericht"
+      "$source": [
+        "src:evolution:retail-competition",
+        "retail-competition"
+      ]
     },
     {
-      "id": "lidl-history",
-      "publisher": "Lidl",
-      "title": "Unternehmenshistorie",
-      "url": "https://unternehmen.lidl.de/unser-antrieb/historie",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:lidl-history",
+        "lidl-history"
+      ]
     },
     {
-      "id": "rewe-digital",
-      "publisher": "Kölner Stadt-Anzeiger / REWE",
-      "title": "Interview zur Entwicklung von Liefer- und Abholservice",
-      "url": "https://www.presseportal.de/pm/66749/4893148",
-      "type": "Unternehmensauskunft"
+      "$source": [
+        "src:evolution:rewe-digital",
+        "rewe-digital"
+      ]
     },
     {
-      "id": "kodak-milestones",
-      "publisher": "Eastman Kodak",
-      "title": "Kodak Milestones",
-      "url": "https://www.kodak.com/en/company/page/milestones/",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:kodak-milestones",
+        "kodak-milestones"
+      ]
     },
     {
-      "id": "apple-iphone-original",
-      "publisher": "Apple",
-      "title": "Ankündigung des ersten iPhone",
-      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:apple-iphone-original",
+        "apple-iphone-original"
+      ]
     },
     {
-      "id": "ilford-manufacturing",
-      "publisher": "HARMAN Technology",
-      "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
-      "url": "https://www.ilfordphoto.com/about-us/",
-      "type": "Primärquelle"
+      "$source": [
+        "src:evolution:ilford-manufacturing",
+        "ilford-manufacturing"
+      ]
     },
     {
-      "id": "oecd-amne-2026",
-      "publisher": "OECD",
-      "title": "Analytical AMNE 2026 · Output, Value Added and Trade (XVEM)",
-      "url": "https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html",
-      "type": "Amtliches Input-Output-Modell"
+      "$source": [
+        "src:evolution:oecd-amne-2026",
+        "oecd-amne-2026"
+      ]
     },
     {
-      "id": "vda-exports",
-      "publisher": "VDA",
-      "title": "Jahreszahlen zum Export von Pkw aus Deutschland",
-      "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/export",
-      "type": "Verbandsstatistik"
+      "$source": [
+        "src:evolution:vda-exports",
+        "vda-exports"
+      ]
     },
     {
-      "id": "vda-production",
-      "publisher": "VDA",
-      "title": "Jahreszahlen zur Automobilproduktion",
-      "url": "https://www.vda.de/de/aktuelles/zahlen-und-daten/jahreszahlen/automobilproduktion",
-      "type": "Verbandsstatistik"
+      "$source": [
+        "src:evolution:vda-production",
+        "vda-production"
+      ]
     },
     {
-      "id": "un-comtrade",
-      "publisher": "United Nations Statistics Division",
-      "title": "UN Comtrade · veröffentlichte Warenhandelsdaten",
-      "url": "https://comtrade.un.org/en/",
-      "type": "Amtliche Außenhandelsstatistik"
+      "$source": [
+        "src:evolution:un-comtrade",
+        "un-comtrade"
+      ]
     },
     {
-      "id": "bundesbank-mne",
-      "publisher": "Deutsche Bundesbank",
-      "title": "Bestandsangaben zu Direktinvestitionen",
-      "url": "https://www.bundesbank.de/de/statistiken/aussenwirtschaft/direktinvestitionen/bestandsangaben-772320",
-      "type": "Amtliche Statistik"
+      "$source": [
+        "src:evolution:bundesbank-mne",
+        "bundesbank-mne"
+      ]
     },
     {
-      "id": "vw-50s-list-prices",
-      "publisher": "Volkswagen",
-      "title": "Käfer Preisentwicklung in Deutschland",
-      "type": "Unternehmensarchiv",
-      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/download#page=30"
+      "$source": [
+        "src:vw-beetle-pricelist",
+        "vw-50s-list-prices"
+      ]
     },
     {
-      "id": "nber-model-t",
-      "publisher": "Eli, Hausman und Rhode / NBER",
-      "title": "The Model T · Annual production",
-      "url": "https://www.nber.org/system/files/working_papers/w31454/w31454.pdf#page=24",
-      "type": "Wirtschaftshistorische Forschung"
+      "$source": [
+        "src:evolution:nber-model-t",
+        "nber-model-t"
+      ]
     }
   ]
 }

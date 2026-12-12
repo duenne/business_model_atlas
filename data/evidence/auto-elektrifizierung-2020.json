@@ -2,13 +2,7 @@
   "model_id": "auto-elektrifizierung-2020",
   "items": [
     {
-      "id": "vw-zwickau-2020",
-      "source_id": "vw-electric",
-      "year": 2020,
-      "scope": "Deutschland",
-      "locator": "Abschnitte zur vollständigen Umstellung und zum europaweiten ID.3-Start",
-      "claim": "Das Werk Zwickau wechselte zur E-Fahrzeugproduktion auf Basis des MEB. Volkswagen kündigte den ID.3-Start für mehrere europäische Märkte an.",
-      "status": "documented"
+      "$evidence": "ev:auto-elektrifizierung-2020:vw-zwickau-2020"
     }
   ]
 }

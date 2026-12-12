@@ -13,10 +13,10 @@
   "to": 1912,
   "sources": [
     {
-      "id": "mercedes-archive",
-      "title": "Anfänge des Automobils und Vorgängerunternehmen",
-      "type": "Primärquelle",
-      "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1886-1920.html"
+      "$source": [
+        "src:automobil-manufaktur-1900:mercedes-archive",
+        "mercedes-archive"
+      ]
     }
   ],
   "blocks": {

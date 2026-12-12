@@ -1,6 +1,21 @@
-# Business Model Atlas · v5
+# Business Model Atlas · v6
 
 Interaktive, quellenorientierte Geschäftsmodell-Bibliothek. GitHub Pages hostet ausschließlich die statisch generierte Seite; GitHub Actions führt die Recherche aus. Die vorhandenen Ford- und VW-Modelle sind vorläufige Rekonstruktionen mit übernommenen, noch auf genaue Fundstellen zu prüfenden Belegen. VW-Stückkosten sind ein Szenario, keine Istkosten.
+
+## Version 6 · Evolution und Marktorientierung
+
+**Evolution** öffnet die Familien Automobilherstellung, Landwirtschaft, Lebensmitteleinzelhandel und Fotografie. Familienzeitstrahl und Atlas-Zeitstrahl verwenden dasselbe Referenzjahr. Jede Phase öffnet ihre eigene Canvas und Unit Economics. Die Register **Evolution** und **Marktorientierung** verbinden das Geschäftsmodell mit Erhebungen, Übergängen und gegebenenfalls einem Economic Impact Profile. Die bestehende Startansicht öffnet weiterhin die Volkswagen-Canvas.
+
+Der Canvas-Vergleich hebt Unterschiede in erschlossenen Bausteinbeschreibungen hervor. Die Economic Orientation Map zeigt nur kombinierbare Beobachtungen zu Exportquote und importierten Vorleistungen. Qualitative Einordnungen und beobachtete Kennzahlen mit anderen Bezugsgrößen lassen sich separat öffnen. [Methodik, Startbestand und Roadmap](docs/business-model-evolution.md)
+
+```sh
+python3 scripts/evolution_research.py --plan --track evolution
+python3 scripts/evolution_research.py --plan --track orientation
+```
+
+Der Workflow `evolution-research.yml` kann auf `main` manuell gestartet werden. `EVOLUTION_RESEARCH_ENABLED=true` aktiviert den wöchentlichen Zeitplan. Pro Lauf sind eine Aufgabe, ein Responses-API-Aufruf, höchstens vier Web-Tool-Aufrufe und 5.200 Ausgabetokens vorgesehen. Ein offener Evolution-Recherche-PR pausiert weitere geplante Läufe. Der Workflow schreibt geprüfte Entwürfe in einen PR.
+
+Der Pages-Build läuft auf Ubuntu 24.04 mit Node 22. Die Chromium-Tests für v5 und v6 sind Voraussetzung für den Pages-Artefakt-Upload.
 
 ## Version 5 · Economic Impact Profile
 

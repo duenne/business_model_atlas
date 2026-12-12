@@ -1,0 +1,24 @@
+{
+  "id": "precision-orientation",
+  "schema_version": 1,
+  "target_type": "model",
+  "target_id": "agrar-praezision-2020",
+  "geography": "Deutschland",
+  "definition": "Typisierte Betriebe. Die Technologieeinschätzung stammt aus ausgewerteten Stichproben.",
+  "from": 2020,
+  "to": 2026,
+  "qualitative": [
+    {
+      "metric": "technology",
+      "from": 2022,
+      "to": 2022,
+      "text": "Satellitengestützte Maschinensteuerung und Farmmanagement nutzen digitale Infrastruktur. Aussagen zu Anbieter-, Lizenz- und Importabhängigkeit sind offen.",
+      "status": "documented",
+      "evidence_ids": [
+        "farm-digital-2022"
+      ]
+    }
+  ],
+  "observations": [],
+  "calculations": []
+}

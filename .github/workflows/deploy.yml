@@ -9,23 +9,27 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - run: python scripts/build.py
       - run: python -m pip install -r requirements-validation.txt
       - run: python -m unittest discover -s tests -p 'test_*.py'
-      - run: node --check app.js && node --check impact.js && node --check unit.js
-      - run: node tests/unit.test.js && node tests/impact.test.js
+      - run: node --check app.js && node --check impact.js && node --check evolution.js && node --check unit.js
+      - run: node tests/unit.test.js && node tests/impact.test.js && node tests/evolution.test.js
       - name: Test Atlas navigation in Chromium
-        if: github.event_name == 'pull_request'
         run: |
           npm install --prefix "$RUNNER_TEMP/atlas-browser" --no-audit --no-fund playwright@1.58.2
           "$RUNNER_TEMP/atlas-browser/node_modules/.bin/playwright" install --with-deps chromium
-          PLAYWRIGHT_MODULE="$RUNNER_TEMP/atlas-browser/node_modules/playwright/index.mjs" node tests/impact-browser.mjs
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/atlas-browser/node_modules/playwright/index.mjs"
+          node tests/impact-browser.mjs
+          node tests/evolution-browser.mjs
       - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:

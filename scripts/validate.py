@@ -122,9 +122,13 @@ def validate_all():
     return models
 
 if __name__=='__main__':
+    from evolution_data import compile_evolution
     from impact_data import compile_impact
     try:
         models = validate_all()
-        impact = compile_impact(read('data/index.json')['models'])
+        catalog = read('data/index.json')['models']
+        impact = compile_impact(catalog)
+        evolution = compile_evolution(catalog, impact)
         print(f'PASS: {len(models)} models, {len(impact["industries"])} industries and {len(impact["series"])} economic series validated')
+        print(f'PASS: {len(evolution["families"])} families and {len(evolution["transitions"])} transitions validated')
     except (ValueError, KeyError, TypeError, OSError) as exc: sys.exit(f'FAIL: {exc}')

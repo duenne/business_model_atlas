@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "metrics": {
+    "market": {
+      "label": "Absatzmarkt",
+      "unit": "Kategorie"
+    },
+    "export-quota": {
+      "label": "Exportquote",
+      "unit": "%"
+    },
+    "import-penetration": {
+      "label": "Importpenetration",
+      "unit": "%"
+    },
+    "imported-intermediate-share": {
+      "label": "Anteil importierter Vorleistungen",
+      "unit": "%"
+    },
+    "domestic-value-share": {
+      "label": "Inländische Wertschöpfung in Exporten",
+      "unit": "%"
+    },
+    "foreign-production-share": {
+      "label": "Auslandsproduktionsquote",
+      "unit": "%"
+    },
+    "ownership": {
+      "label": "Eigentümerstruktur",
+      "unit": "Kategorie"
+    },
+    "foreign-owned-output-share": {
+      "label": "Output ausländisch kontrollierter Unternehmen",
+      "unit": "%"
+    },
+    "technology": {
+      "label": "Technologie- und Lizenzabhängigkeit",
+      "unit": "Kategorie"
+    },
+    "critical-inputs": {
+      "label": "Herkunft kritischer Vorleistungen",
+      "unit": "Kategorie"
+    },
+    "supplier-concentration": {
+      "label": "Lieferantenkonzentration",
+      "unit": "%"
+    },
+    "buyer_concentration": {
+      "label": "Konzentration der Beschaffung",
+      "unit": "%"
+    },
+    "net-exports": {
+      "label": "Nettoexporte des Gütermarkts",
+      "unit": "Mio. USD"
+    },
+    "exported_vehicles": {
+      "label": "Ausgeführte Pkw",
+      "unit": "Pkw"
+    }
+  }
+}

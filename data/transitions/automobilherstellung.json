@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "automobilherstellung",
+  "links": [
+    {
+      "source": "automobil-manufaktur-1900",
+      "target": "ford-1920-1927",
+      "relation": "predecessor",
+      "from": 1920,
+      "to": 1920,
+      "geography": "Deutsches Kaiserreich und USA",
+      "note": "Chronologische Gegenüberstellung von Auftragsentwicklung und standardisierter Massenfertigung. Ein direkter Transfer bleibt offen.",
+      "drivers": [
+        "technology",
+        "scale"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "mercedes-1901",
+        "ford-assembly"
+      ]
+    },
+    {
+      "source": "vw-kaefer-1950-1960",
+      "target": "ford-1920-1927",
+      "relation": "successor",
+      "from": 1950,
+      "to": 1950,
+      "geography": "USA und Bundesrepublik Deutschland",
+      "note": "Zeitlich späteres Serienbeispiel mit anderem Produkt, Markt und Unternehmenskontext.",
+      "drivers": [
+        "scale",
+        "consumer_behavior"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "ford-model-t-end",
+        "beetle-1950-count"
+      ]
+    },
+    {
+      "source": "vw-kaefer-1950-1960",
+      "target": "auto-flexible-serie-1980",
+      "relation": "predecessor",
+      "from": 1980,
+      "to": 1980,
+      "geography": "Bundesrepublik Deutschland und Japan",
+      "note": "Vergleich von standardisierter Serienproduktion und bedarfsorientiertem Teilefluss. Eine Unternehmensnachfolge ist hier nicht belegt.",
+      "drivers": [
+        "technology",
+        "labor_productivity"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "beetle-1955-count",
+        "toyota-jit"
+      ]
+    },
+    {
+      "source": "auto-flexible-serie-1980",
+      "target": "vw-2010-2020",
+      "relation": "predecessor",
+      "from": 2010,
+      "to": 2010,
+      "geography": "Japan und internationales Produktionsnetz",
+      "note": "Welche flexiblen Produktionsprinzipien übernahmen globalisierte Mehrmarkenkonzerne?",
+      "drivers": [
+        "technology",
+        "globalization"
+      ],
+      "status": "unknown",
+      "evidence_ids": []
+    },
+    {
+      "source": "auto-elektrifizierung-2020",
+      "target": "vw-2010-2020",
+      "relation": "evolves_from",
+      "from": 2020,
+      "to": 2020,
+      "geography": "Deutschland; Werk Zwickau",
+      "note": "Der Standortwechsel zur Elektroserienfertigung ist im Konzernkontext belegt. Softwareerlöse und Auswirkungen auf die gesamte Branche bleiben offen.",
+      "drivers": [
+        "technology",
+        "capital",
+        "regulation"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "vw-zwickau-2020"
+      ]
+    },
+    {
+      "source": "auto-elektrifizierung-2020",
+      "target": "vw-2010-2020",
+      "relation": "coexists_with",
+      "from": 2020,
+      "to": 2020,
+      "geography": "Deutschland und international",
+      "note": "Die elektrische Serie beginnt 2020 innerhalb des überlappenden Konzernzeitraums.",
+      "drivers": [
+        "technology",
+        "globalization"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "vw-zwickau-2020",
+        "vw-global-deliveries"
+      ]
+    }
+  ]
+}

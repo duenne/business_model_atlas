@@ -1,0 +1,226 @@
+{
+  "id": "vw-kaefer-1950-1960",
+  "company": "Volkswagen Typ 1",
+  "title": "Käfer und industrielle Serienfertigung",
+  "industry": "Automobilindustrie",
+  "region": "Bundesrepublik Deutschland (vor 1990); Werk Wolfsburg",
+  "status": "Historischer Anker",
+  "research_status": "source_linked",
+  "intro": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1955,
+  "from": 1950,
+  "to": 1960,
+  "sources": [
+    {
+      "id": "vw-beetle-history",
+      "title": "VW Käfer, das wahre Wunder",
+      "type": "Primärquelle",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/vw-kaefer-das-wahre-wunder-2356"
+    },
+    {
+      "id": "vw-beetle-series",
+      "title": "Beginn und Auslaufen der Käfer-Serienproduktion",
+      "type": "Primärquelle",
+      "url": "https://www.volkswagen-newsroom.com/en/press-releases/75-years-ago-in-wolfsburg-start-of-series-production-of-the-volkswagen-beetle-6732"
+    },
+    {
+      "id": "vw-50s-list-prices",
+      "title": "Käfer Preisentwicklung in Deutschland",
+      "type": "Unternehmensarchiv",
+      "url": "https://www.volkswagen-newsroom.com/de/vw-kaefer-das-wahre-wunder-2341/download#page=30"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Fortlaufende Serienmontage"
+      ],
+      "detail": "Die belegten kumulierten Stückzahlen zeigen das Auflaufen der Fertigung im Wolfsburger Werk.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-beetle-history"
+      ],
+      "evidence_ids": [
+        "beetle-1955-count"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Serienwerk und standardisierte Fahrzeugarchitektur"
+      ],
+      "detail": "Die Produktion lässt sich an einem einheitlichen Typ und einem zentralen Werk beobachten.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-beetle-history"
+      ],
+      "evidence_ids": [
+        "beetle-1955-count"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Ein weit verbreiteter Personenwagen"
+      ],
+      "detail": "Die aufeinanderfolgenden Produktionsmeilensteine zeigen die Skalierung des angebotenen Fahrzeugs.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-beetle-history"
+      ],
+      "evidence_ids": [
+        "beetle-1955-count"
+      ],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Inlandsvertrieb und Export"
+      ],
+      "detail": "Der Werksausstoß wurde auch auf Auslandsmärkten abgesetzt. Länderspezifische Vertragsdaten sind offen.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-beetle-series"
+      ],
+      "evidence_ids": [
+        "beetle-export"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [
+    {
+      "label": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
+      "value": 1000000,
+      "unit": "Fahrzeuge",
+      "year": 1955,
+      "scope": "Bundesrepublik Deutschland (vor 1990)",
+      "source_id": "vw-beetle-history",
+      "evidence_id": "beetle-1955-count",
+      "status": "documented"
+    },
+    {
+      "label": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
+      "value": 100000,
+      "unit": "Fahrzeuge",
+      "year": 1950,
+      "scope": "Bundesrepublik Deutschland (vor 1990)",
+      "source_id": "vw-beetle-history",
+      "evidence_id": "beetle-1950-count",
+      "status": "documented"
+    }
+  ],
+  "open_questions": [
+    "Welche Ausstattungslinien sind preislich vergleichbar?",
+    "Wie verteilen sich Verkäufe, Export und Auslandsmontage?"
+  ],
+  "unit_economics": {
+    "unit": "Fahrzeug",
+    "currency": "DEM",
+    "period": "Referenz 1955",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "list-price",
+        "label": "Listenpreis Standard-Käfer 1200 (1954)",
+        "unit": "DEM",
+        "status": "evidence",
+        "value": 3950,
+        "evidence_id": "beetle-list-price-1954",
+        "note": "Herstellerliste für die Standardvariante. Unterschied zum Nettoerlös und zum Erlös je Werkstück bleibt offen."
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    },
+    "extra": [
+      {
+        "label": "Historischer Listenpreis 1954",
+        "unit": "DEM",
+        "formula": "list-price"
+      }
+    ]
+  }
+}

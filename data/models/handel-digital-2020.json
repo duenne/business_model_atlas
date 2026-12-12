@@ -1,0 +1,184 @@
+{
+  "id": "handel-digital-2020",
+  "company": "Digitaler Lebensmittelhandel",
+  "title": "Digitaler und automatisierter Handel",
+  "industry": "Lebensmitteleinzelhandel",
+  "region": "Deutschland; Beispiel REWE",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "REWE bündelte Onlinebestellungen in Liefer- und Abholangeboten und meldete für 2020 einen höheren Onlineanteil.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 2020,
+  "from": 2020,
+  "to": 2026,
+  "sources": [
+    {
+      "id": "rewe-digital",
+      "title": "Interview zur Entwicklung von Liefer- und Abholservice",
+      "type": "Unternehmensauskunft",
+      "url": "https://www.presseportal.de/pm/66749/4893148"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Auftragsannahme und Kommissionierung"
+      ],
+      "detail": "An der Schnittstelle zwischen Marktbetrieb und Zustellung entsteht ein eigener Fulfillmentprozess.",
+      "status": "reconstruction",
+      "source_ids": [
+        "rewe-digital"
+      ],
+      "evidence_ids": [
+        "retail-online-2020"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Digitaler Bestellkontakt"
+      ],
+      "detail": "Ein Teil des Einkaufs findet vor dem Besuch einer Abholstelle oder vor der Zustellung statt.",
+      "status": "reconstruction",
+      "source_ids": [
+        "rewe-digital"
+      ],
+      "evidence_ids": [
+        "retail-online-2020"
+      ],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Onlinebestellung mit Lieferung oder Abholung"
+      ],
+      "detail": "REWE verband digitale Bestellung mit Liefer- und Abholangeboten.",
+      "status": "reconstruction",
+      "source_ids": [
+        "rewe-digital"
+      ],
+      "evidence_ids": [
+        "retail-online-2020"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [
+    {
+      "label": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
+      "value": 2,
+      "unit": "%",
+      "year": 2020,
+      "scope": "Deutschland",
+      "source_id": "rewe-digital",
+      "evidence_id": "retail-online-share-2020",
+      "status": "documented"
+    }
+  ],
+  "open_questions": [
+    "Welche Standorte setzen automatische Kommissionierung ein?",
+    "Welche Kosten je Auftrag entstehen in Lager, Markt und letzter Meile?"
+  ],
+  "unit_economics": {
+    "unit": "Onlinebestellung",
+    "currency": "EUR",
+    "period": "Referenz 2020",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

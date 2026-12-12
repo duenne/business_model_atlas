@@ -8,6 +8,7 @@ const AtlasImpact = (() => {
         fiscal: 'Staatsfinanzen und Sozialversicherung',
         capital: 'Investitionen und Innovation',
         environment: 'Umwelt',
+        orientation: 'Marktorientierung',
         sources: 'Quellen',
     };
     const states = {
@@ -44,7 +45,7 @@ const AtlasImpact = (() => {
     }
 
     function create(data, options) {
-        const {element, models, year, chooseYear, chooseModel, setMode, esc, safeUrl, fmt, opt} = options;
+        const {element, models, year, chooseYear, chooseModel, setMode, esc, safeUrl, fmt, opt, orientationView} = options;
         const profiles = [...data.industries, ...data.economies];
         const profileIndex = new Map(profiles.map(profile => [profile.id, profile]));
         const modelIndex = new Map(models.map(model => [model.id, model]));
@@ -412,6 +413,7 @@ const AtlasImpact = (() => {
                 ? ['overview','employment','value','sources']
                 : Object.keys(tabs);
             const details = tab === 'overview' ? overview(profile, y) : tab === 'sources' ? sourcePanel(profile, y)
+                : tab === 'orientation' ? orientationView?.(profile.id,y)
                 : Object.entries(metrics).filter(([key, m]) => m.tab === tab &&
                     (!macro || metricSeries(profile, m.derived?.inputs[0] || key)))
                     .map(([key]) => metricDetail(profile, key, y)).join('');
@@ -429,7 +431,7 @@ const AtlasImpact = (() => {
                 ${details || '<p class="scope">Für dieses Register sind keine Reihen erschlossen.</p>'}</div>`;
         }
 
-        return {render, modelLinks, decadeLinks, bindLinks};
+        return {render, modelLinks, decadeLinks, bindLinks, openProfile};
     }
 
     return {create, calculateFiscal, compatible};

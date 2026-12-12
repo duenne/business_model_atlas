@@ -1,0 +1,173 @@
+{
+  "id": "auto-elektrifizierung-2020",
+  "company": "Volkswagen Zwickau",
+  "title": "Elektrifizierung und Software",
+  "industry": "Automobilindustrie",
+  "region": "Deutschland; Werk Zwickau, europäischer Absatz",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Das Werk Zwickau wechselte zur E-Fahrzeugproduktion auf Basis des MEB. Volkswagen kündigte den ID.3-Start für mehrere europäische Märkte an.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 2020,
+  "from": 2020,
+  "to": 2026,
+  "sources": [
+    {
+      "id": "vw-electric",
+      "title": "Umstellung des Zwickauer Werks auf Elektrofahrzeuge",
+      "type": "Primärquelle",
+      "url": "https://www.volkswagen-newsroom.com/de/pressemitteilungen/transformation-schreitet-voran-fahrzeugwerk-zwickau-produziert-nur-noch-elektro-modelle-6154"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Umbau auf Elektrofahrzeugfertigung"
+      ],
+      "detail": "Der Standort wechselte 2020 zur Produktion von Elektromodellen.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-electric"
+      ],
+      "evidence_ids": [
+        "vw-zwickau-2020"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Modularer Elektrobaukasten"
+      ],
+      "detail": "Die MEB-Architektur dient als Basis mehrerer Fahrzeugmodelle.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-electric"
+      ],
+      "evidence_ids": [
+        "vw-zwickau-2020"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Europäischer Marktstart"
+      ],
+      "detail": "Volkswagen plante die Markteinführung des ID.3 in mehreren europäischen Ländern.",
+      "status": "reconstruction",
+      "source_ids": [
+        "vw-electric"
+      ],
+      "evidence_ids": [
+        "vw-zwickau-2020"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Wie lassen sich Softwareerlöse, Softwareentwicklung und Zulieferabhängigkeit getrennt erfassen?",
+    "Wie groß ist die Batteriewertschöpfung im Inland?"
+  ],
+  "unit_economics": {
+    "unit": "Elektrofahrzeug",
+    "currency": "EUR",
+    "period": "Referenz 2020",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "EUR",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

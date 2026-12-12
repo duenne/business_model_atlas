@@ -1,0 +1,399 @@
+{
+  "id": "de-auto-orientation",
+  "schema_version": 1,
+  "target_type": "industry",
+  "target_id": "de-auto-2010",
+  "geography": "Deutschland",
+  "definition": "C29 am Standort Deutschland. AAMNE, TiVA und Zollstatistik sind in der jeweiligen Reihe abgegrenzt; HS 8703 beschreibt einen Endproduktmarkt.",
+  "from": 2010,
+  "to": 2020,
+  "qualitative": [
+    {
+      "metric": "market",
+      "from": 2019,
+      "to": 2019,
+      "text": "Internationaler Absatz. Der VDA erfasst physische Pkw-Ausfuhren aus deutscher Produktion.",
+      "status": "documented",
+      "evidence_ids": [
+        "vda-unit-export-2019"
+      ],
+      "category": "international"
+    }
+  ],
+  "observations": [
+    "vda-export-count-2019"
+  ],
+  "calculations": [
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2010-exports",
+        "amne-c29-2010-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2010-intermediate-imports",
+        "amne-c29-2010-output",
+        "amne-c29-2010-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2010-foreign-owned-output",
+        "amne-c29-2010-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2010",
+        "impact/de-auto-2010-exports:2010"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2011-exports",
+        "amne-c29-2011-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2011-intermediate-imports",
+        "amne-c29-2011-output",
+        "amne-c29-2011-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2011-foreign-owned-output",
+        "amne-c29-2011-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2011",
+        "impact/de-auto-2010-exports:2011"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2012-exports",
+        "amne-c29-2012-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2012-intermediate-imports",
+        "amne-c29-2012-output",
+        "amne-c29-2012-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2012-foreign-owned-output",
+        "amne-c29-2012-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2012",
+        "impact/de-auto-2010-exports:2012"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2013-exports",
+        "amne-c29-2013-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2013-intermediate-imports",
+        "amne-c29-2013-output",
+        "amne-c29-2013-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2013-foreign-owned-output",
+        "amne-c29-2013-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2013",
+        "impact/de-auto-2010-exports:2013"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2014-exports",
+        "amne-c29-2014-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2014-intermediate-imports",
+        "amne-c29-2014-output",
+        "amne-c29-2014-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2014-foreign-owned-output",
+        "amne-c29-2014-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2014",
+        "impact/de-auto-2010-exports:2014"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2015-exports",
+        "amne-c29-2015-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2015-intermediate-imports",
+        "amne-c29-2015-output",
+        "amne-c29-2015-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2015-foreign-owned-output",
+        "amne-c29-2015-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2015",
+        "impact/de-auto-2010-exports:2015"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2016-exports",
+        "amne-c29-2016-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2016-intermediate-imports",
+        "amne-c29-2016-output",
+        "amne-c29-2016-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2016-foreign-owned-output",
+        "amne-c29-2016-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2016",
+        "impact/de-auto-2010-exports:2016"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2017-exports",
+        "amne-c29-2017-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2017-intermediate-imports",
+        "amne-c29-2017-output",
+        "amne-c29-2017-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2017-foreign-owned-output",
+        "amne-c29-2017-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2017",
+        "impact/de-auto-2010-exports:2017"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2018-exports",
+        "amne-c29-2018-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2018-intermediate-imports",
+        "amne-c29-2018-output",
+        "amne-c29-2018-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2018-foreign-owned-output",
+        "amne-c29-2018-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2018",
+        "impact/de-auto-2010-exports:2018"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2019-exports",
+        "amne-c29-2019-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2019-intermediate-imports",
+        "amne-c29-2019-output",
+        "amne-c29-2019-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2019-foreign-owned-output",
+        "amne-c29-2019-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2019",
+        "impact/de-auto-2010-exports:2019"
+      ]
+    },
+    {
+      "metric": "export-quota",
+      "definition": "AAMNE-Bruttoexporte geteilt durch den Bruttoproduktionswert der nationalen Branche C29.",
+      "evidence_ids": [
+        "amne-c29-2020-exports",
+        "amne-c29-2020-output"
+      ]
+    },
+    {
+      "metric": "imported-intermediate-share",
+      "definition": "Direkt importierte Vorleistungen geteilt durch die aus GO minus GVA abgeleiteten gesamten Vorleistungen im AAMNE-Kontensystem.",
+      "evidence_ids": [
+        "amne-c29-2020-intermediate-imports",
+        "amne-c29-2020-output",
+        "amne-c29-2020-gross-value-added"
+      ]
+    },
+    {
+      "metric": "foreign-owned-output-share",
+      "definition": "Anteil ausländisch kontrollierter Unternehmen am C29-Produktionswert in Deutschland.",
+      "evidence_ids": [
+        "amne-c29-2020-foreign-owned-output",
+        "amne-c29-2020-output"
+      ]
+    },
+    {
+      "metric": "domestic-value-share",
+      "definition": "In Deutschland entstandene Wertschöpfung geteilt durch Bruttoexporte (OECD TiVA 2025, C29).",
+      "evidence_ids": [
+        "impact/de-auto-2010-domestic-export-gva:2020",
+        "impact/de-auto-2010-exports:2020"
+      ]
+    },
+    {
+      "metric": "net-exports",
+      "definition": "Warenhandelsbilanz des Endproduktmarkts HS 8703. Ausfuhr FOB minus Einfuhr CIF gemäß Zollstatistik.",
+      "evidence_ids": [
+        "comtrade-de-8703-x",
+        "comtrade-de-8703-m"
+      ]
+    }
+  ]
+}

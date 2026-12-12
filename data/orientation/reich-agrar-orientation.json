@@ -1,0 +1,13 @@
+{
+  "id": "reich-agrar-orientation",
+  "schema_version": 1,
+  "target_type": "industry",
+  "target_id": "reich-agrar-1900",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Landwirtschaft in den damaligen Reichsgrenzen. Zollgebiet, Reichsgebiet und Absatz einzelner Agrarprodukte erfordern jeweils eigene Abgrenzungen.",
+  "from": 1900,
+  "to": 1909,
+  "qualitative": [],
+  "observations": [],
+  "calculations": []
+}

@@ -1,0 +1,66 @@
+{
+  "id": "lebensmitteleinzelhandel",
+  "schema_version": 1,
+  "title": "Lebensmitteleinzelhandel",
+  "description": "Bedienung, Selbstbedienung, Discountfilialen und digitale Bestellung als überlappende Handelsformen.",
+  "members": [
+    {
+      "model_id": "handel-nachbarschaft-1930",
+      "kind": "typology",
+      "research_stage": "draft",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "handel-supermarkt-1960",
+      "kind": "typology",
+      "research_stage": "anchor",
+      "lifecycle": [
+        {
+          "status": "growing",
+          "geography": "Früheres Bundesgebiet",
+          "reason": "Die historische Auswertung belegt umfangreiche Ladenumbauten bei Edeka.",
+          "evidence_ids": [
+            "retail-self-service-1957",
+            "retail-self-service-count"
+          ],
+          "from": 1957,
+          "to": 1957
+        }
+      ],
+      "indicators": [
+        "retail-self-service-count"
+      ],
+      "impact_links": []
+    },
+    {
+      "model_id": "handel-discount-1980",
+      "kind": "typology",
+      "research_stage": "anchor",
+      "lifecycle": [],
+      "indicators": [],
+      "impact_links": []
+    },
+    {
+      "model_id": "handel-aldi-lidl-2010",
+      "kind": "case",
+      "research_stage": "anchor",
+      "lifecycle": [],
+      "indicators": [
+        "retail-buyer-concentration"
+      ],
+      "impact_links": []
+    },
+    {
+      "model_id": "handel-digital-2020",
+      "kind": "case",
+      "research_stage": "draft",
+      "lifecycle": [],
+      "indicators": [
+        "retail-online-share-2020"
+      ],
+      "impact_links": []
+    }
+  ]
+}

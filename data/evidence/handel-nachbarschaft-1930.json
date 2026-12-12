@@ -1,0 +1,14 @@
+{
+  "model_id": "handel-nachbarschaft-1930",
+  "items": [
+    {
+      "id": "retail-neighborhood",
+      "source_id": "aldi-chronicle",
+      "year": 1930,
+      "scope": "Deutsches Reich",
+      "locator": "Unternehmensanfänge mit dem Essener Familiengeschäft, Dekadenbezug der Typisierung",
+      "claim": "Eine einzelne Verkaufsstelle und ein Familienbetrieb sind für den Ursprung des Fallbeispiels belegt.",
+      "status": "documented"
+    }
+  ]
+}

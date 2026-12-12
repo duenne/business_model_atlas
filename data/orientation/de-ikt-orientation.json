@@ -1,0 +1,13 @@
+{
+  "id": "de-ikt-orientation",
+  "schema_version": 1,
+  "target_type": "industry",
+  "target_id": "de-ikt-2010",
+  "geography": "Deutschland",
+  "definition": "IKT nach ZEW. Hardware und Dienstleistungen brauchen getrennte Außenhandelsdefinitionen.",
+  "from": 2010,
+  "to": 2020,
+  "qualitative": [],
+  "observations": [],
+  "calculations": []
+}

@@ -1,0 +1,168 @@
+{
+  "id": "fotografie-smartphone-2007",
+  "company": "Apple iPhone",
+  "title": "Smartphone-Fotografie",
+  "industry": "Fotografie",
+  "region": "USA; Fall der frühen iPhone-Einführung",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Apple integrierte eine Kamera und Fotoverwaltung in ein Telefon mit Internetfunktionen.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 2007,
+  "from": 2007,
+  "to": 2026,
+  "sources": [
+    {
+      "id": "apple-iphone-original",
+      "title": "Ankündigung des ersten iPhone",
+      "type": "Primärquelle",
+      "url": "https://www.apple.com/de/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Kamerasensor und Fotoverwaltungssoftware"
+      ],
+      "detail": "Die Fotoanwendung verbindet Hardware und Software auf dem Gerät.",
+      "status": "reconstruction",
+      "source_ids": [
+        "apple-iphone-original"
+      ],
+      "evidence_ids": [
+        "apple-photo-2007"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Kamera als Funktion eines vernetzten Telefons"
+      ],
+      "detail": "Die integrierte Kamera gehört zu einem Bündel aus Telefon, Internetfunktionen und Fotoverwaltung.",
+      "status": "reconstruction",
+      "source_ids": [
+        "apple-iphone-original"
+      ],
+      "evidence_ids": [
+        "apple-photo-2007"
+      ],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Welcher Anteil der Hardware- oder Plattformökonomie lässt sich der Fotografie zurechnen?"
+  ],
+  "unit_economics": {
+    "unit": "Smartphone",
+    "currency": "USD",
+    "period": "Referenz 2007",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "USD",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "USD",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "USD",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

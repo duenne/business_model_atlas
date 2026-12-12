@@ -1,0 +1,52 @@
+.evolution-panel h2 { margin: 14px 0 6px; }
+.evolution-panel h3 { margin-block: 10px 6px; }
+.evolution-panel .secondary-button { margin-block: 6px; }
+.evolution-filter { max-width: 32rem; margin-block: 8px; }
+.evolution-tabs { margin-block: 14px; flex-wrap: wrap; }
+.evolution-tabs button { white-space: normal; }
+.evolution-year, .evolution-axis { display: flex; justify-content: space-between; gap: 12px; }
+.evolution-year { font-weight: bold; }
+#family-year { display: block; width: 100%; accent-color: var(--indigo); min-height: 28px; }
+.evolution-axis { font-size: .85rem; }
+.evolution-timeline, .evolution-lifecycle { list-style: none; padding: 0; margin: 14px 0; }
+.evolution-timeline li { border-inline-start: 3px solid var(--line); padding: 8px 14px; margin-block: 10px; }
+.evolution-timeline li.in-period { border-inline-start-color: var(--indigo); background: var(--panel); }
+.evolution-timeline li h3 { margin-block: 3px; }
+.evolution-timeline li > div small { display: block; }
+.evolution-lifecycle li { margin-block: 10px; }
+.evolution-lifebar { position: relative; min-height: 12px; background: var(--panel); border: 1px solid var(--line); }
+.evolution-lifebar span { position: absolute; inset-block: 0; min-width: 4px; background: var(--petrol); }
+.evolution-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; margin-block: 10px; }
+.canvas-comparison-row { padding: 10px; margin-block: 8px; border: 1px solid var(--line); border-radius: 8px; }
+.canvas-comparison-row.different { border-inline-start: 5px solid var(--indigo); }
+.canvas-comparison-row.open { background: var(--panel); }
+.canvas-comparison-row h4 small { display: inline-block; margin-inline-start: 8px; font-weight: normal; }
+.canvas-comparison-row ul { margin: 0; padding-inline-start: 18px; }
+.orientation-chart { width: min(100%, 620px); margin-block: 16px; }
+.orientation-axis-y, .orientation-axis-x { font-size: .85rem; margin-block: 4px; }
+.orientation-axis-x { display: flex; justify-content: space-between; gap: 5px; }
+.orientation-plane {
+    position: relative; height: clamp(150px, 30vw, 280px); margin-inline: 8px;
+    border: 1px solid var(--line); background-color: var(--panel);
+    background-image: linear-gradient(to right, var(--line) 1px, transparent 1px),
+                      linear-gradient(to top, var(--line) 1px, transparent 1px);
+    background-size: 25% 25%;
+}
+.orientation-y-max, .orientation-y-min { position: absolute; inset-inline-start: 4px; font-size: .75rem; }
+.orientation-y-max { inset-block-start: 2px; }
+.orientation-y-min { inset-block-end: 2px; }
+.orientation-dot {
+    display: grid; place-items: center; position: absolute;
+    inset-inline-start: var(--orientation-x); inset-block-end: var(--orientation-y);
+    transform: translate(-50%, 50%); width: 36px; height: 36px;
+    background: transparent; border: 0;
+}
+.orientation-dot span { width: 14px; height: 14px; border: 2px solid var(--white); border-radius: 50%; background: var(--petrol); }
+.orientation-dot[aria-pressed="true"] span { background: var(--indigo); outline: 2px solid var(--indigo); }
+.orientation-dot:focus-visible { outline: 2px solid var(--indigo); }
+.evolution-orientation > p { margin-bottom: 8px; }
+@media (max-width: 600px) {
+    .canvas-comparison-row { padding: 8px; }
+    .evolution-pair { gap: 8px; }
+    #evolutionView > .evolution-panel > .evolution-pair:has(select) { grid-template-columns: 1fr; }
+}

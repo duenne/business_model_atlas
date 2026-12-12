@@ -1,0 +1,178 @@
+{
+  "id": "handel-discount-1980",
+  "company": "Lebensmitteldiscount",
+  "title": "Discount-Handel",
+  "industry": "Lebensmitteleinzelhandel",
+  "region": "Früheres Bundesgebiet; Aldi und Lidl als Beispiele",
+  "status": "Historischer Anker",
+  "research_status": "source_linked",
+  "intro": "Aldi verband das Discountformat mit standardisierten Filialen und ergänzte 1980 bei neuen Standorten größere Parkflächen.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1980,
+  "from": 1973,
+  "to": 1989,
+  "sources": [
+    {
+      "id": "aldi-south-history",
+      "title": "Geschichte des Unternehmens",
+      "type": "Primärquelle",
+      "url": "https://www.aldi-sued.de/unternehmen/ueber-uns"
+    },
+    {
+      "id": "lidl-history",
+      "title": "Unternehmenshistorie",
+      "type": "Primärquelle",
+      "url": "https://unternehmen.lidl.de/unser-antrieb/historie"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Ladenstandorte und wiederholbares Filialformat"
+      ],
+      "detail": "Die Ausweitung des Formats stützt sich auf wiederholbare Standorte und Abläufe.",
+      "status": "reconstruction",
+      "source_ids": [
+        "aldi-south-history"
+      ],
+      "evidence_ids": [
+        "aldi-discount-1980"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Preisorientierter Einkauf"
+      ],
+      "detail": "Das Discountformat bündelt den Einkauf auf ein preisorientiertes Angebot.",
+      "status": "reconstruction",
+      "source_ids": [
+        "aldi-south-history"
+      ],
+      "evidence_ids": [
+        "aldi-discount-1980"
+      ],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Filialnetz mit standardisierten Läden"
+      ],
+      "detail": "Die Chronik verweist auf Filialen mit größerem Parkplatzangebot.",
+      "status": "reconstruction",
+      "source_ids": [
+        "aldi-south-history"
+      ],
+      "evidence_ids": [
+        "aldi-discount-1980"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Wie entwickelten sich Sortimentsumfang, Personalbesetzung und Aktionsangebote?"
+  ],
+  "unit_economics": {
+    "unit": "Warenkorb",
+    "currency": "DEM",
+    "period": "Referenz 1980",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

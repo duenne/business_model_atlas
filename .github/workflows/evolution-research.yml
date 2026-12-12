@@ -1,0 +1,105 @@
+name: Research model evolution and orientation
+on:
+  workflow_dispatch:
+    inputs:
+      track:
+        description: Optional research track
+        type: choice
+        options: [auto, evolution, orientation]
+        default: auto
+      task:
+        description: Optional task ID from research/evolution-backlog.json
+        type: string
+  schedule:
+    - cron: '21 7 * * 2'
+permissions:
+  contents: read
+concurrency:
+  group: atlas-evolution-research
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.EVOLUTION_RESEARCH_ENABLED == 'true')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      proceed: ${{ steps.review_queue.outputs.proceed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: review_queue
+        name: Check for open evolution proposals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            open_heads=$(gh pr list --state open --limit 100 --json headRefName --jq '.[].headRefName')
+            if grep -q '^research/evolution-' <<< "$open_heads"; then
+              echo 'proceed=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo 'proceed=true' >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.review_queue.outputs.proceed == 'true'
+        with:
+          python-version: '3.12'
+      - name: Research one task and validate evidence
+        if: steps.review_queue.outputs.proceed == 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5-mini' }}
+          TRACK: ${{ inputs.track }}
+          TASK: ${{ inputs.task }}
+        run: |
+          args=(--task "$TASK")
+          if [ -n "$TRACK" ] && [ "$TRACK" != "auto" ]; then args+=(--track "$TRACK"); fi
+          python scripts/evolution_research.py "${args[@]}"
+          python scripts/validate.py
+          git add -- research/evolution-proposals/
+          git diff --cached --binary > "$RUNNER_TEMP/evolution-research.patch"
+      - uses: actions/upload-artifact@v4
+        if: steps.review_queue.outputs.proceed == 'true'
+        with:
+          name: evolution-research-patch
+          path: ${{ runner.temp }}/evolution-research.patch
+  propose:
+    needs: research
+    if: needs.research.outputs.proceed == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: evolution-research-patch
+          path: ${{ runner.temp }}
+      - name: Submit proposal for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          patch="$RUNNER_TEMP/evolution-research.patch"
+          if [ ! -s "$patch" ]; then echo 'No proposal'; exit 0; fi
+          git apply --check --index "$patch"
+          git apply --index "$patch"
+          if git diff --cached --name-status | grep -Ev $'^A\tresearch/evolution-proposals/[a-z0-9-]+\.json$'; then
+            echo 'Unexpected staged path or operation'
+            exit 1
+          fi
+          python scripts/validate.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          branch="research/evolution-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$branch"
+          git commit -m 'Research: propose business model evolution evidence'
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title 'Research proposal: business model evolution and market orientation' --body 'Review original sources, scope and proposed relationships. Promote approved evidence to the corresponding public data files in a reviewed commit.'

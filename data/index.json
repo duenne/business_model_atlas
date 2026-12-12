@@ -54,6 +54,150 @@
       "from": 2022,
       "to": 2026,
       "path": "data/models/openai-2022-2026.json"
+    },
+    {
+      "id": "automobil-manufaktur-1900",
+      "company": "Frühe Automobilhersteller",
+      "title": "Automobil-Manufaktur um 1900",
+      "industry": "Automobilindustrie",
+      "from": 1895,
+      "to": 1912,
+      "path": "data/models/automobil-manufaktur-1900.json"
+    },
+    {
+      "id": "vw-kaefer-1950-1960",
+      "company": "Volkswagen Typ 1",
+      "title": "Käfer und industrielle Serienfertigung",
+      "industry": "Automobilindustrie",
+      "from": 1950,
+      "to": 1960,
+      "path": "data/models/vw-kaefer-1950-1960.json"
+    },
+    {
+      "id": "auto-flexible-serie-1980",
+      "company": "Toyota",
+      "title": "Flexible Serienproduktion",
+      "industry": "Automobilindustrie",
+      "from": 1980,
+      "to": 1990,
+      "path": "data/models/auto-flexible-serie-1980.json"
+    },
+    {
+      "id": "auto-elektrifizierung-2020",
+      "company": "Volkswagen Zwickau",
+      "title": "Elektrifizierung und Software",
+      "industry": "Automobilindustrie",
+      "from": 2020,
+      "to": 2026,
+      "path": "data/models/auto-elektrifizierung-2020.json"
+    },
+    {
+      "id": "agrar-mechanisierung-1950",
+      "company": "Mechanisierter Familienbetrieb",
+      "title": "Mechanisierung der Landwirtschaft",
+      "industry": "Landwirtschaft",
+      "from": 1950,
+      "to": 1960,
+      "path": "data/models/agrar-mechanisierung-1950.json"
+    },
+    {
+      "id": "agrar-spezialisierung-1980",
+      "company": "Spezialisierter Milchbetrieb",
+      "title": "Spezialisierung unter der Milchquote",
+      "industry": "Landwirtschaft",
+      "from": 1980,
+      "to": 1989,
+      "path": "data/models/agrar-spezialisierung-1980.json"
+    },
+    {
+      "id": "agrar-kapital-2010",
+      "company": "Kapitalintensiver Agrarbetrieb",
+      "title": "Kapitalintensiver Agrarbetrieb",
+      "industry": "Landwirtschaft",
+      "from": 2010,
+      "to": 2020,
+      "path": "data/models/agrar-kapital-2010.json"
+    },
+    {
+      "id": "agrar-praezision-2020",
+      "company": "Präzisionslandwirtschaft",
+      "title": "Präzisionslandwirtschaft und Betriebsdaten",
+      "industry": "Landwirtschaft",
+      "from": 2020,
+      "to": 2026,
+      "path": "data/models/agrar-praezision-2020.json"
+    },
+    {
+      "id": "handel-nachbarschaft-1930",
+      "company": "Nachbarschaftsladen",
+      "title": "Nachbarschaftsladen um 1930",
+      "industry": "Lebensmitteleinzelhandel",
+      "from": 1925,
+      "to": 1939,
+      "path": "data/models/handel-nachbarschaft-1930.json"
+    },
+    {
+      "id": "handel-supermarkt-1960",
+      "company": "Selbstbedienung und Supermarkt",
+      "title": "Selbstbedienung und Supermarkt",
+      "industry": "Lebensmitteleinzelhandel",
+      "from": 1955,
+      "to": 1969,
+      "path": "data/models/handel-supermarkt-1960.json"
+    },
+    {
+      "id": "handel-discount-1980",
+      "company": "Lebensmitteldiscount",
+      "title": "Discount-Handel",
+      "industry": "Lebensmitteleinzelhandel",
+      "from": 1973,
+      "to": 1989,
+      "path": "data/models/handel-discount-1980.json"
+    },
+    {
+      "id": "handel-aldi-lidl-2010",
+      "company": "Aldi und Lidl",
+      "title": "Filialisierter Discount im 21. Jahrhundert",
+      "industry": "Lebensmitteleinzelhandel",
+      "from": 2008,
+      "to": 2019,
+      "path": "data/models/handel-aldi-lidl-2010.json"
+    },
+    {
+      "id": "handel-digital-2020",
+      "company": "Digitaler Lebensmittelhandel",
+      "title": "Digitaler und automatisierter Handel",
+      "industry": "Lebensmitteleinzelhandel",
+      "from": 2020,
+      "to": 2026,
+      "path": "data/models/handel-digital-2020.json"
+    },
+    {
+      "id": "fotografie-digital-1975",
+      "company": "Kodak-Digitalkamera",
+      "title": "Digitalkamera vom Prototyp zur Produktklasse",
+      "industry": "Fotografie",
+      "from": 1975,
+      "to": 2006,
+      "path": "data/models/fotografie-digital-1975.json"
+    },
+    {
+      "id": "fotografie-smartphone-2007",
+      "company": "Apple iPhone",
+      "title": "Smartphone-Fotografie",
+      "industry": "Fotografie",
+      "from": 2007,
+      "to": 2026,
+      "path": "data/models/fotografie-smartphone-2007.json"
+    },
+    {
+      "id": "fotografie-filmnische-2015",
+      "company": "ILFORD Photo",
+      "title": "Analoge Fotografie als Spezialmarkt",
+      "industry": "Fotografie",
+      "from": 2015,
+      "to": 2026,
+      "path": "data/models/fotografie-filmnische-2015.json"
     }
   ]
 }

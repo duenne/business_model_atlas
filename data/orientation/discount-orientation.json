@@ -1,0 +1,27 @@
+{
+  "id": "discount-orientation",
+  "schema_version": 1,
+  "target_type": "model",
+  "target_id": "handel-aldi-lidl-2010",
+  "geography": "Deutschland",
+  "definition": "Inlandsmarkt und Einkaufsgruppen im damaligen deutschen Lebensmitteleinzelhandel.",
+  "from": 2008,
+  "to": 2019,
+  "qualitative": [
+    {
+      "metric": "market",
+      "from": 2014,
+      "to": 2014,
+      "text": "Die Sektoruntersuchung bezieht sich auf den deutschen Absatz- und Beschaffungskontext.",
+      "status": "documented",
+      "evidence_ids": [
+        "retail-buyers-2014"
+      ],
+      "category": "national"
+    }
+  ],
+  "observations": [
+    "retail-buyer-concentration"
+  ],
+  "calculations": []
+}

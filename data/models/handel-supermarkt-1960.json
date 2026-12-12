@@ -1,0 +1,187 @@
+{
+  "id": "handel-supermarkt-1960",
+  "company": "Selbstbedienung und Supermarkt",
+  "title": "Selbstbedienung und Supermarkt",
+  "industry": "Lebensmitteleinzelhandel",
+  "region": "Früheres Bundesgebiet; Edeka als historischer Beleg",
+  "status": "Historischer Anker",
+  "research_status": "source_linked",
+  "intro": "Mit der Selbstbedienung verlagerte sich die Warenauswahl von der Theke in zugängliche Verkaufsregale.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1957,
+  "from": 1955,
+  "to": 1969,
+  "sources": [
+    {
+      "id": "retail-self-service",
+      "title": "Am Beginn der Konsumgesellschaft · Einkauf",
+      "type": "Historische Forschung",
+      "url": "https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/FZ%20Michael%20Wildt%20Am%20Beginn%20der%20Konsumgesellschaft.pdf#page=184"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Regalpflege, Ladenumbau und Kasse"
+      ],
+      "detail": "Die Umstellung erforderte eine andere Raumorganisation und Arbeitsverteilung.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-self-service"
+      ],
+      "evidence_ids": [
+        "retail-self-service-1957"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Umgebauter Verkaufsraum"
+      ],
+      "detail": "Die dokumentierten Umstellungen machen Ladenfläche und Einrichtung zu einer sichtbaren Investition.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-self-service"
+      ],
+      "evidence_ids": [
+        "retail-self-service-1957"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Eigene Warenauswahl im Laden"
+      ],
+      "detail": "Im Typus ist die Auswahl weniger stark von Bedienung an einer Theke abhängig.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-self-service"
+      ],
+      "evidence_ids": [
+        "retail-self-service-1957"
+      ],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Selbstbedienung im Verkaufsraum"
+      ],
+      "detail": "Die Ware wird im Regal zugänglich. Kundinnen und Kunden nehmen sie selbst und bezahlen an der Kasse.",
+      "status": "reconstruction",
+      "source_ids": [
+        "retail-self-service"
+      ],
+      "evidence_ids": [
+        "retail-self-service-1957"
+      ],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [
+    {
+      "label": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
+      "value": 740,
+      "unit": "Geschäfte",
+      "year": 1957,
+      "scope": "Früheres Bundesgebiet",
+      "source_id": "retail-self-service",
+      "evidence_id": "retail-self-service-count",
+      "status": "documented"
+    }
+  ],
+  "open_questions": [
+    "Wie unterschieden sich Personaleinsatz, Betriebsfläche und Warenkorb vom bedienten Handel?"
+  ],
+  "unit_economics": {
+    "unit": "Warenkorb",
+    "currency": "DEM",
+    "period": "Referenz 1957",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "DEM",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

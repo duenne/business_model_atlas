@@ -1,0 +1,33 @@
+{
+  "model_id": "agrar-kapital-2010",
+  "items": [
+    {
+      "id": "farm-census-2010",
+      "source_id": "farm-census",
+      "year": 2010,
+      "scope": "Deutschland",
+      "locator": "GENESIS 41271-0001 · Deutschland · Landwirtschaftszählung · Zeile 2010",
+      "claim": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+      "status": "documented",
+      "metric": {
+        "label": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+        "value": 299134,
+        "unit": "Betriebe"
+      }
+    },
+    {
+      "id": "farm-area-2010",
+      "source_id": "farm-census",
+      "year": 2010,
+      "scope": "Deutschland",
+      "locator": "GENESIS 41271-0001 · Deutschland · Landwirtschaftszählung · Zeile 2010",
+      "claim": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+      "status": "documented",
+      "metric": {
+        "label": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+        "value": 16704044,
+        "unit": "ha"
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "fotografie-filmnische-2015",
+  "company": "ILFORD Photo",
+  "title": "Analoge Fotografie als Spezialmarkt",
+  "industry": "Fotografie",
+  "region": "Vereinigtes Königreich; Herstellerbeispiel Cheshire",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "ILFORD bietet Schwarzweißfilme, Laborpapier und Fotochemie an und produziert in Cheshire.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 2026,
+  "from": 2015,
+  "to": 2026,
+  "sources": [
+    {
+      "id": "ilford-manufacturing",
+      "title": "ILFORD Photo · Schwarzweißfilm und Laborprodukte",
+      "type": "Primärquelle",
+      "url": "https://www.ilfordphoto.com/about-us/"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Filmbeschichtung und Photochemie"
+      ],
+      "detail": "Der Hersteller nennt Cheshire als Produktionsstandort der spezialisierten Produktpalette.",
+      "status": "reconstruction",
+      "source_ids": [
+        "ilford-manufacturing"
+      ],
+      "evidence_ids": [
+        "ilford-film-2026"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Schwarzweißfilm und Laborverbrauchsmaterial"
+      ],
+      "detail": "Das Sortiment bedient analoge Aufnahme, Entwicklung und Vergrößerung.",
+      "status": "reconstruction",
+      "source_ids": [
+        "ilford-manufacturing"
+      ],
+      "evidence_ids": [
+        "ilford-film-2026"
+      ],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Wie groß ist der Spezialmarkt, und wie wirken Laborzugang und Lieferantenkonzentration?"
+  ],
+  "unit_economics": {
+    "unit": "Filmrolle",
+    "currency": "GBP",
+    "period": "Referenz 2026",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "GBP",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "GBP",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "GBP",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

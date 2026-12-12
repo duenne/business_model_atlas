@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "lebensmitteleinzelhandel",
+  "links": [
+    {
+      "source": "handel-supermarkt-1960",
+      "target": "handel-nachbarschaft-1930",
+      "relation": "substitutes",
+      "from": 1957,
+      "to": 1957,
+      "geography": "Früheres Bundesgebiet",
+      "note": "Ladenumbauten ersetzen in den nachgewiesenen Fällen Bedienung ganz oder teilweise durch Selbstbedienung. Nachbarschaftsläden als Format verschwinden dadurch nicht.",
+      "drivers": [
+        "consumer_behavior",
+        "technology",
+        "labor_productivity"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "retail-self-service-1957"
+      ]
+    },
+    {
+      "source": "handel-discount-1980",
+      "target": "handel-supermarkt-1960",
+      "relation": "evolves_from",
+      "from": 1973,
+      "to": 1973,
+      "geography": "Früheres Bundesgebiet",
+      "note": "Das Discountformat nutzte Filialbetrieb und Selbstbedienung mit einer eigenständigen Preis- und Sortimentslogik.",
+      "drivers": [
+        "scale",
+        "consumer_behavior"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "retail-self-service-1957",
+        "lidl-discount-1973"
+      ]
+    },
+    {
+      "source": "handel-aldi-lidl-2010",
+      "target": "handel-discount-1980",
+      "relation": "evolves_from",
+      "from": 2014,
+      "to": 2014,
+      "geography": "Deutschland",
+      "note": "Bundesweite Beschaffung und Filialnetze knüpfen an das ältere Discountformat an.",
+      "drivers": [
+        "scale",
+        "capital"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "aldi-discount-1980",
+        "retail-buyers-2014"
+      ]
+    },
+    {
+      "source": "handel-digital-2020",
+      "target": "handel-aldi-lidl-2010",
+      "relation": "successor",
+      "from": 2020,
+      "to": 2020,
+      "geography": "Deutschland",
+      "note": "Späteres, eigenständiges Beispiel eines Online-Vertriebskanals. Filial- und Onlinemodelle können parallel bestehen.",
+      "drivers": [
+        "technology",
+        "consumer_behavior"
+      ],
+      "status": "reconstructed",
+      "evidence_ids": [
+        "retail-online-2020"
+      ]
+    }
+  ]
+}

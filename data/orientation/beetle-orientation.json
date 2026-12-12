@@ -1,0 +1,25 @@
+{
+  "id": "beetle-orientation",
+  "schema_version": 1,
+  "target_type": "model",
+  "target_id": "vw-kaefer-1950-1960",
+  "geography": "Bundesrepublik Deutschland (vor 1990)",
+  "definition": "Absatz der frühen Käfer-Serienproduktion am Standort Wolfsburg.",
+  "from": 1950,
+  "to": 1960,
+  "qualitative": [
+    {
+      "metric": "market",
+      "from": 1955,
+      "to": 1955,
+      "text": "Inlandsvertrieb und dokumentierte Ausfuhren. Eine konsistente Jahresquote fehlt.",
+      "status": "documented",
+      "evidence_ids": [
+        "beetle-export"
+      ],
+      "category": "international"
+    }
+  ],
+  "observations": [],
+  "calculations": []
+}

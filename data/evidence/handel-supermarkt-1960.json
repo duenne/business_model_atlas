@@ -1,0 +1,28 @@
+{
+  "model_id": "handel-supermarkt-1960",
+  "items": [
+    {
+      "id": "retail-self-service-1957",
+      "source_id": "retail-self-service",
+      "year": 1957,
+      "scope": "Früheres Bundesgebiet",
+      "locator": "PDF-S. 184, Ladenmodernisierung, Edeka-Jahresbericht 1957",
+      "claim": "Mit der Selbstbedienung verlagerte sich die Warenauswahl von der Theke in zugängliche Verkaufsregale.",
+      "status": "documented"
+    },
+    {
+      "id": "retail-self-service-count",
+      "source_id": "retail-self-service",
+      "year": 1957,
+      "scope": "Früheres Bundesgebiet",
+      "locator": "PDF-S. 184, Absatz zu Umbauten 1957",
+      "claim": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
+      "status": "documented",
+      "metric": {
+        "label": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
+        "value": 740,
+        "unit": "Geschäfte"
+      }
+    }
+  ]
+}

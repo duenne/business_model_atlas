@@ -1,0 +1,178 @@
+{
+  "id": "auto-flexible-serie-1980",
+  "company": "Toyota",
+  "title": "Flexible Serienproduktion",
+  "industry": "Automobilindustrie",
+  "region": "Japan; Fall Toyota",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Toyota baute in den 1980er-Jahren sein Produktionsnetz und sein Fahrzeugprogramm aus.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1985,
+  "from": 1980,
+  "to": 1990,
+  "sources": [
+    {
+      "id": "toyota-history",
+      "title": "History of Toyota · Inheritance and Evolution",
+      "type": "Primärquelle",
+      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/"
+    },
+    {
+      "id": "toyota-production",
+      "title": "Toyota Production System",
+      "type": "Primärquelle",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Produktion nach Bedarfssignalen"
+      ],
+      "detail": "Just-in-Time koordiniert Mengen und Zeitpunkt der Teilebereitstellung.",
+      "status": "reconstruction",
+      "source_ids": [
+        "toyota-production"
+      ],
+      "evidence_ids": [
+        "toyota-jit"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Kanban und Qualitätssicherung im Prozess"
+      ],
+      "detail": "Jidoka soll Abweichungen früh erkennen und den Prozess bei Bedarf unterbrechen.",
+      "status": "reconstruction",
+      "source_ids": [
+        "toyota-production"
+      ],
+      "evidence_ids": [
+        "toyota-jit"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Bestände und Prozessfehler als Kostentreiber"
+      ],
+      "detail": "Die Mechanismen zielen auf Verschwendung im Bestand und in der Nacharbeit. Quantitative Einsparungen sind hier offen.",
+      "status": "reconstruction",
+      "source_ids": [
+        "toyota-production"
+      ],
+      "evidence_ids": [
+        "toyota-jit"
+      ],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Welche Linien und Varianten sind im Zeitraum in Werkdaten rekonstruierbar?"
+  ],
+  "unit_economics": {
+    "unit": "Fahrzeug",
+    "currency": "JPY",
+    "period": "Referenz 1985",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "JPY",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "JPY",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "JPY",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

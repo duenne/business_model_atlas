@@ -1,0 +1,168 @@
+{
+  "id": "fotografie-digital-1975",
+  "company": "Kodak-Digitalkamera",
+  "title": "Digitalkamera vom Prototyp zur Produktklasse",
+  "industry": "Fotografie",
+  "region": "USA; Fall Kodak",
+  "status": "Forschungsentwurf",
+  "research_status": "source_linked",
+  "intro": "Bei Kodak entstand 1975 eine experimentelle Digitalkamera, die ein Bild elektronisch erfasste.",
+  "scope": "Periodenschnitt für die historische Einordnung. Evidenz und BMC-Rekonstruktionen sind in den Bausteinen dokumentiert.",
+  "reference_year": 1975,
+  "from": 1975,
+  "to": 2006,
+  "sources": [
+    {
+      "id": "kodak-milestones",
+      "title": "Kodak Milestones",
+      "type": "Primärquelle",
+      "url": "https://www.kodak.com/en/company/page/milestones/"
+    }
+  ],
+  "blocks": {
+    "partners": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "activities": {
+      "summary": [
+        "Elektronische Bildaufnahme"
+      ],
+      "detail": "Der Kodak-Prototyp erfasste Fotos elektronisch.",
+      "status": "reconstruction",
+      "source_ids": [
+        "kodak-milestones"
+      ],
+      "evidence_ids": [
+        "kodak-digital-1975"
+      ],
+      "metrics": []
+    },
+    "resources": {
+      "summary": [
+        "Elektronischer Sensor und Datenspeicher"
+      ],
+      "detail": "Das technische Muster benötigte eine elektronische Aufzeichnung statt eines lichtempfindlichen Films.",
+      "status": "reconstruction",
+      "source_ids": [
+        "kodak-milestones"
+      ],
+      "evidence_ids": [
+        "kodak-digital-1975"
+      ],
+      "metrics": []
+    },
+    "value": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "relationships": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "channels": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "customers": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "costs": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    },
+    "revenues": {
+      "summary": [
+        "Noch nicht erschlossen"
+      ],
+      "detail": "Für diesen Baustein fehlt eine belastbare Fundstelle.",
+      "status": "unknown",
+      "source_ids": [],
+      "evidence_ids": [],
+      "metrics": []
+    }
+  },
+  "highlights": [],
+  "open_questions": [
+    "Welche späteren Serienmodelle besitzen belegte Mengen, Preise und Kosten?"
+  ],
+  "unit_economics": {
+    "unit": "Digitalkamera",
+    "currency": "USD",
+    "period": "Referenz 1975",
+    "description": "Bezugsgröße für weitere Recherche. Erlöse, variable Kosten und Periodendaten können als Szenario geprüft werden.",
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Nettoerlös je Einheit",
+        "unit": "USD",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "variable",
+        "label": "Variable Kosten je Einheit",
+        "unit": "USD",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "fixed",
+        "label": "Fixkosten der Periode",
+        "unit": "USD",
+        "status": "unknown",
+        "value": null
+      },
+      {
+        "id": "quantity",
+        "label": "Ausbringungs- oder Absatzmenge",
+        "unit": "Einheiten",
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "formulas": {
+      "revenue": "revenue",
+      "variable": "variable",
+      "fixed": "fixed",
+      "quantity": "quantity"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "vw-orientation",
+  "schema_version": 1,
+  "target_type": "model",
+  "target_id": "vw-2010-2020",
+  "geography": "Volkswagen Konzern weltweit",
+  "definition": "Konzernweite Auslieferungsregionen, Standortproduktion und gesellschaftsrechtliche Stimmrechte.",
+  "from": 2010,
+  "to": 2020,
+  "qualitative": [
+    {
+      "metric": "market",
+      "from": 2019,
+      "to": 2019,
+      "text": "Der Konzern liefert in mehreren Weltregionen aus. Auslieferungsregion und Produktionsland sind getrennte Größen.",
+      "status": "documented",
+      "evidence_ids": [
+        "vw-global-deliveries"
+      ],
+      "category": "international"
+    },
+    {
+      "metric": "ownership",
+      "from": 2019,
+      "to": 2019,
+      "text": "Porsche SE hielt 53,1 % der Stimmrechte an den Stammaktien zum Stichtag.",
+      "status": "documented",
+      "evidence_ids": [
+        "vw-owner"
+      ]
+    }
+  ],
+  "observations": [
+    "vw-foreign-production-2018",
+    "vw-foreign-production-2019"
+  ],
+  "calculations": []
+}

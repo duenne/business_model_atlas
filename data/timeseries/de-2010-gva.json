@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "de-2010-gva",
+  "profile_id": "de-2010",
+  "metric": "gva",
+  "source_id": "eurostat-nama-10-a64",
+  "locator": "nama_10_a64 · freq=A, nace_r2=TOTAL, na_item=B1G, unit=CP_MEUR, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Bruttowertschöpfung zu jeweiligen Herstellungspreisen (Produktionswert abzüglich Vorleistungen). ESVG 2010, TOTAL.",
+  "basis": "de-esa2010-total",
+  "concept": "esa2010-b1g",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 2341162.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 2451863.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 2500501.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 2558938.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 2666091.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 2760477.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 2861806.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 2990068.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 3085866.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 3182023.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 3127047.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "nama_10_a64",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "TOTAL",
+      "na_item": "B1G",
+      "unit": "CP_MEUR",
+      "geo": "DE"
+    },
+    "factor": 1
+  },
+  "comparison": "esa2010"
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-domestic-export-gva",
+  "profile_id": "de-auto-2010",
+  "metric": "domestic_export_gva",
+  "source_id": "oecd-tiva",
+  "locator": "TiVA 2025 · DF_MAINLV 1.1 · EXGR_DVA · DEU · C29 · W · USD × 10⁶ · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Inländische Wertschöpfung in Bruttoexporten einschließlich inländischer Vorleistungen. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+  "basis": "de-tiva-2025-c29",
+  "concept": "tiva-exgr_dva",
+  "kind": "annual_flow",
+  "unit": "Mio. USD",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 134073.065,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 161345.675,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 156691.302,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 165536.818,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 185037.972,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 164923.221,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 163172.482,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 167154.734,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 168016.386,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 151522.634,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 129731.111,
+      "status": "documented"
+    }
+  }
+}

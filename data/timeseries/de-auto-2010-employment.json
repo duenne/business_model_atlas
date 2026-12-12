@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-employment",
+  "profile_id": "de-auto-2010",
+  "metric": "employment",
+  "source_id": "eurostat-nama-10-a64-e",
+  "locator": "nama_10_a64_e · freq=A, nace_r2=C29, na_item=EMP_DC, unit=THS_PER, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Erwerbstätige (Arbeitnehmer und Selbstständige), Inlandskonzept, Jahresdurchschnitt. ESVG 2010, C29.",
+  "basis": "de-esa2010-c29",
+  "concept": "esa2010-employment",
+  "kind": "annual_average",
+  "unit": "Personen",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 781000.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 799000.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 826000.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 836000.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 855000.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 872000.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 879000.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 892000.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 906000.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 916000.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 884000.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "nama_10_a64_e",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "C29",
+      "na_item": "EMP_DC",
+      "unit": "THS_PER",
+      "geo": "DE"
+    },
+    "factor": 1000
+  },
+  "comparison": "esa2010"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010",
+  "title": "Deutsche Automobilindustrie",
+  "geography": "Deutschland",
+  "territory": "Bundesrepublik Deutschland, Gebietsstand ab 3. Oktober 1990",
+  "classification": "WZ 2008 / NACE Rev. 2 · C29",
+  "description": "Herstellung von Kraftwagen und Kraftwagenteilen in Deutschland. Branchenstatistik ordnet Volkswagen in den deutschen Produktionskontext ein.",
+  "highlights": [
+    "employment",
+    "gva",
+    "turnover",
+    "rd"
+  ],
+  "notes": [
+    "VGR und Strukturstatistik unterscheiden sich in Erhebungseinheit und Berichtskreis. Werte aus TiVA folgen der OECD-Abgrenzung C29.",
+    "FuE wird für forschende Unternehmen erfasst. Vor einem Nennervergleich muss der Berichtskreis kompatibel sein.",
+    "Beschäftigungswirkungen entlang der Lieferkette sind Bruttoeffekte. Ein kausaler Nettoeffekt erfordert ein Gegenfaktum."
+  ],
+  "questions": [
+    "Sind branchengleiche Arbeitsstunden, Nettoanlagevermögen und Ausbildungsabschlüsse für C29 rückwirkend verfügbar?",
+    "Welches Input-Output-Modell kann direkte und indirekte Arbeit für denselben Nachfrageschock disjunkt erfassen?",
+    "Wie lassen sich Lohnsteuer und Beiträge aus abgesicherten Entgeltverteilungen nach Region und Jahr schätzen?"
+  ],
+  "research_sources": [
+    "destatis-auto",
+    "destatis-vgr",
+    "oecd-tiva",
+    "destatis-io",
+    "ba-employment",
+    "ba-wage",
+    "bmf-tax",
+    "drv-pension",
+    "drv-health",
+    "eu-klems"
+  ],
+  "from": 2010,
+  "to": 2020,
+  "economy_id": "de-2010",
+  "family": "automotive",
+  "model_links": [
+    {
+      "id": "vw-2010-2020",
+      "relationship": "case",
+      "note": "Volkswagen ist ein Branchenbeispiel. Konzernkennzahlen sind global und werden nicht als deutsche Branchenwerte verwendet."
+    },
+    {
+      "id": "ford-1920-1927",
+      "relationship": "context",
+      "note": "Historisches US-Geschäftsmodell aus einem anderen Zeitraum und Gebiet. Der Bezug ist die Fertigung von Kraftwagen."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-emissions",
+  "profile_id": "de-auto-2010",
+  "metric": "emissions",
+  "source_id": "eurostat-env-ac-ainah-r2",
+  "locator": "env_ac_ainah_r2 · freq=A, nace_r2=C29, airpol=GHG, unit=THS_T, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Direkte Emissionen gebietsansässiger Wirtschaftseinheiten (Inländerkonzept), Treibhausgase in CO₂-Äquivalenten, C29.",
+  "basis": "de-air-c29",
+  "concept": "air-ghg",
+  "kind": "annual_quantity",
+  "unit": "1000 t CO₂-Äquivalente",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 2632.57422,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 2604.34591,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 2560.78168,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 2803.22649,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 2980.12938,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 3203.15212,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 5725.58717,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 6121.38831,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 5943.14852,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 6252.81958,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 6328.16822,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "env_ac_ainah_r2",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "C29",
+      "airpol": "GHG",
+      "unit": "THS_T",
+      "geo": "DE"
+    },
+    "factor": 1
+  },
+  "comparison": "eurostat-air"
+}

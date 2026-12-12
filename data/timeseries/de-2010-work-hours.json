@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "de-2010-work-hours",
+  "profile_id": "de-2010",
+  "metric": "work_hours",
+  "source_id": "eurostat-nama-10-a64-e",
+  "locator": "nama_10_a64_e · freq=A, nace_r2=TOTAL, na_item=EMP_DC, unit=THS_HW, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Tatsächlich geleistete Arbeitsstunden aller Erwerbstätigen, Inlandskonzept.",
+  "basis": "de-esa2010-total",
+  "concept": "esa2010-work-hours",
+  "kind": "annual_quantity",
+  "unit": "Stunden",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 58581224000.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 59328001000.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 59143211000.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 59148407000.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 59858672000.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 60460401000.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 60978246000.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 61483908000.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 61964170000.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 62141255000.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 59065847000.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "nama_10_a64_e",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "TOTAL",
+      "na_item": "EMP_DC",
+      "unit": "THS_HW",
+      "geo": "DE"
+    },
+    "factor": 1000
+  },
+  "comparison": "esa2010"
+}

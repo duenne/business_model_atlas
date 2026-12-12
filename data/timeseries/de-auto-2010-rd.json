@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-rd",
+  "profile_id": "de-auto-2010",
+  "metric": "rd",
+  "source_id": "eurostat-rd-e-berdindr2",
+  "locator": "rd_e_berdindr2 · freq=A, nace_r2=C29, unit=MIO_EUR, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Intramurale FuE-Ausgaben des Unternehmenssektors, C29, laufende Preise.",
+  "basis": "de-berd-c29",
+  "concept": "berd",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 14811.7,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 16312.4,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 17360.8,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 17187.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 19667.8,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 21466.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 21889.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 25655.8,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 27075.6,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 28253.4,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 24417.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "rd_e_berdindr2",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "C29",
+      "unit": "MIO_EUR",
+      "geo": "DE"
+    },
+    "factor": 1
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "de-agrar-2010",
+  "title": "Deutsche Landwirtschaft",
+  "geography": "Deutschland",
+  "territory": "Bundesrepublik Deutschland, Gebietsstand ab 3. Oktober 1990",
+  "classification": "WZ 2008 / NACE Rev. 2 · A01 und Landwirtschaftliche Gesamtrechnung",
+  "description": "Pflanzenbau, Tierhaltung und verbundene Tätigkeiten. VGR und Landwirtschaftliche Gesamtrechnung liefern unterschiedliche Sichtweisen auf denselben Wirtschaftsbereich.",
+  "highlights": [
+    "employment",
+    "gva",
+    "output",
+    "subsidies"
+  ],
+  "notes": [
+    "Die VGR-Reihen verwenden A01 einschließlich Jagd, ohne Forstwirtschaft und Fischerei. Die LGR folgt einem eigenen Produktionskonzept.",
+    "Erfasste LGR-Subventionen sind sonstige Produktionssubventionen. Gütersubventionen und Steuervergünstigungen benötigen eigene Reihen.",
+    "System, Gebietsstand und Erfassungsmethode unterscheiden sich vom Kaiserreich.",
+    "Die heutige Roggenreihe erfasst Roggen einschließlich Wintermenggetreide. Das historische Jahrbuch weist Roggen in einer eigenen Abgrenzung aus."
+  ],
+  "questions": [
+    "Welche Beiträge fallen für Familienbetriebe, Saisonarbeit und landwirtschaftliche Sozialversicherung an?",
+    "Können WZ-A01-nahe Arbeitsstunden, Kapitalbestände und Handelsreihen konsistent ergänzt werden?"
+  ],
+  "research_sources": [
+    "bmel-lgr",
+    "destatis-vgr",
+    "oecd-tiva",
+    "destatis-io",
+    "ba-employment",
+    "ba-wage",
+    "bmf-tax",
+    "drv-pension",
+    "drv-health",
+    "eu-klems",
+    "destatis-crops"
+  ],
+  "from": 2010,
+  "to": 2020,
+  "economy_id": "de-2010",
+  "family": "agriculture",
+  "model_links": []
+}

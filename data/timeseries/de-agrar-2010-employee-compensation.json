@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "de-agrar-2010-employee-compensation",
+  "profile_id": "de-agrar-2010",
+  "metric": "employee_compensation",
+  "source_id": "eurostat-nama-10-a64",
+  "locator": "nama_10_a64 · freq=A, nace_r2=A01, na_item=D1, unit=CP_MEUR, geo=DE · Jahreszelle",
+  "geography": "Deutschland",
+  "definition": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen. ESVG 2010, A01.",
+  "basis": "de-esa2010-a01",
+  "concept": "esa2010-d1",
+  "kind": "annual_flow",
+  "unit": "Mio. EUR",
+  "price_basis": "current",
+  "observations": {
+    "2010": {
+      "value": 5309.0,
+      "status": "documented"
+    },
+    "2011": {
+      "value": 5580.0,
+      "status": "documented"
+    },
+    "2012": {
+      "value": 5809.0,
+      "status": "documented"
+    },
+    "2013": {
+      "value": 6115.0,
+      "status": "documented"
+    },
+    "2014": {
+      "value": 6395.0,
+      "status": "documented"
+    },
+    "2015": {
+      "value": 6617.0,
+      "status": "documented"
+    },
+    "2016": {
+      "value": 6820.0,
+      "status": "documented"
+    },
+    "2017": {
+      "value": 6928.0,
+      "status": "documented"
+    },
+    "2018": {
+      "value": 7057.0,
+      "status": "documented"
+    },
+    "2019": {
+      "value": 7234.0,
+      "status": "documented"
+    },
+    "2020": {
+      "value": 7234.0,
+      "status": "documented"
+    }
+  },
+  "import": {
+    "provider": "eurostat",
+    "dataset": "nama_10_a64",
+    "filters": {
+      "freq": "A",
+      "nace_r2": "A01",
+      "na_item": "D1",
+      "unit": "CP_MEUR",
+      "geo": "DE"
+    },
+    "factor": 1
+  },
+  "comparison": "esa2010"
+}

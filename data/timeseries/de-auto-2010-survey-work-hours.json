@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "de-auto-2010-survey-work-hours",
+  "profile_id": "de-auto-2010",
+  "metric": "survey_work_hours",
+  "source_id": "destatis-auto",
+  "locator": "42111-0003 · Deutschland · WZ08-29 · Geleistete Arbeitsstunden · Zeile 2010",
+  "geography": "Deutschland",
+  "definition": "Geleistete Arbeitsstunden im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; 1000 Stunden, in Stunden umgerechnet.",
+  "basis": "de-destatis-industrial-monthly-c29",
+  "concept": "genesis-monthly-survey_work_hours",
+  "kind": "annual_quantity",
+  "unit": "Stunden",
+  "price_basis": "none",
+  "observations": {
+    "2010": {
+      "value": 1013535000,
+      "status": "documented"
+    }
+  }
+}

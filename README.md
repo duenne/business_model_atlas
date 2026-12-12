@@ -1,6 +1,12 @@
-# Business Model Atlas · v4
+# Business Model Atlas · v5
 
 Interaktive, quellenorientierte Geschäftsmodell-Bibliothek. GitHub Pages hostet ausschließlich die statisch generierte Seite; GitHub Actions führt die Recherche aus. Die vorhandenen Ford- und VW-Modelle sind vorläufige Rekonstruktionen mit übernommenen, noch auf genaue Fundstellen zu prüfenden Belegen. VW-Stückkosten sind ein Szenario, keine Istkosten.
+
+## Version 5 · Economic Impact Profile
+
+Unter **Branchen & Volkswirtschaft** sind die vier Branchenprofile, die Volkswirtschaftsprofile für Deutschland und das Kaiserreich sowie der Branchenvergleich verfügbar. Der Zeitstrahl bestimmt das Referenzjahr in allen Ansichten. **Dekaden entdecken** verlinkt auf die Makro- und Branchenprofile. Branchenprofile und passende Geschäftsmodelle sind in beide Richtungen verknüpft.
+
+Die Übersichtsseite zeigt bis zu vier Kennzahlen. Jahresreihen, Belegstellen, Dekadenverdichtung, Datenlücken und der fiskalische Szenariorechner sind in aufklappbaren Bereichen und Registern erreichbar. Geldwerte, Gebietsstände, Erhebungskonzepte und Jahresabdeckung sind dokumentiert. Die [Daten- und Methodendokumentation](docs/economic-impact.md) enthält den Quellen- und Forschungsbericht.
 
 ## Lokal ausführen
 
@@ -41,6 +47,20 @@ Voraussichtliche Standardadresse: https://duenne.github.io/business_model_atlas/
 - `data/sources/archives.json`: Recherche-Einstiegspunkte (keine Belege). `dist/data/sources/source-registry.json` wird aus allen Modellen dedupliziert generiert.
 - `data/schemas/`: Dokumentationsschemata. `scripts/validate.py` ist die ausführbare Prüfung inkl. referenzieller Integrität; prüft nicht die historische Wahrheit.
 - `research/backlog.json`: geordnete Forschungsaufträge, manuell erweiterbar. `agents/`: Prompts und Review-Regeln.
+
+## Economic Impact Research
+
+```sh
+python3 scripts/economic_research.py --plan
+python3 scripts/economic_research.py --plan --task de-pharma-profile
+python3 scripts/import_statistics.py --profile de-auto-2010 --dry-run
+python3 -m pip install -r requirements-validation.txt
+python3 -m unittest discover -s tests -p 'test_*.py'
+node tests/unit.test.js
+node tests/impact.test.js
+```
+
+Der Workflow `economic-research.yml` ist manuell auf `main` startbar. Die Option `import_only` aktualisiert freigegebene Eurostat-Reihen ohne OpenAI-Aufruf. Für Quellenrecherche ist das bestehende Repository-Secret `OPENAI_API_KEY` erforderlich. Der Zeitplan wird mit `ECONOMIC_RESEARCH_ENABLED=true` bewusst aktiviert. Pro Lauf wird höchstens eine Aufgabe mit einem API-Aufruf, maximal vier Web-Tool-Aufrufen und 4.800 Ausgabetokens bearbeitet. Der Workflow bereitet einen Pull Request zur fachlichen Prüfung vor. Bei einem offenen Economic-Impact-Research-PR pausiert der Zeitplan.
 
 ## Grenzen
 

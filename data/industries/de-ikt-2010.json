@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "de-ikt-2010",
+  "title": "Deutsche IKT-Wirtschaft",
+  "geography": "Deutschland",
+  "territory": "Bundesrepublik Deutschland, Gebietsstand ab 3. Oktober 1990",
+  "classification": "ZEW · WZ 26.1–26.4, 26.8, 58.2, 61, 62, 63.1",
+  "description": "IKT-Hardware und IKT-Dienstleistungen nach dem ZEW-Branchenbild. Die Abgrenzung verbindet Teile des Verarbeitenden Gewerbes und der Dienstleistungen.",
+  "highlights": [
+    "employment",
+    "gva",
+    "turnover",
+    "investment"
+  ],
+  "notes": [
+    "IKT-Handel und Reparatur von Datenverarbeitungs- und Telekommunikationsgeräten gehören nicht zum ZEW-Aggregat.",
+    "Beschäftigung kombiniert sozialversicherungspflichtig Beschäftigte und Selbstständige. Für 2020 approximiert das ZEW die Selbstständigen.",
+    "ZEW-Produktivitätsquoten beziehen sich auf die dokumentierten Zähler und Nenner dieses Studienaggregats."
+  ],
+  "questions": [
+    "Wie lassen sich Sonderauswertungen zu Arbeitsstunden, Entgelten und Qualifikationen genau auf die IKT-Abgrenzung abbilden?",
+    "Sind Importe, Exporte und direkte Umweltrechnungen für dieselben Teilklassen verfügbar?"
+  ],
+  "research_sources": [
+    "zew-ikt-2022",
+    "oecd-tiva",
+    "destatis-io",
+    "ba-employment",
+    "ba-wage",
+    "bmf-tax",
+    "drv-pension",
+    "drv-health",
+    "eu-klems"
+  ],
+  "from": 2010,
+  "to": 2020,
+  "economy_id": "de-2010",
+  "family": "ict",
+  "model_links": [
+    {
+      "id": "google-2000-2009",
+      "relationship": "context",
+      "note": "Thematische Nähe zu digitalen Diensten. Das Google-Modell behandelt einen US-Konzern und eine frühere Dekade."
+    },
+    {
+      "id": "openai-2022-2026",
+      "relationship": "context",
+      "note": "Thematische Nähe zu digitalen Diensten. Das US- und Weltgeschäft liegt außerhalb des deutschen Beobachtungszeitraums."
+    }
+  ]
+}

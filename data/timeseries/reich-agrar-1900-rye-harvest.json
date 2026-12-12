@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "reich-agrar-1900-rye-harvest",
+  "profile_id": "reich-agrar-1900",
+  "metric": "rye_harvest",
+  "source_id": "reich-jahrbuch-1911",
+  "locator": "S. 47 (PDF S. 80), Kap. III, Tab. 9a, Deutsches Reich, Spalte Roggen, Jahreszeilen 1900–1909",
+  "geography": "Deutsches Kaiserreich",
+  "definition": "Gesamter amtlich veröffentlichter Roggenernteertrag in Tonnen zu 1000 kg im Reichsgebiet.",
+  "basis": "reich-rye",
+  "concept": "reich-rye-tonnes",
+  "kind": "annual_quantity",
+  "unit": "t",
+  "price_basis": "none",
+  "observations": {
+    "1900": {
+      "value": 8550659,
+      "status": "documented"
+    },
+    "1901": {
+      "value": 8162660,
+      "status": "documented"
+    },
+    "1902": {
+      "value": 9494150,
+      "status": "documented"
+    },
+    "1903": {
+      "value": 9904493,
+      "status": "documented"
+    },
+    "1904": {
+      "value": 10060762,
+      "status": "documented"
+    },
+    "1905": {
+      "value": 9606827,
+      "status": "documented"
+    },
+    "1906": {
+      "value": 9625738,
+      "status": "documented"
+    },
+    "1907": {
+      "value": 9757859,
+      "status": "documented"
+    },
+    "1908": {
+      "value": 10736874,
+      "status": "documented"
+    },
+    "1909": {
+      "value": 11348415,
+      "status": "documented"
+    }
+  }
+}

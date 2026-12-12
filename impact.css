@@ -1,0 +1,44 @@
+.impact-nav { margin-block: 0 12px; }
+.impact-panel { padding: clamp(14px, 3vw, 26px); }
+.impact-toolbar, .impact-inputs, .impact-cards, .impact-compare-results {
+    display: grid;
+    gap: 12px;
+}
+.impact-toolbar { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+.impact-toolbar button { min-height: 42px; }
+.impact-field { display: grid; gap: 4px; min-width: 0; font-size: .9rem; font-weight: bold; }
+.impact-field select, .impact-field input {
+    width: 100%; min-height: 42px; padding: 8px; border: 1px solid var(--line);
+    border-radius: 8px; background: var(--white); font-weight: normal;
+}
+.impact-profile-head { margin: 20px 0 14px; }
+.impact-profile-head h2, .impact-panel > h2 { margin-block: 4px 8px; }
+.impact-tabs { margin-block: 16px 12px; }
+.impact-tab-body h3, .impact-related h3 { margin: 14px 0 8px; }
+.impact-inputs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); margin-block: 12px; }
+.impact-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); margin: 12px 0; }
+.impact-card { display: grid; align-content: start; gap: 4px; }
+.impact-card strong, .impact-compare-results strong { overflow-wrap: anywhere; }
+.impact-row { border-bottom: 1px solid var(--line); padding: 8px 0; }
+.impact-row summary { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.impact-row summary::before { content: '▸'; color: var(--petrol); }
+.impact-row[open] summary::before { content: '▾'; }
+.impact-row summary span { flex: 1 1 12rem; }
+.impact-definition, .impact-row > p, .impact-row > small { display: block; margin: 6px 0 4px 18px; }
+.impact-definition small { display: block; }
+.impact-links { margin: 12px 0; }
+.impact-compare-results { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: 14px; }
+.impact-chart { display: grid; gap: 5px; list-style: none; padding: 0; margin: 12px 0; }
+.impact-chart li {
+    display: grid; grid-template-columns: minmax(3.2rem, 1fr) minmax(20px, 2fr) minmax(7rem, 1fr);
+    gap: 8px; align-items: center; font-size: .85rem;
+}
+.impact-bar-track { position: relative; display: block; min-height: 12px; background: var(--panel); border-radius: 3px; }
+.impact-bar { position: absolute; inset-block: 0; background: var(--petrol); border-radius: 3px; }
+.impact-cards .metric, .impact-compare-results .metric { background: var(--panel); }
+@media (max-width: 600px) {
+    .impact-toolbar, .impact-compare-results { grid-template-columns: minmax(0, 1fr); }
+    .impact-tabs { flex-wrap: wrap; }
+    .impact-tabs button { white-space: normal; text-align: start; }
+    .impact-chart li { grid-template-columns: minmax(2.6rem, 1fr) minmax(16px, 1.3fr) minmax(6.6rem, 1.1fr); }
+}

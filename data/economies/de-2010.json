@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "de-2010",
+  "title": "Deutschland",
+  "geography": "Deutschland",
+  "territory": "Bundesrepublik Deutschland, Gebietsstand ab 3. Oktober 1990",
+  "classification": "ESVG 2010 · WZ 2008",
+  "description": "Gesamtwirtschaftlicher Rahmen für die deutschen Branchenprofile. Jahreswerte und Dekadenverdichtung nutzen dieselbe Zeitachse.",
+  "highlights": [
+    "gdp",
+    "gva",
+    "employment",
+    "real_gdp"
+  ],
+  "notes": [
+    "Die 2010er sind vollständig erfasst. Für die folgende Dekade reicht dieses Profil bis 2020.",
+    "Branchensummen aus unterschiedlichen Erhebungen werden nicht als Gesamtwirtschaft addiert."
+  ],
+  "questions": [
+    "Welche Branchen prägen die Dekade nach Beschäftigung und Wertschöpfung bei konsistenter WZ-Abgrenzung?",
+    "Welche Innovations- und Kapitalreihen lassen sich als getrennte Vergleichsgrößen ergänzen?"
+  ],
+  "research_sources": [
+    "destatis-vgr",
+    "destatis-io",
+    "eu-klems"
+  ],
+  "from": 2010,
+  "to": 2020,
+  "themes": {
+    "prevalence": "Branchenvergleiche stützen sich auf harmonisierte Beschäftigung und nominale Wertschöpfung. Das Profil enthält eine Auswahl erschlossener Branchen.",
+    "innovation": "FuE-Ausgaben beschreiben einen Input zur Innovation. Die Verbreitung neuer Produkte erfordert eigene Evidenz.",
+    "capital": "Bruttoanlageinvestitionen und Nettoanlagevermögen sind getrennte Größen. Beteiligungs- und Finanzierungsrunden sind eine weitere Kategorie."
+  }
+}

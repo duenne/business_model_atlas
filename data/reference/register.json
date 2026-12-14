@@ -1,0 +1,4612 @@
+{
+  "schema_version": 7,
+  "subjects": {
+    "sub:industry:de-agrar-2010": {
+      "kind": "industry",
+      "label": "Deutsche Landwirtschaft"
+    },
+    "sub:industry:de-auto-2010": {
+      "kind": "industry",
+      "label": "Deutsche Automobilindustrie"
+    },
+    "sub:industry:de-ikt-2010": {
+      "kind": "industry",
+      "label": "Deutsche IKT-Wirtschaft"
+    },
+    "sub:industry:reich-agrar-1900": {
+      "kind": "industry",
+      "label": "Landwirtschaft im Deutschen Kaiserreich"
+    },
+    "sub:economy:de-2010": {
+      "kind": "economy",
+      "label": "Deutschland"
+    },
+    "sub:economy:reich-1900": {
+      "kind": "economy",
+      "label": "Deutsches Kaiserreich"
+    },
+    "sub:model:agrar-kapital-2010": {
+      "kind": "model",
+      "label": "Kapitalintensiver Agrarbetrieb"
+    },
+    "sub:model:agrar-mechanisierung-1950": {
+      "kind": "model",
+      "label": "Mechanisierung der Landwirtschaft"
+    },
+    "sub:model:agrar-praezision-2020": {
+      "kind": "model",
+      "label": "Präzisionslandwirtschaft und Betriebsdaten"
+    },
+    "sub:model:agrar-spezialisierung-1980": {
+      "kind": "model",
+      "label": "Spezialisierung unter der Milchquote"
+    },
+    "sub:model:auto-elektrifizierung-2020": {
+      "kind": "model",
+      "label": "Elektrifizierung und Software"
+    },
+    "sub:model:auto-flexible-serie-1980": {
+      "kind": "model",
+      "label": "Flexible Serienproduktion"
+    },
+    "sub:model:automobil-manufaktur-1900": {
+      "kind": "model",
+      "label": "Automobil-Manufaktur um 1900"
+    },
+    "sub:model:ford-1920-1927": {
+      "kind": "model",
+      "label": "Standardisierte Massenproduktion – Model T"
+    },
+    "sub:model:fotografie-digital-1975": {
+      "kind": "model",
+      "label": "Digitalkamera vom Prototyp zur Produktklasse"
+    },
+    "sub:model:fotografie-filmnische-2015": {
+      "kind": "model",
+      "label": "Analoge Fotografie als Spezialmarkt"
+    },
+    "sub:model:fotografie-smartphone-2007": {
+      "kind": "model",
+      "label": "Smartphone-Fotografie"
+    },
+    "sub:model:google-2000-2009": {
+      "kind": "model",
+      "label": "Suchmaschine und Werbeauktion"
+    },
+    "sub:model:handel-aldi-lidl-2010": {
+      "kind": "model",
+      "label": "Filialisierter Discount im 21. Jahrhundert"
+    },
+    "sub:model:handel-digital-2020": {
+      "kind": "model",
+      "label": "Digitaler und automatisierter Handel"
+    },
+    "sub:model:handel-discount-1980": {
+      "kind": "model",
+      "label": "Discount-Handel"
+    },
+    "sub:model:handel-nachbarschaft-1930": {
+      "kind": "model",
+      "label": "Nachbarschaftsladen um 1930"
+    },
+    "sub:model:handel-supermarkt-1960": {
+      "kind": "model",
+      "label": "Selbstbedienung und Supermarkt"
+    },
+    "sub:model:kleinbauer-1900": {
+      "kind": "model",
+      "label": "Eigenversorgung und Überschussverkauf"
+    },
+    "sub:model:kodak-1888-1910": {
+      "kind": "model",
+      "label": "Kamera und wiederkehrender Filmverkauf"
+    },
+    "sub:model:openai-2022-2026": {
+      "kind": "model",
+      "label": "Generative KI als Plattform und Dienst"
+    },
+    "sub:model:vw-2010-2020": {
+      "kind": "model",
+      "label": "Industrielle Automobilproduktion"
+    },
+    "sub:model:vw-kaefer-1950-1960": {
+      "kind": "model",
+      "label": "Käfer und industrielle Serienfertigung"
+    },
+    "sub:market:berlin-rye": {
+      "kind": "market",
+      "label": "Berliner Roggen-Großhandel"
+    },
+    "sub:market:de-hs8703": {
+      "kind": "market",
+      "label": "Deutscher Endproduktmarkt HS 8703"
+    },
+    "sub:context:decade-1950:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-1960:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-1970:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-1980:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-1990:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-2000:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-2010:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    },
+    "sub:context:decade-2020:0": {
+      "kind": "context",
+      "label": "Beschäftigungsstruktur, %"
+    }
+  },
+  "metrics": {
+    "metric:employee_compensation": {
+      "label_de": "Arbeitnehmerentgelt",
+      "definition": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen. ESVG 2010, TOTAL.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "consumer_purchasing_power",
+      "aliases": [
+        "impact:employee_compensation"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Arbeitnehmerentgelt",
+          "unit": "Mio. EUR",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:employment_persons": {
+      "label_de": "Direkte Erwerbstätigkeit / Beschäftigung",
+      "definition": "Erwerbstätige (Arbeitnehmer und Selbstständige), Inlandskonzept, Jahresdurchschnitt. ESVG 2010, TOTAL.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "annual_average",
+      "aggregation_rule": "time_weighted_mean",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Direkte Erwerbstätigkeit / Beschäftigung",
+          "unit": "Personen",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:gdp": {
+      "label_de": "Bruttoinlandsprodukt, nominal",
+      "definition": "Bruttoinlandsprodukt zu Marktpreisen, jeweilige Preise.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:gdp"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttoinlandsprodukt, nominal",
+          "unit": "Mio. EUR",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:gross_wages": {
+      "label_de": "Bruttolöhne und -gehälter",
+      "definition": "Bruttolöhne und -gehälter in Geld und Sachleistungen ohne Arbeitgeberbeiträge. ESVG 2010, TOTAL.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "consumer_purchasing_power",
+      "aliases": [
+        "impact:gross_wages"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttolöhne und -gehälter",
+          "unit": "Mio. EUR",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:gross_value_added": {
+      "label_de": "Bruttowertschöpfung, nominal",
+      "definition": "Bruttowertschöpfung zu jeweiligen Herstellungspreisen (Produktionswert abzüglich Vorleistungen). ESVG 2010, TOTAL.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:gva"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttowertschöpfung, nominal",
+          "unit": "Mio. EUR",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:real_gdp": {
+      "label_de": "Bruttoinlandsprodukt, preisbereinigt",
+      "definition": "Bruttoinlandsprodukt zu Marktpreisen, verkettete Volumen, Referenzjahr 2020.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "no_addition_chain_linked",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:real_gdp"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttoinlandsprodukt, preisbereinigt",
+          "unit": "Mio. EUR (verkettet, 2020)",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:real_gva": {
+      "label_de": "Bruttowertschöpfung, preisbereinigt",
+      "definition": "Preisbereinigte Bruttowertschöpfung in verketteten Volumen, Referenzjahr 2020. ESVG 2010, TOTAL.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "no_addition_chain_linked",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:real_gva"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttowertschöpfung, preisbereinigt",
+          "unit": "Mio. EUR (verkettet, 2020)",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:hours_worked": {
+      "label_de": "Geleistete Arbeitsstunden",
+      "definition": "Tatsächlich geleistete Arbeitsstunden aller Erwerbstätigen, Inlandskonzept.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:21496bb58aa02a4e3abb"
+      ],
+      "measurement_kind": "annual_quantity",
+      "aggregation_rule": "sum_disjoint",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:work_hours"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Geleistete Arbeitsstunden",
+          "unit": "Stunden",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:emissions": {
+      "label_de": "Direkte Treibhausgasemissionen",
+      "definition": "Direkte Emissionen gebietsansässiger Wirtschaftseinheiten (Inländerkonzept), Treibhausgase in CO₂-Äquivalenten, A01.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:556f2cc0b17dbf3eec22"
+      ],
+      "measurement_kind": "annual_quantity",
+      "aggregation_rule": "sum_disjoint",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:emissions"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Direkte Treibhausgasemissionen",
+          "unit": "1000 t CO₂-Äquivalente",
+          "tab": "environment"
+        }
+      }
+    },
+    "metric:energy": {
+      "label_de": "Energieverbrauch",
+      "definition": "Physische Endnutzung von Energieprodukten der gebietsansässigen Wirtschaftseinheiten, A01.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:9fbc8977c4c2584175a9"
+      ],
+      "measurement_kind": "annual_quantity",
+      "aggregation_rule": "sum_disjoint",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:energy"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Energieverbrauch",
+          "unit": "TJ",
+          "tab": "environment"
+        }
+      }
+    },
+    "metric:gross_fixed_capital_formation": {
+      "label_de": "Bruttoanlageinvestitionen",
+      "definition": "Bruttoanlageinvestitionen der Landwirtschaft ohne abzugsfähige Mehrwertsteuer (LGR).",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:investment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttoanlageinvestitionen",
+          "unit": "Mio. EUR",
+          "tab": "capital"
+        }
+      }
+    },
+    "metric:other_tax": {
+      "label_de": "Sonstige zurechenbare Steuern",
+      "definition": "Sonstige Produktionsabgaben gemäß LGR. Teilaggregat, keine gesamte Branchensteuerlast.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:other_tax"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Sonstige zurechenbare Steuern",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:gross_output": {
+      "label_de": "Produktionswert",
+      "definition": "Produktionswert des landwirtschaftlichen Wirtschaftsbereichs zu Herstellungspreisen (LGR).",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:output"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Produktionswert",
+          "unit": "Mio. EUR",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:rye_area": {
+      "label_de": "Roggen-Erntefläche",
+      "definition": "Anbaufläche von Roggen und Wintermenggetreide. Tausend Hektar in Hektar umgerechnet.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:26aa510434950ada6e69"
+      ],
+      "measurement_kind": "annual_average",
+      "aggregation_rule": "time_weighted_mean",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:rye_area"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Roggen-Erntefläche",
+          "unit": "ha",
+          "tab": "environment"
+        }
+      }
+    },
+    "metric:rye_harvest": {
+      "label_de": "Roggenernte",
+      "definition": "Erntemenge von Roggen und Wintermenggetreide bei EU-Standardfeuchtigkeit. Tausend Tonnen in Tonnen umgerechnet.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:8ca5d81566f88badd698"
+      ],
+      "measurement_kind": "annual_quantity",
+      "aggregation_rule": "sum_disjoint",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:rye_harvest"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Roggenernte",
+          "unit": "t",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:subsidies": {
+      "label_de": "Subventionen",
+      "definition": "Sonstige Produktionssubventionen, ohne Gütersubventionen (LGR).",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:subsidies"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Subventionen",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:domestic_export_gva": {
+      "label_de": "Inländische Wertschöpfung in Exporten",
+      "definition": "Inländische Wertschöpfung in Bruttoexporten einschließlich inländischer Vorleistungen. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:domestic_export_gva"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Inländische Wertschöpfung in Exporten",
+          "unit": "Mio. USD",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:export_value": {
+      "label_de": "Bruttoexporte",
+      "definition": "Bruttoexporte nach exportierendem Wirtschaftszweig. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:exports"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttoexporte",
+          "unit": "Mio. USD",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:import_value": {
+      "label_de": "Importe",
+      "definition": "Bruttoimporte gemäß TiVA-Importzuordnung. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:imports"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Importe",
+          "unit": "Mio. USD",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:rd_expenditure": {
+      "label_de": "Forschungs- und Entwicklungsausgaben",
+      "definition": "Intramurale FuE-Ausgaben des Unternehmenssektors, C29, laufende Preise.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:rd"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Forschungs- und Entwicklungsausgaben",
+          "unit": "Mio. EUR",
+          "tab": "capital"
+        }
+      }
+    },
+    "metric:survey_employment": {
+      "label_de": "Beschäftigte in Industriebetrieben (Monatsbericht)",
+      "definition": "Beschäftigte im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; Anzahl.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "annual_average",
+      "aggregation_rule": "time_weighted_mean",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:survey_employment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Beschäftigte in Industriebetrieben (Monatsbericht)",
+          "unit": "Personen",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:survey_turnover": {
+      "label_de": "Umsatz in Industriebetrieben (Monatsbericht)",
+      "definition": "Umsatz im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; 1000 EUR, in Mio. EUR umgerechnet.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:survey_turnover"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Umsatz in Industriebetrieben (Monatsbericht)",
+          "unit": "Mio. EUR",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:survey_work_hours": {
+      "label_de": "Arbeitsstunden in Industriebetrieben (Monatsbericht)",
+      "definition": "Geleistete Arbeitsstunden im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; 1000 Stunden, in Stunden umgerechnet.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:21496bb58aa02a4e3abb"
+      ],
+      "measurement_kind": "annual_quantity",
+      "aggregation_rule": "sum_disjoint",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:survey_work_hours"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Arbeitsstunden in Industriebetrieben (Monatsbericht)",
+          "unit": "Stunden",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:tangible_investment": {
+      "label_de": "Bruttoinvestitionen in Sachanlagen",
+      "definition": "Bruttoinvestitionen in Sachanlagen gemäß Eurostat-Strukturstatistik, Unternehmen C29.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:tangible_investment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bruttoinvestitionen in Sachanlagen",
+          "unit": "Mio. EUR",
+          "tab": "capital"
+        }
+      }
+    },
+    "metric:revenue": {
+      "label_de": "Umsatz",
+      "definition": "Umsatz der Unternehmen gemäß Eurostat-Strukturstatistik, C29, laufende Preise.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_flow",
+      "aggregation_rule": "sum_disjoint_nominal",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:turnover"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Umsatz",
+          "unit": "Mio. EUR",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:rd_turnover_share": {
+      "label_de": "FuE-Anteil am Umsatz",
+      "definition": "Anteil der FuE-Ausgaben am Umsatz im Mannheimer Innovationspanel. Leicht abweichende IKT-Abgrenzung gegenüber den Strukturreihen.",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:rd_turnover_share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "FuE-Anteil am Umsatz",
+          "unit": "%",
+          "tab": "capital"
+        }
+      }
+    },
+    "metric:population": {
+      "label_de": "Bevölkerung",
+      "definition": "Wohnbevölkerung zur Jahresmitte in der damaligen Reichsabgrenzung. In der Quelle auf Tausend gerundet.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:population"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Bevölkerung",
+          "unit": "Personen",
+          "tab": "overview"
+        }
+      }
+    },
+    "metric:scoped_8a5fd62d1bbb03b9c49d": {
+      "label_de": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+      "definition": "Deutschland",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:4b79c13c7378771e0f2a"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_7e7a461179e05fa985c5": {
+      "label_de": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+      "definition": "Deutschland",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:26aa510434950ada6e69"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_5409b5d7f6d673d44927": {
+      "label_de": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
+      "definition": "Früheres Bundesgebiet",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c1c6d89079d6b4163be8"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_10aa46402dd72285831b": {
+      "label_de": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+      "definition": "Deutschland",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:4b79c13c7378771e0f2a"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_0b1ac1d11d2f85f49e07": {
+      "label_de": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+      "definition": "Deutschland",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:26aa510434950ada6e69"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_a2c2bd57bb0c88512bab": {
+      "label_de": "Händler",
+      "definition": "USA; gerundet",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:794ae366c3df362b2c0f"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_bd320281737bb7ae76f6": {
+      "label_de": "Model-T-Preis",
+      "definition": "Historischer Verkaufspreis laut Ford",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_51082998fa5ee42eb674": {
+      "label_de": "15-millionstes Model T",
+      "definition": "Kumulierte Fertigung bis 1927",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:6ef123aafd982b05108f"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_8c3fae2bb4bc4eb14c67": {
+      "label_de": "Umsatz",
+      "definition": "Google Inc. konsolidiert",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_d6bc38848ae9b5259c4e": {
+      "label_de": "Werbeumsatz",
+      "definition": "Google Inc. konsolidiert",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_f746fd99c9b21418b414": {
+      "label_de": "Cost of revenues",
+      "definition": "Google Inc. konsolidiert",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_6b53bca8b6be9a60545c": {
+      "label_de": "Traffic acquisition costs",
+      "definition": "Google Inc. konsolidiert",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_bb5268331d56cbe2c971": {
+      "label_de": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
+      "definition": "Deutschland",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_0af0c260d36b28869f85": {
+      "label_de": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
+      "definition": "Deutschland",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_7437bda6bdf53eb9b867": {
+      "label_de": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
+      "definition": "Früheres Bundesgebiet",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:045d4b30ee2d691bfc69"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:share_farms_2_to_5_ha": {
+      "label_de": "Anteil Betriebe 2–5 ha",
+      "definition": "Deutsches Reich; Betriebe 2–5 ha",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:crop_yield": {
+      "label_de": "Roggenertrag",
+      "definition": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:b36a4f9e0436444c5ab5"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:commodity_wholesale_price": {
+      "label_de": "Roggen-Großhandelspreis",
+      "definition": "Berlin; Großhandel, nicht Ab-Hof",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1:per-t"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "consumer_purchasing_power",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_af12ddc8f9db8f20f4fa": {
+      "label_de": "Brownie-Kamera",
+      "definition": "Brownie; USA",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_58f63e962145dbc1c85d": {
+      "label_de": "Filmrolle",
+      "definition": "Brownie-Film; USA",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_577c61689bee7f7a34a9": {
+      "label_de": "Originalkamera",
+      "definition": "Original Kodak; USA",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_f7880b192ab4c4503c42": {
+      "label_de": "Zugesagtes Kapital",
+      "definition": "OpenAI; zugesagtes Kapital, 31.03.2026",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_69c545a85f9227bc0af7": {
+      "label_de": "Post-Money-Bewertung",
+      "definition": "OpenAI; Post-Money, 31.03.2026",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_4e3df1389d2df8df8906": {
+      "label_de": "Gemeldeter Monatsumsatz",
+      "definition": "OpenAI; Selbstauskunft 31.03.2026",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_b355d0c9181cbf20aaf7": {
+      "label_de": "Abonnenten (mehr als)",
+      "definition": "ChatGPT; Selbstauskunft 31.03.2026",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_812d269a492be01c437d": {
+      "label_de": "Forschungs- und Entwicklungskosten",
+      "definition": "Konzernbereich Automobile",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_dbd9b84c2e229cf0e58c": {
+      "label_de": "Kosten der Umsatzerlöse",
+      "definition": "Volkswagen Konzern; positiver Aufwandsbetrag",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_7ba90eda6db585d0cd7c": {
+      "label_de": "Umsatzerlöse",
+      "definition": "Marke Volkswagen Pkw",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_a4f59333229883a9bb67": {
+      "label_de": "Umsatzerlöse",
+      "definition": "Volkswagen Konzern",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_e624a52225a528d9eacf": {
+      "label_de": "Umsatz",
+      "definition": "Marke Volkswagen Pkw",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_3a2577f208ecf4dbda9c": {
+      "label_de": "Auslieferungen",
+      "definition": "Marke Volkswagen Pkw",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:3dd92d95f1fbdf23e58d"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_c415e1412aefbf337025": {
+      "label_de": "F&E",
+      "definition": "Konzernbereich Automobile",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:scoped_3b0af1828abd89cec086": {
+      "label_de": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
+      "definition": "Bundesrepublik Deutschland (vor 1990)",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:361e5ae1f2b9cf9cc9d2"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:retail_list_price": {
+      "label_de": "Listenpreis 1200 Standard",
+      "definition": "Deutscher Listenpreis Ovali-Käfer 1200 Standard, 30 PS",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "consumer_purchasing_power",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:cumulative_vehicles": {
+      "label_de": "cumulative_vehicles",
+      "definition": "Kumulierter Modell-T-Meilenstein, kein Jahresabsatz.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:361e5ae1f2b9cf9cc9d2"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:foreign_production_share": {
+      "label_de": "Auslandsproduktionsquote",
+      "definition": "Fahrzeugproduktion an Standorten außerhalb Deutschlands als Anteil an der weltweiten Konzernproduktion, einschließlich der vom Bericht erfassten Gemeinschaftsunternehmen.",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:foreign-production-share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Auslandsproduktionsquote",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:tractor_power": {
+      "label_de": "tractor_power",
+      "definition": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c1c6d89079d6b4163be8"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:establishments": {
+      "label_de": "establishments",
+      "definition": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:4b79c13c7378771e0f2a"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:farm_area": {
+      "label_de": "farm_area",
+      "definition": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:26aa510434950ada6e69"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:store_conversions": {
+      "label_de": "store_conversions",
+      "definition": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:045d4b30ee2d691bfc69"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:buyer_concentration": {
+      "label_de": "Konzentration der Beschaffung",
+      "definition": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:buyer_concentration"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Konzentration der Beschaffung",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:online_sales_share": {
+      "label_de": "online_sales_share",
+      "definition": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:exported_vehicles": {
+      "label_de": "Ausgeführte Pkw",
+      "definition": "Aus Deutschland exportierte Pkw in Stück laut VDA.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:1c055e9ef901b49264aa"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:exported_vehicles"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Ausgeführte Pkw",
+          "unit": "Pkw"
+        }
+      }
+    },
+    "metric:intermediate_imports": {
+      "label_de": "intermediate_imports",
+      "definition": "Direkt importierte Vorleistungen der in Deutschland ansässigen Unternehmen der Automobilindustrie C29.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:foreign_owned_output": {
+      "label_de": "foreign_owned_output",
+      "definition": "Bruttoproduktionswert ausländisch kontrollierter Unternehmen am Standort Deutschland in C29.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:product_imports": {
+      "label_de": "product_imports",
+      "definition": "Aggregierter Warenwert für vorwiegend zur Personenbeförderung bestimmte Kraftfahrzeuge. Importe CIF, Exporte FOB.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:product_exports": {
+      "label_de": "product_exports",
+      "definition": "Aggregierter Warenwert für vorwiegend zur Personenbeförderung bestimmte Kraftfahrzeuge. Importe CIF, Exporte FOB.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:workers_per_establishment": {
+      "label_de": "workers_per_establishment",
+      "definition": "Beschäftigte je im Monatsbericht erfasster Einheit im Wirtschaftszweig WZ08-29 (Quotient der Jahresangaben).",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:bea5e96e7683ed591ca4"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:domestic_production_share_domestic_share": {
+      "label_de": "domestic_production_share · domestic_share",
+      "definition": "Fahrzeugproduktion an Standorten außerhalb Deutschlands als Anteil an der weltweiten Konzernproduktion, einschließlich der vom Bericht erfassten Gemeinschaftsunternehmen.",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:output_domestic_control": {
+      "label_de": "output · domestic_control",
+      "definition": "Bruttoproduktionswert der in Deutschland produzierenden Unternehmen C29, unabhängig von der Eigentümernationalität.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:gross_value_added_domestic_control": {
+      "label_de": "gross_value_added · domestic_control",
+      "definition": "AAMNE-Bruttowertschöpfung einschließlich der im OECD-Kontensystem enthaltenen Nettogüterabgaben.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:gross_value_added_foreign_control": {
+      "label_de": "gross_value_added · foreign_control",
+      "definition": "AAMNE-Bruttowertschöpfung einschließlich der im OECD-Kontensystem enthaltenen Nettogüterabgaben.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:exports_domestic_control": {
+      "label_de": "exports · domestic_control",
+      "definition": "Bruttoexporte in Deutschland ansässiger Unternehmen der Automobilindustrie C29.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:exports_foreign_control": {
+      "label_de": "exports · foreign_control",
+      "definition": "Bruttoexporte in Deutschland ansässiger Unternehmen der Automobilindustrie C29.",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:monthly_report_workers_workers": {
+      "label_de": "monthly_report_workers · workers",
+      "definition": "Beschäftigte je im Monatsbericht erfasster Einheit im Wirtschaftszweig WZ08-29 (Quotient der Jahresangaben).",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:monthly_report_establishments_reporting_units": {
+      "label_de": "monthly_report_establishments · reporting_units",
+      "definition": "Beschäftigte je im Monatsbericht erfasster Einheit im Wirtschaftszweig WZ08-29 (Quotient der Jahresangaben).",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:17c1f0bbede8376789c7"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:decade_agriculture_share": {
+      "label_de": "agriculture",
+      "definition": "Beschäftigungsstruktur, %",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:decade_production_share": {
+      "label_de": "production",
+      "definition": "Beschäftigungsstruktur, %",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:decade_services_share": {
+      "label_de": "services",
+      "definition": "Beschäftigungsstruktur, %",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [],
+      "definition_version": 1,
+      "legacy": {}
+    },
+    "metric:qualified_employment": {
+      "label_de": "Beschäftigte mit beruflichem oder akademischem Abschluss",
+      "definition": "Beschäftigte mit beruflichem oder akademischem Abschluss",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:qualified_employment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Beschäftigte mit beruflichem oder akademischem Abschluss",
+          "unit": "%",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:io_direct_employment": {
+      "label_de": "Direkte Beschäftigung im Input-Output-Modell",
+      "definition": "Direkte Beschäftigung im Input-Output-Modell",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:io_direct_employment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Direkte Beschäftigung im Input-Output-Modell",
+          "unit": "Personen",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:indirect_employment": {
+      "label_de": "Indirekte Beschäftigung",
+      "definition": "Indirekte Beschäftigung",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:indirect_employment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Indirekte Beschäftigung",
+          "unit": "Personen",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:induced_employment": {
+      "label_de": "Induzierte Beschäftigung",
+      "definition": "Induzierte Beschäftigung",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:c9289a1fc1aa16120832"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:induced_employment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Induzierte Beschäftigung",
+          "unit": "Personen",
+          "tab": "employment"
+        }
+      }
+    },
+    "metric:foreign_turnover": {
+      "label_de": "Auslandsumsatz",
+      "definition": "Auslandsumsatz",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:foreign_turnover"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Auslandsumsatz",
+          "unit": "Mio. EUR",
+          "tab": "value"
+        }
+      }
+    },
+    "metric:wage_tax": {
+      "label_de": "Zurechenbare Lohnsteuer",
+      "definition": "Zurechenbare Lohnsteuer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:wage_tax"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Zurechenbare Lohnsteuer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:corporate_tax": {
+      "label_de": "Zurechenbare Körperschaftsteuer",
+      "definition": "Zurechenbare Körperschaftsteuer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:corporate_tax"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Zurechenbare Körperschaftsteuer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:trade_tax": {
+      "label_de": "Zurechenbare Gewerbesteuer",
+      "definition": "Zurechenbare Gewerbesteuer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:trade_tax"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Zurechenbare Gewerbesteuer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employer_pension": {
+      "label_de": "Rente, Arbeitgeber",
+      "definition": "Rente, Arbeitgeber",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employer_pension"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Rente, Arbeitgeber",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employee_pension": {
+      "label_de": "Rente, Arbeitnehmer",
+      "definition": "Rente, Arbeitnehmer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employee_pension"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Rente, Arbeitnehmer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employer_health": {
+      "label_de": "Krankenversicherung, Arbeitgeber",
+      "definition": "Krankenversicherung, Arbeitgeber",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employer_health"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Krankenversicherung, Arbeitgeber",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employee_health": {
+      "label_de": "Krankenversicherung, Arbeitnehmer",
+      "definition": "Krankenversicherung, Arbeitnehmer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employee_health"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Krankenversicherung, Arbeitnehmer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employer_care": {
+      "label_de": "Pflegeversicherung, Arbeitgeber",
+      "definition": "Pflegeversicherung, Arbeitgeber",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employer_care"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Pflegeversicherung, Arbeitgeber",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employee_care": {
+      "label_de": "Pflegeversicherung, Arbeitnehmer",
+      "definition": "Pflegeversicherung, Arbeitnehmer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employee_care"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Pflegeversicherung, Arbeitnehmer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employer_unemployment": {
+      "label_de": "Arbeitslosenversicherung, Arbeitgeber",
+      "definition": "Arbeitslosenversicherung, Arbeitgeber",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employer_unemployment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Arbeitslosenversicherung, Arbeitgeber",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:employee_unemployment": {
+      "label_de": "Arbeitslosenversicherung, Arbeitnehmer",
+      "definition": "Arbeitslosenversicherung, Arbeitnehmer",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employee_unemployment"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Arbeitslosenversicherung, Arbeitnehmer",
+          "unit": "Mio. EUR",
+          "tab": "fiscal"
+        }
+      }
+    },
+    "metric:capital_stock": {
+      "label_de": "Nettoanlagevermögen",
+      "definition": "Nettoanlagevermögen",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:capital_stock"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Nettoanlagevermögen",
+          "unit": "Mio. EUR",
+          "tab": "capital"
+        }
+      }
+    },
+    "metric:resource_use": {
+      "label_de": "Materialeinsatz",
+      "definition": "Materialeinsatz",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:8ca5d81566f88badd698"
+      ],
+      "measurement_kind": "point",
+      "aggregation_rule": "none",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:resource_use"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Materialeinsatz",
+          "unit": "t",
+          "tab": "environment"
+        }
+      }
+    },
+    "metric:gva_per_worker": {
+      "label_de": "Wertschöpfung je Erwerbstätigen",
+      "definition": "Nominale Bruttowertschöpfung ÷ Erwerbstätige",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1:per-Person"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:gva_per_worker"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Wertschöpfung je Erwerbstätigen",
+          "unit": "EUR je Person",
+          "tab": "value",
+          "derived": {
+            "inputs": [
+              "gva",
+              "employment"
+            ],
+            "formula": "Nominale Bruttowertschöpfung ÷ Erwerbstätige",
+            "scale": 1000000
+          }
+        }
+      }
+    },
+    "metric:gva_per_hour": {
+      "label_de": "Wertschöpfung je Arbeitsstunde",
+      "definition": "Nominale Bruttowertschöpfung ÷ Arbeitsstunden",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1:per-Stunde"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:gva_per_hour"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Wertschöpfung je Arbeitsstunde",
+          "unit": "EUR je Stunde",
+          "tab": "value",
+          "derived": {
+            "inputs": [
+              "gva",
+              "work_hours"
+            ],
+            "formula": "Nominale Bruttowertschöpfung ÷ Arbeitsstunden",
+            "scale": 1000000
+          }
+        }
+      }
+    },
+    "metric:employment_per_real_gva": {
+      "label_de": "Beschäftigung je Million Euro realer Wertschöpfung",
+      "definition": "Erwerbstätige ÷ reale Bruttowertschöpfung in Mio. EUR",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:b2201dc265a2a4eb868c"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employment_per_real_gva"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Beschäftigung je Million Euro realer Wertschöpfung",
+          "unit": "Personen je Mio. EUR (verkettet, 2020)",
+          "tab": "employment",
+          "derived": {
+            "inputs": [
+              "employment",
+              "real_gva"
+            ],
+            "formula": "Erwerbstätige ÷ reale Bruttowertschöpfung in Mio. EUR",
+            "scale": 1
+          }
+        }
+      }
+    },
+    "metric:wage_share": {
+      "label_de": "Lohnquote (Arbeitnehmerentgelt/BWS)",
+      "definition": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen ÷ nominale Bruttowertschöpfung × 100",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:wage_share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Lohnquote (Arbeitnehmerentgelt/BWS)",
+          "unit": "%",
+          "tab": "value",
+          "derived": {
+            "inputs": [
+              "employee_compensation",
+              "gva"
+            ],
+            "formula": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen ÷ nominale Bruttowertschöpfung × 100",
+            "scale": 100
+          }
+        }
+      }
+    },
+    "metric:fiscal_intensity": {
+      "label_de": "Fiskalintensität (Steuern/BWS)",
+      "definition": "Summe der vier überschneidungsfreien Bruttosteuerkategorien ÷ nominale Bruttowertschöpfung × 100. Subventionen werden separat ausgewiesen.",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:fiscal_intensity"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Fiskalintensität (Steuern/BWS)",
+          "unit": "%",
+          "tab": "fiscal",
+          "derived": {
+            "inputs": [
+              "wage_tax",
+              "corporate_tax",
+              "trade_tax",
+              "other_tax",
+              "gva"
+            ],
+            "formula": "Summe der vier überschneidungsfreien Bruttosteuerkategorien ÷ nominale Bruttowertschöpfung × 100. Subventionen werden separat ausgewiesen.",
+            "scale": 100
+          }
+        }
+      }
+    },
+    "metric:social_intensity": {
+      "label_de": "Sozialversicherungsintensität",
+      "definition": "Summe aller acht Beiträge ÷ nominale Bruttowertschöpfung × 100",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:social_intensity"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Sozialversicherungsintensität",
+          "unit": "%",
+          "tab": "fiscal",
+          "derived": {
+            "inputs": [
+              "employer_pension",
+              "employee_pension",
+              "employer_health",
+              "employee_health",
+              "employer_care",
+              "employee_care",
+              "employer_unemployment",
+              "employee_unemployment",
+              "gva"
+            ],
+            "formula": "Summe aller acht Beiträge ÷ nominale Bruttowertschöpfung × 100",
+            "scale": 100
+          }
+        }
+      }
+    },
+    "metric:capital_intensity": {
+      "label_de": "Kapitalintensität",
+      "definition": "Nettoanlagevermögen zum Jahresende ÷ Erwerbstätige im Jahresmittel",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1:per-Person"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:capital_intensity"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Kapitalintensität",
+          "unit": "EUR je Person",
+          "tab": "capital",
+          "derived": {
+            "inputs": [
+              "capital_stock",
+              "employment"
+            ],
+            "formula": "Nettoanlagevermögen zum Jahresende ÷ Erwerbstätige im Jahresmittel",
+            "scale": 1000000
+          }
+        }
+      }
+    },
+    "metric:rd_intensity": {
+      "label_de": "Forschungsintensität (FuE/BWS)",
+      "definition": "FuE-Ausgaben ÷ nominale Bruttowertschöpfung × 100 bei gleicher Berichtspopulation",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:rd_intensity"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Forschungsintensität (FuE/BWS)",
+          "unit": "%",
+          "tab": "capital",
+          "derived": {
+            "inputs": [
+              "rd",
+              "gva"
+            ],
+            "formula": "FuE-Ausgaben ÷ nominale Bruttowertschöpfung × 100 bei gleicher Berichtspopulation",
+            "scale": 100
+          }
+        }
+      }
+    },
+    "metric:employment_multiplier": {
+      "label_de": "Beschäftigungsmultiplikator (Typ I)",
+      "definition": "(Direkte + indirekte Beschäftigung) ÷ direkte Beschäftigung, jeweils aus demselben disjunkten Input-Output-Modell. Bruttoeffekt ohne induzierte Beschäftigung.",
+      "dimension": "physical",
+      "allowed_units": [
+        "unit:89ccaba6b2cc3f728076"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:employment_multiplier"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Beschäftigungsmultiplikator (Typ I)",
+          "unit": "Faktor",
+          "tab": "employment",
+          "derived": {
+            "inputs": [
+              "io_direct_employment",
+              "indirect_employment"
+            ],
+            "formula": "(Direkte + indirekte Beschäftigung) ÷ direkte Beschäftigung, jeweils aus demselben disjunkten Input-Output-Modell. Bruttoeffekt ohne induzierte Beschäftigung.",
+            "scale": 1,
+            "mode": "employment_multiplier"
+          }
+        }
+      }
+    },
+    "metric:domestic_export_value_share": {
+      "label_de": "Inländische Wertschöpfung in Exporten",
+      "definition": "Inländische Wertschöpfung in Exporten ÷ Bruttoexporte derselben TiVA-Abgrenzung × 100",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:domestic_value_share",
+        "orientation:domestic-value-share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Inländische Wertschöpfungstiefe",
+          "unit": "%",
+          "tab": "value",
+          "derived": {
+            "inputs": [
+              "domestic_export_gva",
+              "exports"
+            ],
+            "formula": "Inländische Wertschöpfung in Exporten ÷ Bruttoexporte derselben TiVA-Abgrenzung × 100",
+            "scale": 100,
+            "mode": "domestic_share"
+          }
+        },
+        "orientation": {
+          "label": "Inländische Wertschöpfung in Exporten",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:national_gva_share": {
+      "label_de": "Anteil an gesamtwirtschaftlicher Wertschöpfung",
+      "definition": "Nominale Bruttowertschöpfung der Branche ÷ nominale gesamtwirtschaftliche Bruttowertschöpfung × 100",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "impact:national_gva_share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "impact": {
+          "label": "Anteil an gesamtwirtschaftlicher Wertschöpfung",
+          "unit": "%",
+          "tab": "value",
+          "derived": {
+            "inputs": [
+              "gva",
+              "national_gva"
+            ],
+            "formula": "Nominale Bruttowertschöpfung der Branche ÷ nominale gesamtwirtschaftliche Bruttowertschöpfung × 100",
+            "scale": 100,
+            "mode": "national_share"
+          }
+        }
+      }
+    },
+    "metric:market": {
+      "label_de": "Absatzmarkt",
+      "definition": "Absatzmarkt",
+      "dimension": "category",
+      "allowed_units": [
+        "unit:a68d1f030f77efd024dd"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:market"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Absatzmarkt",
+          "unit": "Kategorie"
+        }
+      }
+    },
+    "metric:export_quota": {
+      "label_de": "Exportquote",
+      "definition": "Exportquote",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:export-quota"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Exportquote",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:import_penetration": {
+      "label_de": "Importpenetration",
+      "definition": "Importpenetration",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:import-penetration"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Importpenetration",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:imported_intermediate_share": {
+      "label_de": "Anteil importierter Vorleistungen",
+      "definition": "Anteil importierter Vorleistungen",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:imported-intermediate-share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Anteil importierter Vorleistungen",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:ownership": {
+      "label_de": "Eigentümerstruktur",
+      "definition": "Eigentümerstruktur",
+      "dimension": "category",
+      "allowed_units": [
+        "unit:a68d1f030f77efd024dd"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:ownership"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Eigentümerstruktur",
+          "unit": "Kategorie"
+        }
+      }
+    },
+    "metric:foreign-owned-output-share": {
+      "label_de": "Output ausländisch kontrollierter Unternehmen",
+      "definition": "Output ausländisch kontrollierter Unternehmen",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:foreign-owned-output-share"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Output ausländisch kontrollierter Unternehmen",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:technology": {
+      "label_de": "Technologie- und Lizenzabhängigkeit",
+      "definition": "Technologie- und Lizenzabhängigkeit",
+      "dimension": "category",
+      "allowed_units": [
+        "unit:a68d1f030f77efd024dd"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:technology"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Technologie- und Lizenzabhängigkeit",
+          "unit": "Kategorie"
+        }
+      }
+    },
+    "metric:critical-inputs": {
+      "label_de": "Herkunft kritischer Vorleistungen",
+      "definition": "Herkunft kritischer Vorleistungen",
+      "dimension": "category",
+      "allowed_units": [
+        "unit:a68d1f030f77efd024dd"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:critical-inputs"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Herkunft kritischer Vorleistungen",
+          "unit": "Kategorie"
+        }
+      }
+    },
+    "metric:supplier-concentration": {
+      "label_de": "Lieferantenkonzentration",
+      "definition": "Lieferantenkonzentration",
+      "dimension": "percentage",
+      "allowed_units": [
+        "unit:aae8bbcde3fba4cd9c34"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:supplier-concentration"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Lieferantenkonzentration",
+          "unit": "%"
+        }
+      }
+    },
+    "metric:net-exports": {
+      "label_de": "Nettoexporte des Gütermarkts",
+      "definition": "Nettoexporte des Gütermarkts",
+      "dimension": "money",
+      "allowed_units": [
+        "unit:money:1000000"
+      ],
+      "measurement_kind": "annual_rate",
+      "aggregation_rule": "recompute_from_components",
+      "comparison_requirements": [
+        "metric_id",
+        "geography_id",
+        "scope_id",
+        "unit_id",
+        "currency_id",
+        "price_basis"
+      ],
+      "normalization_policy": "original_only",
+      "aliases": [
+        "orientation:net-exports"
+      ],
+      "definition_version": 1,
+      "legacy": {
+        "orientation": {
+          "label": "Nettoexporte des Gütermarkts",
+          "unit": "Mio. USD"
+        }
+      }
+    }
+  },
+  "geographies": {
+    "geo:de-modern": {
+      "label": "Bundesrepublik Deutschland, Gebietsstand seit 1990"
+    },
+    "geo:de-reich": {
+      "label": "Deutsches Reich (historischer Gebietsstand)"
+    },
+    "geo:74234e98afe7498fb5da": {
+      "label": "Nicht zugeordnet"
+    },
+    "geo:berlin-empire": {
+      "label": "Berlin"
+    },
+    "geo:de-west": {
+      "label": "Bundesrepublik Deutschland (vor 1990)"
+    },
+    "geo:79b7bc1087d56667aea1": {
+      "label": "USA"
+    },
+    "geo:3ba02e120991f88ba7c8": {
+      "label": "Volkswagen Konzern weltweit"
+    },
+    "geo:53dd4fccc5e40cb46b7b": {
+      "label": "Früheres Bundesgebiet"
+    },
+    "geo:4f0d44c85b898a68a50a": {
+      "label": "Früheres Bundesgebiet (1955 ohne Berlin und Saarland)"
+    }
+  },
+  "periods": {
+    "period:2010": {
+      "start": 2010,
+      "end_exclusive": 2011,
+      "granularity": "year"
+    },
+    "period:2011": {
+      "start": 2011,
+      "end_exclusive": 2012,
+      "granularity": "year"
+    },
+    "period:2012": {
+      "start": 2012,
+      "end_exclusive": 2013,
+      "granularity": "year"
+    },
+    "period:2013": {
+      "start": 2013,
+      "end_exclusive": 2014,
+      "granularity": "year"
+    },
+    "period:2014": {
+      "start": 2014,
+      "end_exclusive": 2015,
+      "granularity": "year"
+    },
+    "period:2015": {
+      "start": 2015,
+      "end_exclusive": 2016,
+      "granularity": "year"
+    },
+    "period:2016": {
+      "start": 2016,
+      "end_exclusive": 2017,
+      "granularity": "year"
+    },
+    "period:2017": {
+      "start": 2017,
+      "end_exclusive": 2018,
+      "granularity": "year"
+    },
+    "period:2018": {
+      "start": 2018,
+      "end_exclusive": 2019,
+      "granularity": "year"
+    },
+    "period:2019": {
+      "start": 2019,
+      "end_exclusive": 2020,
+      "granularity": "year"
+    },
+    "period:2020": {
+      "start": 2020,
+      "end_exclusive": 2021,
+      "granularity": "year"
+    },
+    "period:1907": {
+      "start": 1907,
+      "end_exclusive": 1908,
+      "granularity": "year"
+    },
+    "period:1900": {
+      "start": 1900,
+      "end_exclusive": 1901,
+      "granularity": "year"
+    },
+    "period:1901": {
+      "start": 1901,
+      "end_exclusive": 1902,
+      "granularity": "year"
+    },
+    "period:1902": {
+      "start": 1902,
+      "end_exclusive": 1903,
+      "granularity": "year"
+    },
+    "period:1903": {
+      "start": 1903,
+      "end_exclusive": 1904,
+      "granularity": "year"
+    },
+    "period:1904": {
+      "start": 1904,
+      "end_exclusive": 1905,
+      "granularity": "year"
+    },
+    "period:1905": {
+      "start": 1905,
+      "end_exclusive": 1906,
+      "granularity": "year"
+    },
+    "period:1906": {
+      "start": 1906,
+      "end_exclusive": 1907,
+      "granularity": "year"
+    },
+    "period:1908": {
+      "start": 1908,
+      "end_exclusive": 1909,
+      "granularity": "year"
+    },
+    "period:1909": {
+      "start": 1909,
+      "end_exclusive": 1910,
+      "granularity": "year"
+    },
+    "period:1957": {
+      "start": 1957,
+      "end_exclusive": 1958,
+      "granularity": "year"
+    },
+    "period:1923": {
+      "start": 1923,
+      "end_exclusive": 1924,
+      "granularity": "year"
+    },
+    "period:1925": {
+      "start": 1925,
+      "end_exclusive": 1926,
+      "granularity": "year"
+    },
+    "period:1927": {
+      "start": 1927,
+      "end_exclusive": 1928,
+      "granularity": "year"
+    },
+    "period:2004": {
+      "start": 2004,
+      "end_exclusive": 2005,
+      "granularity": "year"
+    },
+    "period:1888": {
+      "start": 1888,
+      "end_exclusive": 1889,
+      "granularity": "year"
+    },
+    "period:2026": {
+      "start": 2026,
+      "end_exclusive": 2027,
+      "granularity": "year"
+    },
+    "period:1955": {
+      "start": 1955,
+      "end_exclusive": 1956,
+      "granularity": "year"
+    },
+    "period:1950": {
+      "start": 1950,
+      "end_exclusive": 1951,
+      "granularity": "year"
+    },
+    "period:1954": {
+      "start": 1954,
+      "end_exclusive": 1955,
+      "granularity": "year"
+    },
+    "period:1960": {
+      "start": 1960,
+      "end_exclusive": 1961,
+      "granularity": "year"
+    },
+    "period:1970": {
+      "start": 1970,
+      "end_exclusive": 1971,
+      "granularity": "year"
+    },
+    "period:1980": {
+      "start": 1980,
+      "end_exclusive": 1981,
+      "granularity": "year"
+    },
+    "period:1991": {
+      "start": 1991,
+      "end_exclusive": 1992,
+      "granularity": "year"
+    },
+    "period:2000": {
+      "start": 2000,
+      "end_exclusive": 2001,
+      "granularity": "year"
+    },
+    "period:2025": {
+      "start": 2025,
+      "end_exclusive": 2026,
+      "granularity": "year"
+    }
+  },
+  "scopes": {
+    "scope:b170a498ee11b7fd683e": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-d1",
+      "definition": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen. ESVG 2010, TOTAL.",
+      "kind": "annual_flow",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:aa6ba6f0a5b7f7b06daf": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-employment",
+      "definition": "Erwerbstätige (Arbeitnehmer und Selbstständige), Inlandskonzept, Jahresdurchschnitt. ESVG 2010, TOTAL.",
+      "kind": "annual_average",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:5ae18d30c322daa5ca6a": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-gdp",
+      "definition": "Bruttoinlandsprodukt zu Marktpreisen, jeweilige Preise.",
+      "kind": "annual_flow",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:f582235c705d9484a7d0": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-d11",
+      "definition": "Bruttolöhne und -gehälter in Geld und Sachleistungen ohne Arbeitgeberbeiträge. ESVG 2010, TOTAL.",
+      "kind": "annual_flow",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:86d8888dcfda2f06986c": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-b1g",
+      "definition": "Bruttowertschöpfung zu jeweiligen Herstellungspreisen (Produktionswert abzüglich Vorleistungen). ESVG 2010, TOTAL.",
+      "kind": "annual_flow",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:ed195dbfcd5ef8ce0091": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-gdp",
+      "definition": "Bruttoinlandsprodukt zu Marktpreisen, verkettete Volumen, Referenzjahr 2020.",
+      "kind": "annual_flow",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:f21c5a452f9ddf00d8d0": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-b1g",
+      "definition": "Preisbereinigte Bruttowertschöpfung in verketteten Volumen, Referenzjahr 2020. ESVG 2010, TOTAL.",
+      "kind": "annual_flow",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:9f2729ad8f33d6613d6a": {
+      "basis": "de-esa2010-total",
+      "concept": "esa2010-work-hours",
+      "definition": "Tatsächlich geleistete Arbeitsstunden aller Erwerbstätigen, Inlandskonzept.",
+      "kind": "annual_quantity",
+      "classification_id": "class:f819188eb223e3971101"
+    },
+    "scope:0739e08a3910b3948668": {
+      "basis": "de-air-a01",
+      "concept": "air-ghg",
+      "definition": "Direkte Emissionen gebietsansässiger Wirtschaftseinheiten (Inländerkonzept), Treibhausgase in CO₂-Äquivalenten, A01.",
+      "kind": "annual_quantity",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:c58f5c9a7df91c30691d": {
+      "basis": "de-esa2010-a01",
+      "concept": "esa2010-d1",
+      "definition": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen. ESVG 2010, A01.",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:1230e41bb5e509410de2": {
+      "basis": "de-esa2010-a01",
+      "concept": "esa2010-employment",
+      "definition": "Erwerbstätige (Arbeitnehmer und Selbstständige), Inlandskonzept, Jahresdurchschnitt. ESVG 2010, A01.",
+      "kind": "annual_average",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:8db1efb197008b3cfab6": {
+      "basis": "de-pefa-a01",
+      "concept": "energy-end",
+      "definition": "Physische Endnutzung von Energieprodukten der gebietsansässigen Wirtschaftseinheiten, A01.",
+      "kind": "annual_quantity",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:0456ab84be55b1da3845": {
+      "basis": "de-esa2010-a01",
+      "concept": "esa2010-d11",
+      "definition": "Bruttolöhne und -gehälter in Geld und Sachleistungen ohne Arbeitgeberbeiträge. ESVG 2010, A01.",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:1ffbc84d8713f4ef045a": {
+      "basis": "de-esa2010-a01",
+      "concept": "esa2010-b1g",
+      "definition": "Bruttowertschöpfung zu jeweiligen Herstellungspreisen (Produktionswert abzüglich Vorleistungen). ESVG 2010, A01.",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:e8cb20dd23cb8c43e496": {
+      "basis": "de-lgr-a01",
+      "concept": "lgr-am240000",
+      "definition": "Bruttoanlageinvestitionen der Landwirtschaft ohne abzugsfähige Mehrwertsteuer (LGR).",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:8a42436e635813ea36ff": {
+      "basis": "de-lgr-a01",
+      "concept": "lgr-am300000",
+      "definition": "Sonstige Produktionsabgaben gemäß LGR. Teilaggregat, keine gesamte Branchensteuerlast.",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:b9812cf9840443311933": {
+      "basis": "de-lgr-a01",
+      "concept": "lgr-am180000",
+      "definition": "Produktionswert des landwirtschaftlichen Wirtschaftsbereichs zu Herstellungspreisen (LGR).",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:3ccd4db2617a1c51cbeb": {
+      "basis": "de-esa2010-a01",
+      "concept": "esa2010-b1g",
+      "definition": "Preisbereinigte Bruttowertschöpfung in verketteten Volumen, Referenzjahr 2020. ESVG 2010, A01.",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:97dcdcc36b0dde00bf19": {
+      "basis": "de-crops-c1200",
+      "concept": "eurostat-c1200-rye_area",
+      "definition": "Anbaufläche von Roggen und Wintermenggetreide. Tausend Hektar in Hektar umgerechnet.",
+      "kind": "annual_average",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:f20bd177a46f80ddd717": {
+      "basis": "de-crops-c1200",
+      "concept": "eurostat-c1200-rye_harvest",
+      "definition": "Erntemenge von Roggen und Wintermenggetreide bei EU-Standardfeuchtigkeit. Tausend Tonnen in Tonnen umgerechnet.",
+      "kind": "annual_quantity",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:be78e0a5f06f23e643e4": {
+      "basis": "de-lgr-a01",
+      "concept": "lgr-am310000",
+      "definition": "Sonstige Produktionssubventionen, ohne Gütersubventionen (LGR).",
+      "kind": "annual_flow",
+      "classification_id": "class:5d4471b23bf00ebd3671"
+    },
+    "scope:5bd9ec6e57fcd54c634c": {
+      "basis": "de-tiva-2025-c29",
+      "concept": "tiva-exgr_dva",
+      "definition": "Inländische Wertschöpfung in Bruttoexporten einschließlich inländischer Vorleistungen. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:0237a721ada952fe4035": {
+      "basis": "de-air-c29",
+      "concept": "air-ghg",
+      "definition": "Direkte Emissionen gebietsansässiger Wirtschaftseinheiten (Inländerkonzept), Treibhausgase in CO₂-Äquivalenten, C29.",
+      "kind": "annual_quantity",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:c0451ec196761fe8800b": {
+      "basis": "de-esa2010-c29",
+      "concept": "esa2010-d1",
+      "definition": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen. ESVG 2010, C29.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:f778363599ee86f310fe": {
+      "basis": "de-esa2010-c29",
+      "concept": "esa2010-employment",
+      "definition": "Erwerbstätige (Arbeitnehmer und Selbstständige), Inlandskonzept, Jahresdurchschnitt. ESVG 2010, C29.",
+      "kind": "annual_average",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:b1e777dc4177247151d3": {
+      "basis": "de-pefa-c29",
+      "concept": "energy-end",
+      "definition": "Physische Endnutzung von Energieprodukten der gebietsansässigen Wirtschaftseinheiten, C29.",
+      "kind": "annual_quantity",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:c27bbb6812939c016602": {
+      "basis": "de-tiva-2025-c29",
+      "concept": "tiva-exgr",
+      "definition": "Bruttoexporte nach exportierendem Wirtschaftszweig. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:de1cf1a97ee144c4f848": {
+      "basis": "de-esa2010-c29",
+      "concept": "esa2010-d11",
+      "definition": "Bruttolöhne und -gehälter in Geld und Sachleistungen ohne Arbeitgeberbeiträge. ESVG 2010, C29.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:7bdd8f79b3ecf352e4fd": {
+      "basis": "de-esa2010-c29",
+      "concept": "esa2010-b1g",
+      "definition": "Bruttowertschöpfung zu jeweiligen Herstellungspreisen (Produktionswert abzüglich Vorleistungen). ESVG 2010, C29.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:20960b88dd3e0a056b4a": {
+      "basis": "de-tiva-2025-c29",
+      "concept": "tiva-imgr",
+      "definition": "Bruttoimporte gemäß TiVA-Importzuordnung. OECD-ICIO-Modell, Deutschland, C29, Welt, jeweilige USD.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:db57da652241db2b6c2c": {
+      "basis": "de-berd-c29",
+      "concept": "berd",
+      "definition": "Intramurale FuE-Ausgaben des Unternehmenssektors, C29, laufende Preise.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:71cb53518f6bf6a53844": {
+      "basis": "de-esa2010-c29",
+      "concept": "esa2010-b1g",
+      "definition": "Preisbereinigte Bruttowertschöpfung in verketteten Volumen, Referenzjahr 2020. ESVG 2010, C29.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:88a5330a3d317c75de8a": {
+      "basis": "de-destatis-industrial-monthly-c29",
+      "concept": "genesis-monthly-survey_employment",
+      "definition": "Beschäftigte im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; Anzahl.",
+      "kind": "annual_average",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:8502add11eecc2b92920": {
+      "basis": "de-destatis-industrial-monthly-c29",
+      "concept": "genesis-monthly-survey_turnover",
+      "definition": "Umsatz im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; 1000 EUR, in Mio. EUR umgerechnet.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:a0974aa05fbd22f0ac5d": {
+      "basis": "de-destatis-industrial-monthly-c29",
+      "concept": "genesis-monthly-survey_work_hours",
+      "definition": "Geleistete Arbeitsstunden im Monatsbericht im Verarbeitenden Gewerbe, WZ08-29; 1000 Stunden, in Stunden umgerechnet.",
+      "kind": "annual_quantity",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:d123be5af42e735a8824": {
+      "basis": "de-sbs-c29",
+      "concept": "sbs-tangible-investment",
+      "definition": "Bruttoinvestitionen in Sachanlagen gemäß Eurostat-Strukturstatistik, Unternehmen C29.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:61d7eb405a8f0214b424": {
+      "basis": "de-sbs-c29",
+      "concept": "sbs-turnover",
+      "definition": "Umsatz der Unternehmen gemäß Eurostat-Strukturstatistik, C29, laufende Preise.",
+      "kind": "annual_flow",
+      "classification_id": "class:14ea875228a53144c819"
+    },
+    "scope:736d0c789da88d78de9d": {
+      "basis": "de-zew-ikt",
+      "concept": "zew-employed",
+      "definition": "Sozialversicherungspflichtig Beschäftigte und Selbstständige im ZEW-IKT-Aggregat; Tausend Personen in Personen umgerechnet.",
+      "kind": "annual_average",
+      "classification_id": "class:daf84292d7ca092934af"
+    },
+    "scope:c508652350dec2bd97ec": {
+      "basis": "de-zew-ikt",
+      "concept": "zew-sbs-gva",
+      "definition": "Bruttowertschöpfung nach ZEW auf Basis der Strukturstatistik (SBS), aktuelle Preise; Mrd. EUR in Mio. EUR.",
+      "kind": "annual_flow",
+      "classification_id": "class:daf84292d7ca092934af"
+    },
+    "scope:fcc29f7fd3cde3014a95": {
+      "basis": "de-zew-ikt",
+      "concept": "zew-investment",
+      "definition": "Bruttoanlageinvestitionen des ZEW-IKT-Aggregats; Mrd. EUR in Mio. EUR.",
+      "kind": "annual_flow",
+      "classification_id": "class:daf84292d7ca092934af"
+    },
+    "scope:e7862b675d0481194f7a": {
+      "basis": "de-zew-mip-ikt",
+      "concept": "zew-mip-berd-share",
+      "definition": "Anteil der FuE-Ausgaben am Umsatz im Mannheimer Innovationspanel. Leicht abweichende IKT-Abgrenzung gegenüber den Strukturreihen.",
+      "kind": "annual_rate",
+      "classification_id": "class:daf84292d7ca092934af"
+    },
+    "scope:81d19fe6a882b333f3eb": {
+      "basis": "de-zew-ikt",
+      "concept": "zew-turnover",
+      "definition": "Umsätze gemäß ZEW-IKT-Aggregat, Umsatzsteuerstatistik; Mrd. EUR in Mio. EUR.",
+      "kind": "annual_flow",
+      "classification_id": "class:daf84292d7ca092934af"
+    },
+    "scope:e8445e325eb6f6e85dff": {
+      "basis": "reich-zensus-total",
+      "concept": "reich-main-occupation",
+      "definition": "Personen mit Hauptberufsangabe in der Berufszählung am 12. Juni 1907. Zeitgenössische Gesamtzeile abzüglich der Kategorie ohne Beruf und Berufsangabe.",
+      "kind": "point",
+      "classification_id": "class:b8866b83981e82c98eb8"
+    },
+    "scope:2c7782d30d857f9ee514": {
+      "basis": "reich-population-midyear",
+      "concept": "reich-population",
+      "definition": "Wohnbevölkerung zur Jahresmitte in der damaligen Reichsabgrenzung. In der Quelle auf Tausend gerundet.",
+      "kind": "point",
+      "classification_id": "class:b8866b83981e82c98eb8"
+    },
+    "scope:4b6a4fec0e179fd66238": {
+      "basis": "reich-zensus-agriculture",
+      "concept": "reich-main-occupation",
+      "definition": "Landwirtschaft, Gärtnerei und Tierzucht; Erwerbstätige im Hauptberuf zum Berufsstatistik-Stichtag 12. Juni 1907.",
+      "kind": "point",
+      "classification_id": "class:d30cce6f7531d6fefec7"
+    },
+    "scope:3e3f16a67e63d375a669": {
+      "basis": "reich-rye",
+      "concept": "reich-rye-area",
+      "definition": "Amtlich veröffentlichte Erntefläche für Roggen im Reichsgebiet.",
+      "kind": "annual_average",
+      "classification_id": "class:d30cce6f7531d6fefec7"
+    },
+    "scope:0292cb590f8435d6cf81": {
+      "basis": "reich-rye",
+      "concept": "reich-rye-tonnes",
+      "definition": "Gesamter amtlich veröffentlichter Roggenernteertrag in Tonnen zu 1000 kg im Reichsgebiet.",
+      "kind": "annual_quantity",
+      "classification_id": "class:d30cce6f7531d6fefec7"
+    },
+    "scope:19898702b425b277f5b3": {
+      "definition": "Deutschland",
+      "basis": "Deutschland",
+      "kind": "point"
+    },
+    "scope:35c21b839f3c9dd0d1d6": {
+      "definition": "Früheres Bundesgebiet",
+      "basis": "Früheres Bundesgebiet",
+      "kind": "point"
+    },
+    "scope:2d26bf0b0221ad1a5eec": {
+      "definition": "USA; gerundet",
+      "basis": "USA; gerundet",
+      "kind": "point"
+    },
+    "scope:2e82551eeb342e294fcf": {
+      "definition": "Historischer Verkaufspreis laut Ford",
+      "basis": "Historischer Verkaufspreis laut Ford",
+      "kind": "point"
+    },
+    "scope:3b17bda489a3fb5af814": {
+      "definition": "Kumulierte Fertigung bis 1927",
+      "basis": "Kumulierte Fertigung bis 1927",
+      "kind": "point"
+    },
+    "scope:471b4a81f05e5d7f283c": {
+      "definition": "Google Inc. konsolidiert",
+      "basis": "Google Inc. konsolidiert",
+      "kind": "point"
+    },
+    "scope:e3953ac23ccd6398f3d4": {
+      "definition": "Deutsches Reich; Betriebe 2–5 ha",
+      "basis": "Deutsches Reich; Betriebe 2–5 ha",
+      "kind": "point"
+    },
+    "scope:0ccef03d34ff8b82d0dc": {
+      "definition": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+      "basis": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
+      "kind": "point"
+    },
+    "scope:9999e9aa687cde667c3e": {
+      "definition": "Berlin; Großhandel, nicht Ab-Hof",
+      "basis": "Berlin; Großhandel, nicht Ab-Hof",
+      "kind": "point"
+    },
+    "scope:8f844e9bbd0586bdb08b": {
+      "definition": "Brownie; USA",
+      "basis": "Brownie; USA",
+      "kind": "point"
+    },
+    "scope:23c0b9e3658fbb293a22": {
+      "definition": "Brownie-Film; USA",
+      "basis": "Brownie-Film; USA",
+      "kind": "point"
+    },
+    "scope:7b88e0484a9f157e45e7": {
+      "definition": "Original Kodak; USA",
+      "basis": "Original Kodak; USA",
+      "kind": "point"
+    },
+    "scope:3c085f0a134e0be158d5": {
+      "definition": "OpenAI; zugesagtes Kapital, 31.03.2026",
+      "basis": "OpenAI; zugesagtes Kapital, 31.03.2026",
+      "kind": "point"
+    },
+    "scope:1079ed15eb822e44957a": {
+      "definition": "OpenAI; Post-Money, 31.03.2026",
+      "basis": "OpenAI; Post-Money, 31.03.2026",
+      "kind": "point"
+    },
+    "scope:bf2fc06b911485a4f620": {
+      "definition": "OpenAI; Selbstauskunft 31.03.2026",
+      "basis": "OpenAI; Selbstauskunft 31.03.2026",
+      "kind": "point"
+    },
+    "scope:1da7d21b751bbcc46fa7": {
+      "definition": "ChatGPT; Selbstauskunft 31.03.2026",
+      "basis": "ChatGPT; Selbstauskunft 31.03.2026",
+      "kind": "point"
+    },
+    "scope:34c7083747ff36635b2e": {
+      "definition": "Konzernbereich Automobile",
+      "basis": "Konzernbereich Automobile",
+      "kind": "point"
+    },
+    "scope:960ef896e4605211751a": {
+      "definition": "Volkswagen Konzern; positiver Aufwandsbetrag",
+      "basis": "Volkswagen Konzern; positiver Aufwandsbetrag",
+      "kind": "point"
+    },
+    "scope:a878b5b26dec4281f464": {
+      "definition": "Marke Volkswagen Pkw",
+      "basis": "Marke Volkswagen Pkw",
+      "kind": "point"
+    },
+    "scope:263d07351610b45f9b6e": {
+      "definition": "Volkswagen Konzern",
+      "basis": "Volkswagen Konzern",
+      "kind": "point"
+    },
+    "scope:bdb9ba11a4f4c086d33f": {
+      "definition": "Bundesrepublik Deutschland (vor 1990)",
+      "basis": "Bundesrepublik Deutschland (vor 1990)",
+      "kind": "point"
+    },
+    "scope:6fd5d98dd7d31422a81d": {
+      "definition": "Deutscher Listenpreis Ovali-Käfer 1200 Standard, 30 PS",
+      "basis": "vw-kaefer-1200-30ps-standard-de",
+      "kind": "point",
+      "product": "final_products"
+    },
+    "scope:c562397e7dc1b6cdfbab": {
+      "basis": "ford-model-t-cumulative",
+      "definition": "Kumulierter Modell-T-Meilenstein, kein Jahresabsatz.",
+      "product": "goods"
+    },
+    "scope:eeb6e7a92e84de96b0e6": {
+      "basis": "beetle-wolfsburg-cumulative",
+      "definition": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
+      "product": "goods"
+    },
+    "scope:ca5bb9ea4a41571d760b": {
+      "basis": "vw-world-manufacture",
+      "definition": "Fahrzeugproduktion an Standorten außerhalb Deutschlands als Anteil an der weltweiten Konzernproduktion, einschließlich der vom Bericht erfassten Gemeinschaftsunternehmen.",
+      "product": "final_products"
+    },
+    "scope:a9c21c2a07db9d79c487": {
+      "basis": "west-german-farm-1957",
+      "definition": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
+      "product": "goods"
+    },
+    "scope:07a7620d5ca67767e932": {
+      "basis": "de-agricultural-census-2010",
+      "definition": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
+      "product": "goods"
+    },
+    "scope:5b0b067f3252bb51e2e8": {
+      "basis": "de-agricultural-census-2010",
+      "definition": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
+      "product": "goods"
+    },
+    "scope:8be78f01f031fcf88935": {
+      "basis": "edeka-conversions-1957",
+      "definition": "1957 auf volle Selbstbedienung umgestellte Edeka-Geschäfte laut historischer Auswertung.",
+      "product": "goods"
+    },
+    "scope:3ae82eea4deb40b6d928": {
+      "basis": "de-grocery-procurement-bka-2014",
+      "definition": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
+      "product": "mixed"
+    },
+    "scope:8217c3fb2bc25b0bb0b9": {
+      "basis": "rewe-de-online",
+      "definition": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
+      "product": "mixed"
+    },
+    "scope:88a3d3ab9c88ad670920": {
+      "basis": "vda-de-pkw-exports",
+      "definition": "Aus Deutschland exportierte Pkw in Stück laut VDA.",
+      "product": "goods"
+    },
+    "scope:a35d13654f86ea0dfffa": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Bruttoproduktionswert der in Deutschland produzierenden Unternehmen C29, unabhängig von der Eigentümernationalität.",
+      "product": "mixed"
+    },
+    "scope:495dc97f6967432e9d25": {
+      "basis": "de-c29-amne-2026",
+      "definition": "AAMNE-Bruttowertschöpfung einschließlich der im OECD-Kontensystem enthaltenen Nettogüterabgaben.",
+      "product": "mixed"
+    },
+    "scope:29ee73fc97326f8c4fae": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Bruttoexporte in Deutschland ansässiger Unternehmen der Automobilindustrie C29.",
+      "product": "mixed"
+    },
+    "scope:b59c6774d79cd7d03e53": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Direkt importierte Vorleistungen der in Deutschland ansässigen Unternehmen der Automobilindustrie C29.",
+      "product": "mixed"
+    },
+    "scope:42d4f03d185d80e3e9f3": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Bruttoproduktionswert ausländisch kontrollierter Unternehmen am Standort Deutschland in C29.",
+      "product": "mixed"
+    },
+    "scope:152515295b28a54bd3d1": {
+      "basis": "de-hs2017-8703-customs",
+      "definition": "Aggregierter Warenwert für vorwiegend zur Personenbeförderung bestimmte Kraftfahrzeuge. Importe CIF, Exporte FOB.",
+      "product": "final_products"
+    },
+    "scope:c07ea7e9501e71da15bf": {
+      "basis": "de-destatis-industrial-monthly-c29",
+      "definition": "Beschäftigte je im Monatsbericht erfasster Einheit im Wirtschaftszweig WZ08-29 (Quotient der Jahresangaben).",
+      "product": "mixed"
+    },
+    "scope:091fbef0610f6a30a783": {
+      "basis": "vw-world-manufacture",
+      "definition": "Fahrzeugproduktion an Standorten außerhalb Deutschlands als Anteil an der weltweiten Konzernproduktion, einschließlich der vom Bericht erfassten Gemeinschaftsunternehmen.",
+      "product": "final_products",
+      "component": "domestic_share"
+    },
+    "scope:b35927bc6da1cd94fdad": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Bruttoproduktionswert der in Deutschland produzierenden Unternehmen C29, unabhängig von der Eigentümernationalität.",
+      "product": "mixed",
+      "component": "domestic_control"
+    },
+    "scope:eb121a16ef15448b1f8d": {
+      "basis": "de-c29-amne-2026",
+      "definition": "AAMNE-Bruttowertschöpfung einschließlich der im OECD-Kontensystem enthaltenen Nettogüterabgaben.",
+      "product": "mixed",
+      "component": "domestic_control"
+    },
+    "scope:7f693170a428a9dbfb98": {
+      "basis": "de-c29-amne-2026",
+      "definition": "AAMNE-Bruttowertschöpfung einschließlich der im OECD-Kontensystem enthaltenen Nettogüterabgaben.",
+      "product": "mixed",
+      "component": "foreign_control"
+    },
+    "scope:dfd2c713929e31d47b21": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Bruttoexporte in Deutschland ansässiger Unternehmen der Automobilindustrie C29.",
+      "product": "mixed",
+      "component": "domestic_control"
+    },
+    "scope:5990092eb389001a90f6": {
+      "basis": "de-c29-amne-2026",
+      "definition": "Bruttoexporte in Deutschland ansässiger Unternehmen der Automobilindustrie C29.",
+      "product": "mixed",
+      "component": "foreign_control"
+    },
+    "scope:88ce2fddb4e88ae01fb0": {
+      "basis": "de-destatis-industrial-monthly-c29",
+      "definition": "Beschäftigte je im Monatsbericht erfasster Einheit im Wirtschaftszweig WZ08-29 (Quotient der Jahresangaben).",
+      "product": "mixed",
+      "component": "workers"
+    },
+    "scope:e6df33c4e37928351380": {
+      "basis": "de-destatis-industrial-monthly-c29",
+      "definition": "Beschäftigte je im Monatsbericht erfasster Einheit im Wirtschaftszweig WZ08-29 (Quotient der Jahresangaben).",
+      "product": "mixed",
+      "component": "reporting_units"
+    },
+    "scope:5a2fd30e0877833aea2e": {
+      "definition": "Beschäftigungsstruktur, %",
+      "kind": "point"
+    }
+  },
+  "units": {
+    "unit:money:1000000": {
+      "label": "Geld",
+      "dimension": "money",
+      "scale": "1000000",
+      "denominator": null
+    },
+    "unit:c9289a1fc1aa16120832": {
+      "label": "Personen",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:21496bb58aa02a4e3abb": {
+      "label": "Stunden",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:556f2cc0b17dbf3eec22": {
+      "label": "1000 t CO₂-Äquivalente",
+      "dimension": "physical",
+      "scale": "1000",
+      "denominator": null
+    },
+    "unit:9fbc8977c4c2584175a9": {
+      "label": "TJ",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:26aa510434950ada6e69": {
+      "label": "ha",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:8ca5d81566f88badd698": {
+      "label": "t",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:aae8bbcde3fba4cd9c34": {
+      "label": "%",
+      "dimension": "percentage",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:4b79c13c7378771e0f2a": {
+      "label": "Betriebe",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:c1c6d89079d6b4163be8": {
+      "label": "PS / 100 ha",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:794ae366c3df362b2c0f": {
+      "label": "Händler",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:money:1": {
+      "label": "Geld",
+      "dimension": "money",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:6ef123aafd982b05108f": {
+      "label": "Jahr",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:045d4b30ee2d691bfc69": {
+      "label": "Geschäfte",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:b36a4f9e0436444c5ab5": {
+      "label": "t/ha",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:money:1:per-t": {
+      "label": "Geld",
+      "dimension": "money",
+      "scale": "1",
+      "denominator": "t"
+    },
+    "unit:money:1000000000": {
+      "label": "Geld",
+      "dimension": "money",
+      "scale": "1000000000",
+      "denominator": null
+    },
+    "unit:3dd92d95f1fbdf23e58d": {
+      "label": "Mio. Fahrzeuge",
+      "dimension": "physical",
+      "scale": "1000000",
+      "denominator": null
+    },
+    "unit:361e5ae1f2b9cf9cc9d2": {
+      "label": "Fahrzeuge",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:1c055e9ef901b49264aa": {
+      "label": "Pkw",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:bea5e96e7683ed591ca4": {
+      "label": "Personen je Erhebungseinheit",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:17c1f0bbede8376789c7": {
+      "label": "Erhebungseinheiten",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:money:1:per-Person": {
+      "label": "Geld",
+      "dimension": "money",
+      "scale": "1",
+      "denominator": "Person"
+    },
+    "unit:money:1:per-Stunde": {
+      "label": "Geld",
+      "dimension": "money",
+      "scale": "1",
+      "denominator": "Stunde"
+    },
+    "unit:b2201dc265a2a4eb868c": {
+      "label": "Personen je Mio. EUR (verkettet, 2020)",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:89ccaba6b2cc3f728076": {
+      "label": "Faktor",
+      "dimension": "physical",
+      "scale": "1",
+      "denominator": null
+    },
+    "unit:a68d1f030f77efd024dd": {
+      "label": "Kategorie",
+      "dimension": "category",
+      "scale": "1",
+      "denominator": null
+    }
+  },
+  "currencies": {
+    "cur:DE_MARK_1873": {
+      "label": "Mark im Kaiserreich (Goldparität)",
+      "iso": null,
+      "area": "Deutsches Kaiserreich",
+      "valid_from": "1873",
+      "valid_to": "1914-08"
+    },
+    "cur:DE_PAPIERMARK": {
+      "label": "Mark nach Aussetzung der Goldparität",
+      "iso": null,
+      "area": "Deutsches Reich",
+      "valid_from": "1914-08",
+      "valid_to": "1924"
+    },
+    "cur:DE_REICHSMARK": {
+      "label": "Reichsmark",
+      "iso": null,
+      "area": "Deutsches Reich und Nachkriegsgebiete",
+      "valid_from": "1924",
+      "valid_to": "1948"
+    },
+    "cur:DE_RENTENMARK": {
+      "label": "Rentenmark",
+      "iso": null,
+      "area": "Deutsches Reich und Nachkriegsgebiete",
+      "valid_from": "1923",
+      "valid_to": "1948"
+    },
+    "cur:DE_DEUTSCHE_MARK": {
+      "label": "Deutsche Mark",
+      "iso": "DEM",
+      "area": "Westzonen/Bundesrepublik Deutschland",
+      "valid_from": "1948",
+      "valid_to": "2002"
+    },
+    "cur:DE_DDR_MARK": {
+      "label": "Mark der DDR",
+      "iso": null,
+      "area": "DDR",
+      "valid_from": "1968",
+      "valid_to": "1990-07"
+    },
+    "cur:EUR": {
+      "label": "Euro",
+      "iso": "EUR",
+      "area": "Euro-Währungsraum",
+      "valid_from": "1999",
+      "valid_to": null
+    },
+    "cur:USD": {
+      "label": "US-Dollar",
+      "iso": "USD",
+      "area": "USA",
+      "valid_from": null,
+      "valid_to": null
+    },
+    "cur:JPY": {
+      "label": "Yen",
+      "iso": "JPY",
+      "area": "Japan",
+      "valid_from": null,
+      "valid_to": null
+    },
+    "cur:GBP": {
+      "label": "Pfund Sterling",
+      "iso": "GBP",
+      "area": "Vereinigtes Königreich",
+      "valid_from": null,
+      "valid_to": null
+    },
+    "cur:ECU": {
+      "label": "European Currency Unit",
+      "iso": "XEU",
+      "area": "Europäisches Währungssystem",
+      "valid_from": "1979",
+      "valid_to": "1999"
+    }
+  },
+  "classifications": {
+    "class:5d4471b23bf00ebd3671": {
+      "label": "WZ 2008 / NACE Rev. 2 · A01 und Landwirtschaftliche Gesamtrechnung"
+    },
+    "class:14ea875228a53144c819": {
+      "label": "WZ 2008 / NACE Rev. 2 · C29"
+    },
+    "class:daf84292d7ca092934af": {
+      "label": "ZEW · WZ 26.1–26.4, 26.8, 58.2, 61, 62, 63.1"
+    },
+    "class:d30cce6f7531d6fefec7": {
+      "label": "Historische Berufsabteilung Landwirtschaft, Gärtnerei und Tierzucht"
+    },
+    "class:f819188eb223e3971101": {
+      "label": "ESVG 2010 · WZ 2008"
+    },
+    "class:b8866b83981e82c98eb8": {
+      "label": "Historische Volks- und Berufszählung"
+    }
+  }
+}

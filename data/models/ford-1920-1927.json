@@ -12,22 +12,22 @@
   "scope": "Retrospektive BMC für das Model T in den 1920er-Jahren bis zum Produktionsende 1927. Preise sind nominale historische USD.",
   "sources": [
     {
-      "id": "ford",
-      "title": "Ford Motor Company – Moving Assembly Line and Five-Dollar Workday",
-      "url": "https://corporate.ford.com//articles/history/moving-assembly-line/",
-      "type": "Unternehmenshistorie"
+      "$source": [
+        "src:ford-1920-1927:ford",
+        "ford"
+      ]
     },
     {
-      "id": "museum",
-      "title": "The Henry Ford – Model T",
-      "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2015/01/28/fords-model-t",
-      "type": "Museum / Sekundärquelle"
+      "$source": [
+        "src:ford-1920-1927:museum",
+        "museum"
+      ]
     },
     {
-      "id": "jeh",
-      "title": "The Model T – Journal of Economic History",
-      "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/model-t/A783993184F1741EDC6F6A76B9D6D98D",
-      "type": "Forschung"
+      "$source": [
+        "src:ford-1920-1927:jeh",
+        "jeh"
+      ]
     }
   ],
   "blocks": {
@@ -112,7 +112,9 @@
       "metrics": [
         {
           "label": "Händler",
-          "value": 9400,
+          "value": {
+            "$value": "obs:ford-1920-1927:e1"
+          },
           "unit": "Händler",
           "year": 1923,
           "scope": "USA; gerundet",
@@ -166,7 +168,9 @@
       "metrics": [
         {
           "label": "Model-T-Preis",
-          "value": 260,
+          "value": {
+            "$value": "obs:ford-1920-1927:e2"
+          },
           "unit": "USD",
           "year": 1925,
           "scope": "Historischer Verkaufspreis laut Ford",
@@ -184,7 +188,9 @@
   "highlights": [
     {
       "label": "Model-T-Preis",
-      "value": 260,
+      "value": {
+        "$value": "obs:ford-1920-1927:e2"
+      },
       "unit": "USD",
       "year": 1925,
       "scope": "Historischer Verkaufspreis laut Ford",
@@ -194,7 +200,9 @@
     },
     {
       "label": "Händler",
-      "value": 9400,
+      "value": {
+        "$value": "obs:ford-1920-1927:e1"
+      },
       "unit": "Händler",
       "year": 1923,
       "scope": "USA; gerundet",
@@ -204,7 +212,9 @@
     },
     {
       "label": "15-millionstes Model T",
-      "value": 1927,
+      "value": {
+        "$value": "obs:ford-1920-1927:e3"
+      },
       "unit": "Jahr",
       "year": 1927,
       "scope": "Kumulierte Fertigung bis 1927",
@@ -227,7 +237,9 @@
       {
         "id": "retail",
         "label": "Historischer Verkaufspreis Model T",
-        "value": 260,
+        "value": {
+          "$value": "obs:ford-1920-1927:e2"
+        },
         "unit": "USD",
         "status": "evidence",
         "evidence_id": "e2",

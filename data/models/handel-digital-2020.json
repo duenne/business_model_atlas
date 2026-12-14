@@ -13,10 +13,10 @@
   "to": 2026,
   "sources": [
     {
-      "id": "rewe-digital",
-      "title": "Interview zur Entwicklung von Liefer- und Abholservice",
-      "type": "Unternehmensauskunft",
-      "url": "https://www.presseportal.de/pm/66749/4893148"
+      "$source": [
+        "src:handel-digital-2020:rewe-digital",
+        "rewe-digital"
+      ]
     }
   ],
   "blocks": {
@@ -126,7 +126,9 @@
   "highlights": [
     {
       "label": "Rewe-Angabe zum Online-Umsatzanteil des deutschen Geschäfts, Liefer- und Abholservice zusammen.",
-      "value": 2,
+      "value": {
+        "$value": "obs:handel-digital-2020:retail-online-share-2020"
+      },
       "unit": "%",
       "year": 2020,
       "scope": "Deutschland",

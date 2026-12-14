@@ -19,7 +19,9 @@
         {
           "year": 1907,
           "region": "Deutsches Reich",
-          "source": "https://www.bpb.de/shop/zeitschriften/izpb/laendliche-raeume-343/312706/wirtschaftliche-vielfalt-laendlicher-raeume/",
+          "source": {
+            "$source_url": "src:decade:1900:0"
+          },
           "locator": "Historischer Rückblick zur Erwerbstätigkeit",
           "label": "Anteil primärer Sektor an Erwerbstätigen: 35 %",
           "status": "documented"
@@ -98,13 +100,21 @@
         {
           "year": 1955,
           "region": "Früheres Bundesgebiet (1955 ohne Berlin und Saarland)",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:1950:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 1955; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            18.5,
-            47.1,
-            34.4
+            {
+              "$value": "obs:decade:1950:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:1950:0:production"
+            },
+            {
+              "$value": "obs:decade:1950:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -124,13 +134,21 @@
         {
           "year": 1960,
           "region": "Früheres Bundesgebiet (1955 ohne Berlin und Saarland)",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:1960:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 1960; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            13.7,
-            47.9,
-            38.3
+            {
+              "$value": "obs:decade:1960:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:1960:0:production"
+            },
+            {
+              "$value": "obs:decade:1960:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -152,13 +170,21 @@
         {
           "year": 1970,
           "region": "Früheres Bundesgebiet (1955 ohne Berlin und Saarland)",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:1970:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 1970; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            8.4,
-            46.5,
-            45.1
+            {
+              "$value": "obs:decade:1970:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:1970:0:production"
+            },
+            {
+              "$value": "obs:decade:1970:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -182,13 +208,21 @@
         {
           "year": 1980,
           "region": "Früheres Bundesgebiet (1955 ohne Berlin und Saarland)",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:1980:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 1980; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            5.1,
-            41.1,
-            53.8
+            {
+              "$value": "obs:decade:1980:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:1980:0:production"
+            },
+            {
+              "$value": "obs:decade:1980:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -208,13 +242,21 @@
         {
           "year": 1991,
           "region": "Deutschland",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:1990:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 1991; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            3,
-            35.6,
-            61.3
+            {
+              "$value": "obs:decade:1990:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:1990:0:production"
+            },
+            {
+              "$value": "obs:decade:1990:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -237,13 +279,21 @@
         {
           "year": 2000,
           "region": "Deutschland",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:2000:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 2000; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            1.9,
-            28.4,
-            69.7
+            {
+              "$value": "obs:decade:2000:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:2000:0:production"
+            },
+            {
+              "$value": "obs:decade:2000:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -267,13 +317,21 @@
         {
           "year": 2010,
           "region": "Deutschland",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:2010:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 2010; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            1.6,
-            24.4,
-            74
+            {
+              "$value": "obs:decade:2010:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:2010:0:production"
+            },
+            {
+              "$value": "obs:decade:2010:0:services"
+            }
           ],
           "status": "documented"
         }
@@ -299,20 +357,30 @@
         {
           "year": 2025,
           "region": "Deutschland",
-          "source": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
+          "source": {
+            "$source_url": "src:decade:2020:0"
+          },
           "locator": "Tabelle Erwerbstätige im Inland nach Wirtschaftssektoren, Zeile 2025; Stand 30.09.2026",
           "label": "Beschäftigungsstruktur, %",
           "sectors": [
-            1.2,
-            22.9,
-            75.9
+            {
+              "$value": "obs:decade:2020:0:agriculture"
+            },
+            {
+              "$value": "obs:decade:2020:0:production"
+            },
+            {
+              "$value": "obs:decade:2020:0:services"
+            }
           ],
           "status": "documented"
         },
         {
           "year": 2025,
           "region": "Weltweit",
-          "source": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+          "source": {
+            "$source_url": "src:decade:2020:1"
+          },
           "locator": "2026 AI Index, Economy – Investment",
           "label": "Private KI-Investitionen: 344,66 Mrd. USD (alle KI, nicht nur generative KI)",
           "status": "documented"

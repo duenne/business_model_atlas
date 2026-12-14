@@ -2,179 +2,154 @@
   "schema_version": 1,
   "sources": [
     {
-      "id": "eurostat-nama-10-a64",
-      "title": "Volkswirtschaftliche Gesamtrechnungen nach detaillierten Wirtschaftszweigen (nama_10_a64)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-nama-10-a64",
+        "eurostat-nama-10-a64"
+      ]
     },
     {
-      "id": "eurostat-nama-10-a64-e",
-      "title": "Erwerbstätigkeit nach detaillierten Wirtschaftszweigen (nama_10_a64_e)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_e/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-nama-10-a64-e",
+        "eurostat-nama-10-a64-e"
+      ]
     },
     {
-      "id": "eurostat-nama-10-gdp",
-      "title": "Bruttoinlandsprodukt und Hauptaggregate (nama_10_gdp)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-nama-10-gdp",
+        "eurostat-nama-10-gdp"
+      ]
     },
     {
-      "id": "eurostat-env-ac-ainah-r2",
-      "title": "Luftemissionsrechnungen nach Wirtschaftszweig (env_ac_ainah_r2)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_ainah_r2/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-env-ac-ainah-r2",
+        "eurostat-env-ac-ainah-r2"
+      ]
     },
     {
-      "id": "eurostat-env-ac-pefasu",
-      "title": "Physische Energieflussrechnungen (env_ac_pefasu)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_pefasu/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-env-ac-pefasu",
+        "eurostat-env-ac-pefasu"
+      ]
     },
     {
-      "id": "eurostat-rd-e-berdindr2",
-      "title": "Intramurale FuE-Ausgaben des Unternehmenssektors (rd_e_berdindr2)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_berdindr2/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-rd-e-berdindr2",
+        "eurostat-rd-e-berdindr2"
+      ]
     },
     {
-      "id": "eurostat-sbs-na-ind-r2",
-      "title": "Jährliche Unternehmensstatistik der Industrie (sbs_na_ind_r2)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/sbs_na_ind_r2/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-sbs-na-ind-r2",
+        "eurostat-sbs-na-ind-r2"
+      ]
     },
     {
-      "id": "eurostat-aact-eaa01",
-      "title": "Landwirtschaftliche Gesamtrechnung (aact_eaa01)",
-      "publisher": "Eurostat / nationale Statistiklieferung",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-aact-eaa01",
+        "eurostat-aact-eaa01"
+      ]
     },
     {
-      "id": "destatis-auto",
-      "title": "GENESIS 42111-0003 · Jahresergebnisse der Industriebetriebe",
-      "publisher": "Statistisches Bundesamt",
-      "url": "https://genesis.destatis.de/datenbank/online/statistic/421%2A/table/42111-0003",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:destatis-auto",
+        "destatis-auto"
+      ]
     },
     {
-      "id": "destatis-vgr",
-      "title": "GENESIS 81000 · Volkswirtschaftliche Gesamtrechnungen des Bundes",
-      "publisher": "Statistisches Bundesamt",
-      "url": "https://genesis.destatis.de/datenbank/online/statistic/81000/details",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:destatis-vgr",
+        "destatis-vgr"
+      ]
     },
     {
-      "id": "destatis-io",
-      "title": "Input-Output-Rechnungen",
-      "publisher": "Statistisches Bundesamt",
-      "url": "https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/input-output-accounts.html",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:destatis-io",
+        "destatis-io"
+      ]
     },
     {
-      "id": "ba-employment",
-      "title": "Beschäftigte nach Wirtschaftszweigen",
-      "publisher": "Bundesagentur für Arbeit",
-      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Beschaeftigte/Beschaeftigte-Nav.html",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:ba-employment",
+        "ba-employment"
+      ]
     },
     {
-      "id": "ba-wage",
-      "title": "Sozialversicherungspflichtige Bruttoarbeitsentgelte",
-      "publisher": "Bundesagentur für Arbeit",
-      "url": "https://statistik.arbeitsagentur.de/DE/Navigation/Statistiken/Fachstatistiken/Beschaeftigung/Entgelt/Entgelt-Nav.html",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:ba-wage",
+        "ba-wage"
+      ]
     },
     {
-      "id": "bmf-tax",
-      "title": "Historische kassenmäßige Steuereinnahmen",
-      "publisher": "Bundesministerium der Finanzen",
-      "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/entwicklung-der-steuereinnahmen.html",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:bmf-tax",
+        "bmf-tax"
+      ]
     },
     {
-      "id": "drv-pension",
-      "title": "Historische Beitragsbemessungsgrenzen der Rentenversicherung",
-      "publisher": "Deutsche Rentenversicherung",
-      "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgz.html",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:drv-pension",
+        "drv-pension"
+      ]
     },
     {
-      "id": "drv-health",
-      "title": "Historische Beitragsbemessungsgrenzen der Kranken- und Pflegeversicherung",
-      "publisher": "Deutsche Rentenversicherung",
-      "url": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_bybmgzkvpv.html",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:drv-health",
+        "drv-health"
+      ]
     },
     {
-      "id": "eu-klems",
-      "title": "EUKLEMS & INTANProd, Ausgabe 2025",
-      "publisher": "Luiss Lab of European Economics",
-      "url": "https://euklems-intanprod-llee.luiss.it/",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eu-klems",
+        "eu-klems"
+      ]
     },
     {
-      "id": "oecd-tiva",
-      "title": "TiVA 2025 · Principal Indicators, levels",
-      "publisher": "OECD",
-      "url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.PIE&df%5Bid%5D=DSD_TIVA_MAINLV%40DF_MAINLV&df%5Bvs%5D=1.1&dq=EXGR%2BEXGR_DVA%2BIMGR.DEU.C29.W..A&pd=2010%2C2020",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:oecd-tiva",
+        "oecd-tiva"
+      ]
     },
     {
-      "id": "bmel-lgr",
-      "title": "Landwirtschaftliche Gesamtrechnung",
-      "publisher": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
-      "url": "https://www.bmel-statistik.de/landwirtschaft/landwirtschaftliche-gesamtrechnung/landwirtschaftliche-gesamtrechnung-in-der-eu",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:bmel-lgr",
+        "bmel-lgr"
+      ]
     },
     {
-      "id": "zew-ikt-2022",
-      "title": "IKT-Branchenbild 2022",
-      "publisher": "BMWK / ZEW Mannheim",
-      "url": "https://www.zew.de/fileadmin/FTP/gutachten/IKTMonitoring/IKT-Branchenbild2022.pdf",
-      "type": "research report"
+      "$source": [
+        "src:economic-impact:zew-ikt-2022",
+        "zew-ikt-2022"
+      ]
     },
     {
-      "id": "reich-jahrbuch-1911",
-      "title": "Statistisches Jahrbuch für das Deutsche Reich, Jahrgang 1911",
-      "publisher": "Kaiserliches Statistisches Amt · Universitätsbibliothek Mannheim",
-      "url": "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514401303_1911/514401303_1911.pdf",
-      "type": "historical official statistics"
+      "$source": [
+        "src:economic-impact:reich-jahrbuch-1911",
+        "reich-jahrbuch-1911"
+      ]
     },
     {
-      "id": "reich-zensus-1907",
-      "title": "Berufszählung 1907 · historische Beschäftigungsstatistik",
-      "publisher": "Kaiserliches Statistisches Amt, 1909 · Deutsche Digitale Bibliothek",
-      "url": "https://api.deutsche-digitale-bibliothek.de/binary/679f8bab-203f-47dc-aad3-6a8cea8f914e.pdf#page=161",
-      "type": "historical official statistics"
+      "$source": [
+        "src:economic-impact:reich-zensus-1907",
+        "reich-zensus-1907"
+      ]
     },
     {
-      "id": "reich-berufsgruppen",
-      "title": "Berufsgruppen im Reich 1907, 1895, 1882",
-      "publisher": "Handbuch der Politik, Band 2 · Digitalisat",
-      "url": "https://de.wikisource.org/wiki/Seite:Handbuch_der_Politik_Band_2.pdf/213",
-      "type": "historical reference"
+      "$source": [
+        "src:economic-impact:reich-berufsgruppen",
+        "reich-berufsgruppen"
+      ]
     },
     {
-      "id": "eurostat-apro-cpsh1",
-      "title": "Pflanzliche Erzeugung bei Standardfeuchtigkeit (apro_cpsh1)",
-      "publisher": "Eurostat / nationale Agrarstatistik",
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table?lang=de",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:eurostat-apro-cpsh1",
+        "eurostat-apro-cpsh1"
+      ]
     },
     {
-      "id": "destatis-crops",
-      "title": "GENESIS 41241-0005 · Anbaufläche, Erntemenge und Hektarertrag",
-      "publisher": "Statistisches Bundesamt",
-      "url": "https://genesis.destatis.de/datenbank/online/url/39ef4c7d",
-      "type": "official statistics"
+      "$source": [
+        "src:economic-impact:destatis-crops",
+        "destatis-crops"
+      ]
     }
   ]
 }

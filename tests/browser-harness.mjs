@@ -16,7 +16,7 @@ export async function atlasBrowser() {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.route(`${url}**`, async route => {
-        const resource = route.request().url().slice(url.length) || 'index.html';
+        const resource = new URL(route.request().url()).pathname.slice(new URL(url).pathname.length) || 'index.html';
         const file = resolve(dist, resource);
         assert.ok(file.startsWith(dist + sep));
         try {

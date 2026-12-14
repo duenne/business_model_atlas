@@ -1,6 +1,18 @@
-# Business Model Atlas · v6
+# Business Model Atlas · v7
 
 Interaktive, quellenorientierte Geschäftsmodell-Bibliothek. GitHub Pages hostet ausschließlich die statisch generierte Seite; GitHub Actions führt die Recherche aus. Die vorhandenen Ford- und VW-Modelle sind vorläufige Rekonstruktionen mit übernommenen, noch auf genaue Fundstellen zu prüfenden Belegen. VW-Stückkosten sind ein Szenario, keine Istkosten.
+
+## Version 7 · Relationales Datenfundament
+
+Die Kennzahlen der bestehenden Fachprofile stammen aus einem gemeinsamen Beobachtungsregister. Originalwerte, Revisionen und Quellenfundstellen bleiben nachvollziehbar. Ausgewählte deutsche Geldwerte haben in den Kennzahlen und Vergleichen eine aufklappbare Kaufkraftansicht. Die Startansicht und die statische GitHub-Pages-Auslieferung bleiben erhalten.
+
+```sh
+python3 scripts/validate.py
+python3 scripts/build_database.py /tmp/atlas.sqlite
+python3 scripts/build.py
+```
+
+Der Workflow stellt den SQLite-Forschungsstand und das Buildmanifest als CI-Artefakt bereit. Browserzugriff funktioniert über die statischen JSON-Daten. [Migrationsbilanz, Referenzquellen und Abfragen](docs/data-foundation-v7.md) · [Architektur](docs/architecture/README.md)
 
 ## Version 6 · Evolution und Marktorientierung
 
@@ -15,7 +27,7 @@ python3 scripts/evolution_research.py --plan --track orientation
 
 Der Workflow `evolution-research.yml` kann auf `main` manuell gestartet werden. `EVOLUTION_RESEARCH_ENABLED=true` aktiviert den wöchentlichen Zeitplan. Pro Lauf sind eine Aufgabe, ein Responses-API-Aufruf, höchstens vier Web-Tool-Aufrufe und 5.200 Ausgabetokens vorgesehen. Ein offener Evolution-Recherche-PR pausiert weitere geplante Läufe. Der Workflow schreibt geprüfte Entwürfe in einen PR.
 
-Der Pages-Build läuft auf Ubuntu 24.04 mit Node 22. Die Chromium-Tests für v5 und v6 sind Voraussetzung für den Pages-Artefakt-Upload.
+Der Pages-Build läuft auf Ubuntu 24.04 mit Node 22. Die Chromium-Tests für v5, v6 und v7 sind Voraussetzung für den Pages-Artefakt-Upload.
 
 ## Version 5 · Economic Impact Profile
 
@@ -51,14 +63,14 @@ Voraussichtliche Standardadresse: https://duenne.github.io/business_model_atlas/
 1. In GitHub Settings → Secrets and variables → Actions den Repository-Secret `OPENAI_API_KEY` hinzufügen (separat abgerechneter API-Zugang; nie committen). Alternativ lokal `gh secret set OPENAI_API_KEY` ausführen und Schlüssel verdeckt eingeben.
 2. In Settings → Actions → General ggf. „Allow GitHub Actions to create and approve pull requests“ erlauben. Agent fordert keine Freigabe an und merged nie selbst.
 3. `python3 scripts/research.py --plan` zeigt nächsten Task ohne API-Aufruf. Start: `gh workflow run research.yml --ref main -f task=opel-1920-1930`. Ohne task wird der erste noch nicht vorhandene Backlog-Eintrag gewählt.
-4. Workflow sammelt Quellen und Evidenzen über die OpenAI Responses API mit Websuche, erstellt danach aus diesen Evidenzen eine BMC in einem separaten API-Aufruf, prüft Referenzen und legt einen neuen Pull Request an. Menschliche Prüfung nach `agents/review.md`, dann Merge. Agent schreibt nie auf main und verändert keine bestehenden Modelle. Ein fehlgeschlagener Lauf veröffentlicht nichts. Agenten-PRs mit GITHUB_TOKEN lösen andere Workflows ggf. nicht aus; der Research-Workflow validiert selbst vor PR-Erstellung.
+4. Workflow sammelt Quellen und Evidenzen über die OpenAI Responses API mit Websuche, erstellt danach aus diesen Evidenzen eine BMC in einem separaten API-Aufruf, prüft Referenzen und legt einen Review-Vorschlag in einem Pull Request an. Menschliche Prüfung nach `agents/review.md`, dann Merge. Agent schreibt nie auf main und verändert keine bestehenden Modelle. Ein fehlgeschlagener Lauf veröffentlicht nichts. Agenten-PRs mit GITHUB_TOKEN lösen andere Workflows ggf. nicht aus; der Research-Workflow validiert selbst vor PR-Erstellung.
 5. Zeitplan Montag 06:17 UTC; standardmäßig inaktiv. Aktivierung mit `gh variable set RESEARCH_ENABLED --body true`; Deaktivierung mit `gh variable set RESEARCH_ENABLED --body false`. Ein Modell pro Lauf, max. 8 Web-Tool-Aufrufe, zwei begrenzte API-Antworten. `OPENAI_MODEL` optional (Standard `gpt-5-mini`; Verfügbarkeit im API-Konto prüfen). API-Budget im OpenAI-Projekt separat setzen; Limits pro Lauf sind keine harte Kostengarantie.
 
 ## Datenstruktur
 
 - `data/index.json`: Modellkatalog (from/to inklusiv), Pfade relativ zur Website.
-- `data/models/*.json`: BMC mit Quellenliste, neun Blöcken, Kennzahlen, Forschungsfragen; optional hypothetisches Kostenmodell.
-- `data/evidence/*.json`: Evidenz pro Modell mit Quellen-ID, Fundstelle, Bezugsjahr, Abgrenzung, Status und optional Kennzahl. BMC-Blöcke verweisen auf Evidenz-IDs; Quelle und Evidenz-ID sind innerhalb des Modells eindeutig. Neue Modelle verwenden `research_status: source_linked`; alte Modelle `legacy_unreviewed`.
+- `data/models/*.json`: BMC mit Referenzen auf Quellen, Evidenzen und Kennzahlen, Forschungsfragen und Unit Economics.
+- `data/observations/`, `data/reference/`, `data/sources/register.json` und `data/evidence/canonical/`: globale Originalbeobachtungen und Referenzregister. `data/evidence/*.json` projiziert die Modellbelege mit den bisherigen lokalen IDs.
 - `data/sources/archives.json`: Recherche-Einstiegspunkte (keine Belege). `dist/data/sources/source-registry.json` wird aus allen Modellen dedupliziert generiert.
 - `data/schemas/`: Dokumentationsschemata. `scripts/validate.py` ist die ausführbare Prüfung inkl. referenzieller Integrität; prüft nicht die historische Wahrheit.
 - `research/backlog.json`: geordnete Forschungsaufträge, manuell erweiterbar. `agents/`: Prompts und Review-Regeln.
@@ -75,7 +87,7 @@ node tests/unit.test.js
 node tests/impact.test.js
 ```
 
-Der Workflow `economic-research.yml` ist manuell auf `main` startbar. Die Option `import_only` aktualisiert freigegebene Eurostat-Reihen ohne OpenAI-Aufruf. Für Quellenrecherche ist das bestehende Repository-Secret `OPENAI_API_KEY` erforderlich. Der Zeitplan wird mit `ECONOMIC_RESEARCH_ENABLED=true` bewusst aktiviert. Pro Lauf wird höchstens eine Aufgabe mit einem API-Aufruf, maximal vier Web-Tool-Aufrufen und 4.800 Ausgabetokens bearbeitet. Der Workflow bereitet einen Pull Request zur fachlichen Prüfung vor. Bei einem offenen Economic-Impact-Research-PR pausiert der Zeitplan.
+Der Workflow `economic-research.yml` ist manuell auf `main` startbar. Die Option `import_only` erzeugt Review-Vorschläge zu freigegebenen Eurostat-Reihen ohne OpenAI-Aufruf. Für Quellenrecherche ist das bestehende Repository-Secret `OPENAI_API_KEY` erforderlich. Der Zeitplan wird mit `ECONOMIC_RESEARCH_ENABLED=true` bewusst aktiviert. Pro Lauf wird höchstens eine Aufgabe mit einem API-Aufruf, maximal vier Web-Tool-Aufrufen und 4.800 Ausgabetokens bearbeitet. Der Workflow bereitet einen Pull Request zur fachlichen Prüfung vor. Bei einem offenen Economic-Impact-Research-PR pausiert der Zeitplan.
 
 ## Grenzen
 

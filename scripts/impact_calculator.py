@@ -87,8 +87,10 @@ def decade_summary(series, decade):
     kind = series['kind']
     if kind in PERIOD_AVERAGES:
         result['average'] = mean(values)
-    if kind in PERIOD_TOTALS:
+    if kind in PERIOD_TOTALS and not series.get('price_basis', '').startswith('chain-'):
         result['total'] = decimal_total(values)
+    if series.get('price_basis', '').startswith('chain-'):
+        result['official_volume'] = True
     if kind == 'annual_average' and series.get('metric') == 'employment':
         result['employment_years'] = decimal_total(values)
     if kind == 'year_end_stock' and decade + 9 in observations:

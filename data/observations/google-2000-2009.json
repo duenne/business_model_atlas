@@ -1,0 +1,133 @@
+{
+  "schema_version": 7,
+  "observations": [
+    {
+      "id": "obs:google-2000-2009:e1",
+      "subject_id": "sub:model:google-2000-2009",
+      "metric_id": "metric:scoped_8c3fae2bb4bc4eb14c67",
+      "period_id": "period:2004",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:471b4a81f05e5d7f283c",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:google-2000-2009:e1:r1",
+          "revision_no": 1,
+          "value_decimal": "3189223000",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:google-2000-2009:e1"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:google-2000-2009:e2",
+      "subject_id": "sub:model:google-2000-2009",
+      "metric_id": "metric:scoped_d6bc38848ae9b5259c4e",
+      "period_id": "period:2004",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:471b4a81f05e5d7f283c",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:google-2000-2009:e2:r1",
+          "revision_no": 1,
+          "value_decimal": "3143288000",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:google-2000-2009:e2"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:google-2000-2009:e3",
+      "subject_id": "sub:model:google-2000-2009",
+      "metric_id": "metric:scoped_f746fd99c9b21418b414",
+      "period_id": "period:2004",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:471b4a81f05e5d7f283c",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:google-2000-2009:e3:r1",
+          "revision_no": 1,
+          "value_decimal": "1457653000",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:google-2000-2009:e3"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:google-2000-2009:e4",
+      "subject_id": "sub:model:google-2000-2009",
+      "metric_id": "metric:scoped_6b53bca8b6be9a60545c",
+      "period_id": "period:2004",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:471b4a81f05e5d7f283c",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:google-2000-2009:e4:r1",
+          "revision_no": 1,
+          "value_decimal": "1228700000",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:google-2000-2009:e4"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    }
+  ]
+}

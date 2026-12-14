@@ -2,55 +2,16 @@
   "model_id": "vw-kaefer-1950-1960",
   "items": [
     {
-      "id": "beetle-1955-count",
-      "source_id": "vw-beetle-history",
-      "year": 1955,
-      "scope": "Bundesrepublik Deutschland (vor 1990)",
-      "locator": "Abschnitte zur Serienfertigung und zum jeweiligen Jubiläumsfahrzeug",
-      "claim": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
-      "status": "documented",
-      "metric": {
-        "label": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
-        "value": 1000000,
-        "unit": "Fahrzeuge"
-      }
+      "$evidence": "ev:vw-kaefer-1950-1960:beetle-1955-count"
     },
     {
-      "id": "beetle-1950-count",
-      "source_id": "vw-beetle-history",
-      "year": 1950,
-      "scope": "Bundesrepublik Deutschland (vor 1990)",
-      "locator": "Abschnitte zur Serienfertigung und zum jeweiligen Jubiläumsfahrzeug",
-      "claim": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
-      "status": "documented",
-      "metric": {
-        "label": "Von Volkswagen genannter kumulierter Käfer-Produktionsmeilenstein, kein Jahresvolumen.",
-        "value": 100000,
-        "unit": "Fahrzeuge"
-      }
+      "$evidence": "ev:vw-kaefer-1950-1960:beetle-1950-count"
     },
     {
-      "id": "beetle-export",
-      "source_id": "vw-beetle-series",
-      "year": 1955,
-      "scope": "Bundesrepublik Deutschland (vor 1990)",
-      "locator": "Historischer Rückblick, Exportaufnahme und Aufstieg des Typ 1",
-      "claim": "Volkswagen nahm früh den Export des in Wolfsburg gebauten Typ 1 auf.",
-      "status": "documented"
+      "$evidence": "ev:vw-kaefer-1950-1960:beetle-export"
     },
     {
-      "id": "beetle-list-price-1954",
-      "source_id": "vw-50s-list-prices",
-      "claim": "Preisangabe des Herstellers für die Standardvariante. Händlerabschläge und Nettoerlös sind unbekannt.",
-      "year": 1954,
-      "locator": "PDF-S. 30, Tabelle Preisentwicklung Deutschland, Zeile 1954, Ovali-Käfer 1200 – 30 PS",
-      "scope": "Bundesrepublik Deutschland (vor 1990)",
-      "status": "documented",
-      "metric": {
-        "label": "Listenpreis 1200 Standard",
-        "value": 3950,
-        "unit": "DEM"
-      }
+      "$evidence": "ev:vw-kaefer-1950-1960:beetle-list-price-1954"
     }
   ]
 }

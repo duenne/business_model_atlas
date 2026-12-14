@@ -12,28 +12,28 @@
   "scope": "Kein realer Einzelhof. Reichsstatistik und zeitgenössische Marktberichte sind Referenzwerte; lokale Ab-Hof-Preise und Haushaltsdaten fehlen.",
   "sources": [
     {
-      "id": "ghdi",
-      "title": "Organisation der deutschen Landwirtschaft 1882 und 1907",
-      "url": "https://germanhistorydocs.org/de/das-wilhelminische-kaiserreich-und-der-erste-weltkrieg-1890-1918/organisation-der-deutschen-landwirtschaft-1882-und-1907",
-      "type": "Historische Statistik, ediert"
+      "$source": [
+        "src:kleinbauer-1900:ghdi",
+        "ghdi"
+      ]
     },
     {
-      "id": "handbuch",
-      "title": "Die Landwirtschaft mit ihren Nebengewerben (Handbuch der Politik, 1913)",
-      "url": "https://de.wikisource.org/wiki/Die_Landwirtschaft_mit_ihren_Nebengewerben",
-      "type": "Zeitgenössisches Handbuch, Transkription"
+      "$source": [
+        "src:kleinbauer-1900:handbuch",
+        "handbuch"
+      ]
     },
     {
-      "id": "gesis",
-      "title": "Getreidepreise 1791–1934, ZA8296",
-      "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
-      "type": "Forschungsdatenkatalog – weiterführend"
+      "$source": [
+        "src:kleinbauer-1900:gesis",
+        "gesis"
+      ]
     },
     {
-      "id": "jahrbuch",
-      "title": "Statistische Jahrbücher, UB Mannheim",
-      "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
-      "type": "Primärquellenarchiv – weiterführend"
+      "$source": [
+        "src:kleinbauer-1900:jahrbuch",
+        "jahrbuch"
+      ]
     }
   ],
   "blocks": {
@@ -66,7 +66,9 @@
       "metrics": [
         {
           "label": "Roggenertrag",
-          "value": 1.44,
+          "value": {
+            "$value": "obs:kleinbauer-1900:e2"
+          },
           "unit": "t/ha",
           "year": 1900,
           "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
@@ -91,7 +93,9 @@
       "metrics": [
         {
           "label": "Anteil Betriebe 2–5 ha",
-          "value": 17.6,
+          "value": {
+            "$value": "obs:kleinbauer-1900:e1"
+          },
           "unit": "%",
           "year": 1907,
           "scope": "Deutsches Reich; Betriebe 2–5 ha",
@@ -168,7 +172,9 @@
       "metrics": [
         {
           "label": "Roggenertrag",
-          "value": 1.44,
+          "value": {
+            "$value": "obs:kleinbauer-1900:e2"
+          },
           "unit": "t/ha",
           "year": 1900,
           "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
@@ -194,7 +200,9 @@
       "metrics": [
         {
           "label": "Roggen-Großhandelspreis",
-          "value": 140.7,
+          "value": {
+            "$value": "obs:kleinbauer-1900:e3"
+          },
           "unit": "Mark/t",
           "year": 1901,
           "scope": "Berlin; Großhandel, nicht Ab-Hof",
@@ -209,7 +217,9 @@
   "highlights": [
     {
       "label": "Anteil Betriebe 2–5 ha",
-      "value": 17.6,
+      "value": {
+        "$value": "obs:kleinbauer-1900:e1"
+      },
       "unit": "%",
       "year": 1907,
       "scope": "Deutsches Reich; Betriebe 2–5 ha",
@@ -219,7 +229,9 @@
     },
     {
       "label": "Roggenertrag",
-      "value": 1.44,
+      "value": {
+        "$value": "obs:kleinbauer-1900:e2"
+      },
       "unit": "t/ha",
       "year": 1900,
       "scope": "Deutsches Reich; Durchschnitt aller erfassten Roggenflächen",
@@ -229,7 +241,9 @@
     },
     {
       "label": "Roggen-Großhandelspreis",
-      "value": 140.7,
+      "value": {
+        "$value": "obs:kleinbauer-1900:e3"
+      },
       "unit": "Mark/t",
       "year": 1901,
       "scope": "Berlin; Großhandel, nicht Ab-Hof",
@@ -247,8 +261,12 @@
   "calculation": {
     "kind": "farm",
     "note": "Teilrechnung für Roggen, kein Hofgewinn. 1,44 t/ha: Reichsdurchschnitt 1900 (e2); 140,7 Mark/t: Berliner Großhandel 1901 (e3). Fläche, Verkaufsanteil und Preisabschlag sind frei gewählte Szenarioannahmen ohne lokalen Beleg.",
-    "yield_t": 1.44,
-    "market_price": 140.7
+    "yield_t": {
+      "$value": "obs:kleinbauer-1900:e2"
+    },
+    "market_price": {
+      "$value": "obs:kleinbauer-1900:e3"
+    }
   },
   "unit_economics": {
     "unit": "Hektar Roggenfläche",
@@ -259,7 +277,9 @@
       {
         "id": "yield",
         "label": "Roggenertrag",
-        "value": 1.44,
+        "value": {
+          "$value": "obs:kleinbauer-1900:e2"
+        },
         "unit": "t/ha",
         "status": "evidence",
         "evidence_id": "e2",
@@ -268,7 +288,9 @@
       {
         "id": "price",
         "label": "Großhandelspreis Berlin",
-        "value": 140.7,
+        "value": {
+          "$value": "obs:kleinbauer-1900:e3"
+        },
         "unit": "Mark/t",
         "status": "evidence",
         "evidence_id": "e3",

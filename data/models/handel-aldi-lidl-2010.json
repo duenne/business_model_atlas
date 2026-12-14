@@ -13,10 +13,10 @@
   "to": 2019,
   "sources": [
     {
-      "id": "retail-competition",
-      "title": "Tätigkeitsbericht 2013/2014 · Lebensmitteleinzelhandel",
-      "type": "Amtlicher Bericht",
-      "url": "https://dserver.bundestag.de/btd/18/052/1805210.pdf#page=72"
+      "$source": [
+        "src:handel-aldi-lidl-2010:retail-competition",
+        "retail-competition"
+      ]
     }
   ],
   "blocks": {
@@ -126,7 +126,9 @@
   "highlights": [
     {
       "label": "Rund 85 % des gesamten Beschaffungsvolumens Food und Non-Food entfallen auf Edeka, Rewe, Schwarz und Aldi. Bezugsjahr ist der Berichtsstand der 2014 abgeschlossenen Sektoruntersuchung.",
-      "value": 85,
+      "value": {
+        "$value": "obs:handel-aldi-lidl-2010:retail-buyer-concentration"
+      },
       "unit": "%",
       "year": 2014,
       "scope": "Deutschland",

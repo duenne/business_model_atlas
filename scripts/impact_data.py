@@ -1,22 +1,15 @@
 """Validate the Economic Impact data and assemble the shared static dataset."""
-import json
 import re
 from collections import defaultdict
-from pathlib import Path
 from urllib.parse import urlparse
 
 from impact_calculator import EFFECT_METRICS, annual_records, decade_summary, derive, finite
 
-ROOT = Path(__file__).resolve().parents[1]
+from foundation import ROOT, read
 ID = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 STATUSES = {'documented', 'calculated', 'reconstructed', 'estimated', 'hypothetical', 'unknown'}
 KINDS = {'annual_average', 'annual_rate', 'annual_flow', 'annual_quantity', 'year_end_stock', 'point'}
 PRICE_BASES = {'none', 'current', 'chain-2020', 'current-replacement', 'historical-current'}
-
-
-def read(path, root=ROOT):
-    with (root / path).open(encoding='utf-8') as file:
-        return json.load(file)
 
 
 def require(condition, context, message):

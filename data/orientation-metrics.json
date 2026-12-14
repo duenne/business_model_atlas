@@ -2,60 +2,88 @@
   "schema_version": 1,
   "metrics": {
     "market": {
-      "label": "Absatzmarkt",
-      "unit": "Kategorie"
+      "$metric": [
+        "orientation",
+        "metric:market"
+      ]
     },
     "export-quota": {
-      "label": "Exportquote",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:export_quota"
+      ]
     },
     "import-penetration": {
-      "label": "Importpenetration",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:import_penetration"
+      ]
     },
     "imported-intermediate-share": {
-      "label": "Anteil importierter Vorleistungen",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:imported_intermediate_share"
+      ]
     },
     "domestic-value-share": {
-      "label": "Inländische Wertschöpfung in Exporten",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:domestic_export_value_share"
+      ]
     },
     "foreign-production-share": {
-      "label": "Auslandsproduktionsquote",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:foreign_production_share"
+      ]
     },
     "ownership": {
-      "label": "Eigentümerstruktur",
-      "unit": "Kategorie"
+      "$metric": [
+        "orientation",
+        "metric:ownership"
+      ]
     },
     "foreign-owned-output-share": {
-      "label": "Output ausländisch kontrollierter Unternehmen",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:foreign-owned-output-share"
+      ]
     },
     "technology": {
-      "label": "Technologie- und Lizenzabhängigkeit",
-      "unit": "Kategorie"
+      "$metric": [
+        "orientation",
+        "metric:technology"
+      ]
     },
     "critical-inputs": {
-      "label": "Herkunft kritischer Vorleistungen",
-      "unit": "Kategorie"
+      "$metric": [
+        "orientation",
+        "metric:critical-inputs"
+      ]
     },
     "supplier-concentration": {
-      "label": "Lieferantenkonzentration",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:supplier-concentration"
+      ]
     },
     "buyer_concentration": {
-      "label": "Konzentration der Beschaffung",
-      "unit": "%"
+      "$metric": [
+        "orientation",
+        "metric:buyer_concentration"
+      ]
     },
     "net-exports": {
-      "label": "Nettoexporte des Gütermarkts",
-      "unit": "Mio. USD"
+      "$metric": [
+        "orientation",
+        "metric:net-exports"
+      ]
     },
     "exported_vehicles": {
-      "label": "Ausgeführte Pkw",
-      "unit": "Pkw"
+      "$metric": [
+        "orientation",
+        "metric:exported_vehicles"
+      ]
     }
   }
 }

@@ -2,87 +2,25 @@
   "model_id": "openai-2022-2026",
   "items": [
     {
-      "id": "e1",
-      "source_id": "fund",
-      "year": 2026,
-      "scope": "OpenAI; zugesagtes Kapital, 31.03.2026",
-      "locator": "Einleitung, Funding round",
-      "claim": "122 Mrd. USD zugesagtes Kapital in abgeschlossener Finanzierungsrunde.",
-      "status": "documented",
-      "metric": {
-        "label": "Zugesagtes Kapital",
-        "value": 122000000000,
-        "unit": "USD"
-      }
+      "$evidence": "ev:openai-2022-2026:e1"
     },
     {
-      "id": "e2",
-      "source_id": "fund",
-      "year": 2026,
-      "scope": "OpenAI; Post-Money, 31.03.2026",
-      "locator": "Einleitung, Funding round",
-      "claim": "852 Mrd. USD Post-Money-Bewertung.",
-      "status": "documented",
-      "metric": {
-        "label": "Post-Money-Bewertung",
-        "value": 852000000000,
-        "unit": "USD"
-      }
+      "$evidence": "ev:openai-2022-2026:e2"
     },
     {
-      "id": "e3",
-      "source_id": "fund",
-      "year": 2026,
-      "scope": "OpenAI; Selbstauskunft 31.03.2026",
-      "locator": "Einleitung, kommerzielle Entwicklung",
-      "claim": "2 Mrd. USD monatlicher Umsatz laut Unternehmensmeldung.",
-      "status": "documented",
-      "metric": {
-        "label": "Gemeldeter Monatsumsatz",
-        "value": 2000000000,
-        "unit": "USD"
-      }
+      "$evidence": "ev:openai-2022-2026:e3"
     },
     {
-      "id": "e4",
-      "source_id": "fund",
-      "year": 2026,
-      "scope": "ChatGPT; Selbstauskunft 31.03.2026",
-      "locator": "Abschnitt zu Produktentwicklung",
-      "claim": "Über 50 Mio. Abonnenten.",
-      "status": "documented",
-      "metric": {
-        "label": "Abonnenten (mehr als)",
-        "value": 50000000,
-        "unit": "Personen"
-      }
+      "$evidence": "ev:openai-2022-2026:e4"
     },
     {
-      "id": "e5",
-      "source_id": "fund",
-      "year": 2026,
-      "scope": "OpenAI; Unternehmensstrategie",
-      "locator": "Deep conviction across global capital / Compute is a strategic advantage",
-      "claim": "Strategische Partner und Rechenkapazität unterstützen Ausbau der KI-Dienste.",
-      "status": "documented"
+      "$evidence": "ev:openai-2022-2026:e5"
     },
     {
-      "id": "e6",
-      "source_id": "price",
-      "year": 2026,
-      "scope": "OpenAI API; dynamische Preise",
-      "locator": "Pricing, Text tokens",
-      "claim": "API-Preise unterscheiden Modell, Eingabe- und Ausgabetokens.",
-      "status": "documented"
+      "$evidence": "ev:openai-2022-2026:e6"
     },
     {
-      "id": "e7",
-      "source_id": "fund",
-      "year": 2026,
-      "scope": "OpenAI; Produkte und Zielgruppen",
-      "locator": "Einleitung und Produktentwicklung",
-      "claim": "ChatGPT, Entwickler-API und Unternehmensanwendungen bilden mehrere Vertriebskanäle.",
-      "status": "documented"
+      "$evidence": "ev:openai-2022-2026:e7"
     }
   ]
 }

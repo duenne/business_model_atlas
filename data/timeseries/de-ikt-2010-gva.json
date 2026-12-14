@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 77700,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 85000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 85700,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 91200,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 97100,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 101000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 103400,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 108600,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 118800,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 122100,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 124000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-gva:2020",
+        {}
+      ]
     }
   }
 }

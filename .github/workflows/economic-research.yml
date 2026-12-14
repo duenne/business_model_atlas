@@ -60,7 +60,7 @@ jobs:
           if [ "$IMPORT_ONLY" = "true" ]; then args+=(--import-only); fi
           python scripts/economic_research.py "${args[@]}"
           python scripts/build.py
-          git add -- data/timeseries/ research/economic-proposals/
+          git add -- research/statistics-proposals/ research/economic-proposals/
           git diff --cached --binary > "$RUNNER_TEMP/economic-research.patch"
       - uses: actions/upload-artifact@v4
         if: steps.review_queue.outputs.proceed == 'true'
@@ -91,7 +91,7 @@ jobs:
           if [ ! -s "$patch" ]; then echo 'No proposal or data revision'; exit 0; fi
           git apply --check --index "$patch"
           git apply --index "$patch"
-          if git diff --cached --name-status | grep -Ev $'^(M\tdata/timeseries/|A\tresearch/economic-proposals/)[a-z0-9-]+\.json$'; then
+          if git diff --cached --name-status | grep -Ev $'^(A\tresearch/(statistics-proposals|economic-proposals)/)[a-z0-9-]+\.json$'; then
             echo 'Unexpected staged path or operation'
             exit 1
           fi

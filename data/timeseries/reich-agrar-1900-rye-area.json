@@ -14,44 +14,64 @@
   "price_basis": "none",
   "observations": {
     "1900": {
-      "value": 5954973,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1900",
+        {}
+      ]
     },
     "1901": {
-      "value": 5812137,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1901",
+        {}
+      ]
     },
     "1902": {
-      "value": 6154545,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1902",
+        {}
+      ]
     },
     "1903": {
-      "value": 6012817,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1903",
+        {}
+      ]
     },
     "1904": {
-      "value": 6099270,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1904",
+        {}
+      ]
     },
     "1905": {
-      "value": 6145583,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1905",
+        {}
+      ]
     },
     "1906": {
-      "value": 6101569,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1906",
+        {}
+      ]
     },
     "1907": {
-      "value": 6042580,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1907",
+        {}
+      ]
     },
     "1908": {
-      "value": 6119933,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1908",
+        {}
+      ]
     },
     "1909": {
-      "value": 6130732,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-rye-area:1909",
+        {}
+      ]
     }
   }
 }

@@ -2,385 +2,340 @@
   "schema_version": 1,
   "metrics": {
     "employment": {
-      "label": "Direkte Erwerbstätigkeit / Beschäftigung",
-      "unit": "Personen",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:employment_persons"
+      ]
     },
     "work_hours": {
-      "label": "Geleistete Arbeitsstunden",
-      "unit": "Stunden",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:hours_worked"
+      ]
     },
     "gross_wages": {
-      "label": "Bruttolöhne und -gehälter",
-      "unit": "Mio. EUR",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:gross_wages"
+      ]
     },
     "employee_compensation": {
-      "label": "Arbeitnehmerentgelt",
-      "unit": "Mio. EUR",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:employee_compensation"
+      ]
     },
     "qualified_employment": {
-      "label": "Beschäftigte mit beruflichem oder akademischem Abschluss",
-      "unit": "%",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:qualified_employment"
+      ]
     },
     "io_direct_employment": {
-      "label": "Direkte Beschäftigung im Input-Output-Modell",
-      "unit": "Personen",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:io_direct_employment"
+      ]
     },
     "indirect_employment": {
-      "label": "Indirekte Beschäftigung",
-      "unit": "Personen",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:indirect_employment"
+      ]
     },
     "induced_employment": {
-      "label": "Induzierte Beschäftigung",
-      "unit": "Personen",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:induced_employment"
+      ]
     },
     "gva": {
-      "label": "Bruttowertschöpfung, nominal",
-      "unit": "Mio. EUR",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:gross_value_added"
+      ]
     },
     "real_gva": {
-      "label": "Bruttowertschöpfung, preisbereinigt",
-      "unit": "Mio. EUR (verkettet, 2020)",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:real_gva"
+      ]
     },
     "turnover": {
-      "label": "Umsatz",
-      "unit": "Mio. EUR",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:revenue"
+      ]
     },
     "output": {
-      "label": "Produktionswert",
-      "unit": "Mio. EUR",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:gross_output"
+      ]
     },
     "exports": {
-      "label": "Bruttoexporte",
-      "unit": "Mio. USD",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:export_value"
+      ]
     },
     "imports": {
-      "label": "Importe",
-      "unit": "Mio. USD",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:import_value"
+      ]
     },
     "foreign_turnover": {
-      "label": "Auslandsumsatz",
-      "unit": "Mio. EUR",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:foreign_turnover"
+      ]
     },
     "domestic_export_gva": {
-      "label": "Inländische Wertschöpfung in Exporten",
-      "unit": "Mio. USD",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:domestic_export_gva"
+      ]
     },
     "gdp": {
-      "label": "Bruttoinlandsprodukt, nominal",
-      "unit": "Mio. EUR",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:gdp"
+      ]
     },
     "real_gdp": {
-      "label": "Bruttoinlandsprodukt, preisbereinigt",
-      "unit": "Mio. EUR (verkettet, 2020)",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:real_gdp"
+      ]
     },
     "rye_harvest": {
-      "label": "Roggenernte",
-      "unit": "t",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:rye_harvest"
+      ]
     },
     "wage_tax": {
-      "label": "Zurechenbare Lohnsteuer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:wage_tax"
+      ]
     },
     "corporate_tax": {
-      "label": "Zurechenbare Körperschaftsteuer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:corporate_tax"
+      ]
     },
     "trade_tax": {
-      "label": "Zurechenbare Gewerbesteuer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:trade_tax"
+      ]
     },
     "other_tax": {
-      "label": "Sonstige zurechenbare Steuern",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:other_tax"
+      ]
     },
     "subsidies": {
-      "label": "Subventionen",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:subsidies"
+      ]
     },
     "employer_pension": {
-      "label": "Rente, Arbeitgeber",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employer_pension"
+      ]
     },
     "employee_pension": {
-      "label": "Rente, Arbeitnehmer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employee_pension"
+      ]
     },
     "employer_health": {
-      "label": "Krankenversicherung, Arbeitgeber",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employer_health"
+      ]
     },
     "employee_health": {
-      "label": "Krankenversicherung, Arbeitnehmer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employee_health"
+      ]
     },
     "employer_care": {
-      "label": "Pflegeversicherung, Arbeitgeber",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employer_care"
+      ]
     },
     "employee_care": {
-      "label": "Pflegeversicherung, Arbeitnehmer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employee_care"
+      ]
     },
     "employer_unemployment": {
-      "label": "Arbeitslosenversicherung, Arbeitgeber",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employer_unemployment"
+      ]
     },
     "employee_unemployment": {
-      "label": "Arbeitslosenversicherung, Arbeitnehmer",
-      "unit": "Mio. EUR",
-      "tab": "fiscal"
+      "$metric": [
+        "impact",
+        "metric:employee_unemployment"
+      ]
     },
     "investment": {
-      "label": "Bruttoanlageinvestitionen",
-      "unit": "Mio. EUR",
-      "tab": "capital"
+      "$metric": [
+        "impact",
+        "metric:gross_fixed_capital_formation"
+      ]
     },
     "capital_stock": {
-      "label": "Nettoanlagevermögen",
-      "unit": "Mio. EUR",
-      "tab": "capital"
+      "$metric": [
+        "impact",
+        "metric:capital_stock"
+      ]
     },
     "rd": {
-      "label": "Forschungs- und Entwicklungsausgaben",
-      "unit": "Mio. EUR",
-      "tab": "capital"
+      "$metric": [
+        "impact",
+        "metric:rd_expenditure"
+      ]
     },
     "energy": {
-      "label": "Energieverbrauch",
-      "unit": "TJ",
-      "tab": "environment"
+      "$metric": [
+        "impact",
+        "metric:energy"
+      ]
     },
     "emissions": {
-      "label": "Direkte Treibhausgasemissionen",
-      "unit": "1000 t CO₂-Äquivalente",
-      "tab": "environment"
+      "$metric": [
+        "impact",
+        "metric:emissions"
+      ]
     },
     "resource_use": {
-      "label": "Materialeinsatz",
-      "unit": "t",
-      "tab": "environment"
+      "$metric": [
+        "impact",
+        "metric:resource_use"
+      ]
     },
     "rye_area": {
-      "label": "Roggen-Erntefläche",
-      "unit": "ha",
-      "tab": "environment"
+      "$metric": [
+        "impact",
+        "metric:rye_area"
+      ]
     },
     "population": {
-      "label": "Bevölkerung",
-      "unit": "Personen",
-      "tab": "overview"
+      "$metric": [
+        "impact",
+        "metric:population"
+      ]
     },
     "gva_per_worker": {
-      "label": "Wertschöpfung je Erwerbstätigen",
-      "unit": "EUR je Person",
-      "tab": "value",
-      "derived": {
-        "inputs": [
-          "gva",
-          "employment"
-        ],
-        "formula": "Nominale Bruttowertschöpfung ÷ Erwerbstätige",
-        "scale": 1000000
-      }
+      "$metric": [
+        "impact",
+        "metric:gva_per_worker"
+      ]
     },
     "gva_per_hour": {
-      "label": "Wertschöpfung je Arbeitsstunde",
-      "unit": "EUR je Stunde",
-      "tab": "value",
-      "derived": {
-        "inputs": [
-          "gva",
-          "work_hours"
-        ],
-        "formula": "Nominale Bruttowertschöpfung ÷ Arbeitsstunden",
-        "scale": 1000000
-      }
+      "$metric": [
+        "impact",
+        "metric:gva_per_hour"
+      ]
     },
     "employment_per_real_gva": {
-      "label": "Beschäftigung je Million Euro realer Wertschöpfung",
-      "unit": "Personen je Mio. EUR (verkettet, 2020)",
-      "tab": "employment",
-      "derived": {
-        "inputs": [
-          "employment",
-          "real_gva"
-        ],
-        "formula": "Erwerbstätige ÷ reale Bruttowertschöpfung in Mio. EUR",
-        "scale": 1
-      }
+      "$metric": [
+        "impact",
+        "metric:employment_per_real_gva"
+      ]
     },
     "wage_share": {
-      "label": "Lohnquote (Arbeitnehmerentgelt/BWS)",
-      "unit": "%",
-      "tab": "value",
-      "derived": {
-        "inputs": [
-          "employee_compensation",
-          "gva"
-        ],
-        "formula": "Arbeitnehmerentgelt einschließlich Arbeitgeberbeiträgen ÷ nominale Bruttowertschöpfung × 100",
-        "scale": 100
-      }
+      "$metric": [
+        "impact",
+        "metric:wage_share"
+      ]
     },
     "fiscal_intensity": {
-      "label": "Fiskalintensität (Steuern/BWS)",
-      "unit": "%",
-      "tab": "fiscal",
-      "derived": {
-        "inputs": [
-          "wage_tax",
-          "corporate_tax",
-          "trade_tax",
-          "other_tax",
-          "gva"
-        ],
-        "formula": "Summe der vier überschneidungsfreien Bruttosteuerkategorien ÷ nominale Bruttowertschöpfung × 100. Subventionen werden separat ausgewiesen.",
-        "scale": 100
-      }
+      "$metric": [
+        "impact",
+        "metric:fiscal_intensity"
+      ]
     },
     "social_intensity": {
-      "label": "Sozialversicherungsintensität",
-      "unit": "%",
-      "tab": "fiscal",
-      "derived": {
-        "inputs": [
-          "employer_pension",
-          "employee_pension",
-          "employer_health",
-          "employee_health",
-          "employer_care",
-          "employee_care",
-          "employer_unemployment",
-          "employee_unemployment",
-          "gva"
-        ],
-        "formula": "Summe aller acht Beiträge ÷ nominale Bruttowertschöpfung × 100",
-        "scale": 100
-      }
+      "$metric": [
+        "impact",
+        "metric:social_intensity"
+      ]
     },
     "capital_intensity": {
-      "label": "Kapitalintensität",
-      "unit": "EUR je Person",
-      "tab": "capital",
-      "derived": {
-        "inputs": [
-          "capital_stock",
-          "employment"
-        ],
-        "formula": "Nettoanlagevermögen zum Jahresende ÷ Erwerbstätige im Jahresmittel",
-        "scale": 1000000
-      }
+      "$metric": [
+        "impact",
+        "metric:capital_intensity"
+      ]
     },
     "rd_intensity": {
-      "label": "Forschungsintensität (FuE/BWS)",
-      "unit": "%",
-      "tab": "capital",
-      "derived": {
-        "inputs": [
-          "rd",
-          "gva"
-        ],
-        "formula": "FuE-Ausgaben ÷ nominale Bruttowertschöpfung × 100 bei gleicher Berichtspopulation",
-        "scale": 100
-      }
+      "$metric": [
+        "impact",
+        "metric:rd_intensity"
+      ]
     },
     "employment_multiplier": {
-      "label": "Beschäftigungsmultiplikator (Typ I)",
-      "unit": "Faktor",
-      "tab": "employment",
-      "derived": {
-        "inputs": [
-          "io_direct_employment",
-          "indirect_employment"
-        ],
-        "formula": "(Direkte + indirekte Beschäftigung) ÷ direkte Beschäftigung, jeweils aus demselben disjunkten Input-Output-Modell. Bruttoeffekt ohne induzierte Beschäftigung.",
-        "scale": 1,
-        "mode": "employment_multiplier"
-      }
+      "$metric": [
+        "impact",
+        "metric:employment_multiplier"
+      ]
     },
     "domestic_value_share": {
-      "label": "Inländische Wertschöpfungstiefe",
-      "unit": "%",
-      "tab": "value",
-      "derived": {
-        "inputs": [
-          "domestic_export_gva",
-          "exports"
-        ],
-        "formula": "Inländische Wertschöpfung in Exporten ÷ Bruttoexporte derselben TiVA-Abgrenzung × 100",
-        "scale": 100,
-        "mode": "domestic_share"
-      }
+      "$metric": [
+        "impact",
+        "metric:domestic_export_value_share"
+      ]
     },
     "national_gva_share": {
-      "label": "Anteil an gesamtwirtschaftlicher Wertschöpfung",
-      "unit": "%",
-      "tab": "value",
-      "derived": {
-        "inputs": [
-          "gva",
-          "national_gva"
-        ],
-        "formula": "Nominale Bruttowertschöpfung der Branche ÷ nominale gesamtwirtschaftliche Bruttowertschöpfung × 100",
-        "scale": 100,
-        "mode": "national_share"
-      }
+      "$metric": [
+        "impact",
+        "metric:national_gva_share"
+      ]
     },
     "rd_turnover_share": {
-      "label": "FuE-Anteil am Umsatz",
-      "unit": "%",
-      "tab": "capital"
+      "$metric": [
+        "impact",
+        "metric:rd_turnover_share"
+      ]
     },
     "survey_work_hours": {
-      "label": "Arbeitsstunden in Industriebetrieben (Monatsbericht)",
-      "unit": "Stunden",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:survey_work_hours"
+      ]
     },
     "survey_turnover": {
-      "label": "Umsatz in Industriebetrieben (Monatsbericht)",
-      "unit": "Mio. EUR",
-      "tab": "value"
+      "$metric": [
+        "impact",
+        "metric:survey_turnover"
+      ]
     },
     "survey_employment": {
-      "label": "Beschäftigte in Industriebetrieben (Monatsbericht)",
-      "unit": "Personen",
-      "tab": "employment"
+      "$metric": [
+        "impact",
+        "metric:survey_employment"
+      ]
     },
     "tangible_investment": {
-      "label": "Bruttoinvestitionen in Sachanlagen",
-      "unit": "Mio. EUR",
-      "tab": "capital"
+      "$metric": [
+        "impact",
+        "metric:tangible_investment"
+      ]
     }
   },
   "fiscal_scenario": {

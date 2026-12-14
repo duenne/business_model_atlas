@@ -12,17 +12,20 @@ from urllib.request import urlopen
 
 from impact_data import ID, ROOT, compile_impact, read, require
 from impact_calculator import finite
+from foundation import decimal_text, foundation, stable_id, write
 
 EUROSTAT = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
 MAX_BYTES = 5_000_000
 MAX_QUERIES = 32
 
 
-def observation(value, flag='', factor=1):
+def observation(value, flag='', factor=1, *, exact=False):
     if value is not None:
-        require(finite(value), 'statistics', 'non-numeric observation')
-        value = float(Decimal(str(value)) * factor)
-        require(finite(value), 'statistics', 'overflow after unit conversion')
+        require(finite(value) or isinstance(value, Decimal) and value.is_finite(), 'statistics', 'non-numeric observation')
+        value = Decimal(str(value)) * factor
+        if not exact:
+            value = float(value)
+            require(finite(value), 'statistics', 'overflow after unit conversion')
     result = {'value': value, 'status': 'unknown' if value is None else 'documented'}
     if flag:
         result['flag'] = flag
@@ -32,7 +35,7 @@ def observation(value, flag='', factor=1):
     return result
 
 
-def decode_eurostat(payload, filters, start, end, factor=1):
+def decode_eurostat(payload, filters, start, end, factor=1, *, exact=False):
     """Select by dimension code and preserve sparse/null cells and quality flags."""
     dimensions, sizes = payload['id'], payload['size']
     require(payload.get('class') == 'dataset' and len(dimensions) == len(sizes)
@@ -57,12 +60,12 @@ def decode_eurostat(payload, filters, start, end, factor=1):
         offset = 0
         for dim, size in zip(dimensions, sizes, strict=True):
             offset = offset * size + indexes[dim][key if dim == 'time' else filters[dim]]
-        result[key] = observation(values.get(str(offset)), flags.get(str(offset)) or '', factor)
+        result[key] = observation(values.get(str(offset)), flags.get(str(offset)) or '', factor, exact=exact)
     require(any(row['value'] is not None for row in result.values()), 'Eurostat', 'response has no observations')
     return result
 
 
-def decode_csv(file, start, end):
+def decode_csv(file, start, end, *, exact=False):
     """Read an explicitly mapped CSV with values already in the target series unit."""
     dialect = csv.DictReader(file)
     require(dialect.fieldnames in (['year', 'value'], ['year', 'value', 'flag']),
@@ -74,7 +77,7 @@ def decode_csv(file, start, end):
                 and start <= int(key) <= end and key not in observations, 'CSV', 'invalid or duplicate year')
         token = (row.get('value') or '').strip()
         require(token in {'', ':'} or re.fullmatch(r'[+-]?\d+(?:\.\d+)?', token), 'CSV', f'invalid number in {key}')
-        observations[key] = observation(float(token) if token not in {'', ':'} else None, (row.get('flag') or '').strip())
+        observations[key] = observation(Decimal(token) if token not in {'', ':'} else None, (row.get('flag') or '').strip(), exact=exact)
     require(observations, 'CSV', 'no rows')
     return observations
 
@@ -86,7 +89,7 @@ def fetch_eurostat(dataset, filters, start, end):
         require(response.geturl().startswith(EUROSTAT), 'Eurostat', 'unexpected redirect')
         payload = response.read(MAX_BYTES + 1)
     require(len(payload) <= MAX_BYTES, 'Eurostat', 'response exceeds size cap')
-    return json.loads(payload)
+    return json.loads(payload, parse_float=Decimal)
 
 
 def guard_existing_observations(series, incoming):
@@ -96,7 +99,9 @@ def guard_existing_observations(series, incoming):
                 series['id'], f'the source omitted existing value {year}; review required')
         require(not previous or previous['status'] in {'documented', 'estimated', 'unknown'},
                 series['id'], f'observation {year} was curated; review required')
-        if previous and previous.get('value') == current.get('value') and previous.get('status') == current.get('status') and previous.get('flag') == current.get('flag'):
+        if previous and (previous.get('value') is None and current.get('value') is None or
+                         previous.get('value') is not None and current.get('value') is not None and
+                         Decimal(str(previous['value'])) == Decimal(str(current['value']))) and previous.get('status') == current.get('status') and previous.get('flag') == current.get('flag'):
             incoming[year] = previous  # Retain exact locators and reviewed metadata on unchanged rows.
 
 
@@ -117,31 +122,46 @@ def refresh(profile_id, series_id=None, csv_path=None, dry_run=False, fetch=fetc
     for series in items:
         if csv_path:
             with Path(csv_path).open(encoding='utf-8-sig', newline='') as file:
-                incoming = decode_csv(file, start, end)
+                incoming = decode_csv(file, start, end, exact=True)
         else:
             spec = series['import']
             filters = tuple(sorted(spec['filters'].items()))
             payload = fetch(spec['dataset'], filters, start, end)
-            incoming = decode_eurostat(payload, spec['filters'], start, end, spec['factor'])
+            incoming = decode_eurostat(payload, spec['filters'], start, end, spec['factor'], exact=True)
         guard_existing_observations(series, incoming)
         updated = {**series['observations'], **incoming}
         if updated != series['observations']:
             pending[series['id']] = {**series, 'observations': updated}
 
-    backups = {}
-    if not dry_run:
-        try:
-            for key, series in pending.items():
-                target = ROOT / f'data/timeseries/{key}.json'
-                backups[target] = target.read_bytes()
-                temp = target.with_suffix('.tmp')
-                temp.write_text(json.dumps(series, ensure_ascii=False, indent=2, allow_nan=False) + '\n', encoding='utf-8')
-                temp.replace(target)
-            compile_impact(catalog)
-        except Exception:
-            for path, content in backups.items():
-                path.write_bytes(content)
-            raise
+    if pending and not dry_run:
+        atlas = foundation()
+        candidates = []
+        for series in pending.values():
+            key = series['id']
+            previous = bundle['series'][key]['observations']
+            for year, row in series['observations'].items():
+                if row is previous.get(year):
+                    continue
+                oid = f'obs:{key}:{year}'
+                if row['value'] is None and year not in previous:
+                    continue
+                existing = atlas.observations.get(oid)
+                candidates.append({
+                    'id': oid, 'previous_revision_id': existing['revisions'][-1]['id'] if existing else None,
+                    'series_id': key, 'year': int(year), 'value_decimal': decimal_text(row['value']) if row['value'] is not None else None,
+                    'metric_id': atlas.aliases['metric:impact'][series['metric']],
+                    'geography': series['geography'], 'scope': series['definition'],
+                    'original_unit': series['unit'], 'price_basis': series['price_basis'],
+                    'locator': f'{series["locator"]} · {year}', 'source_id': atlas.aliases['source:economic-impact'][series['source_id']],
+                    'status': row['status'], 'review_status': 'pending',
+                    **{flag: row[flag] for flag in ('flag','assumptions','range_note') if flag in row},
+                })
+        if candidates:
+            identifier = stable_id('proposal', candidates).split(':')[1]
+            write(ROOT / 'research/statistics-proposals' / f'{profile_id}-{identifier}.json',
+                  {'schema_version': 7, 'profile_id': profile_id, 'review_required': True,
+                   'extraction': 'reviewed_csv' if csv_path else 'eurostat',
+                   'observations': candidates})
     print(f'{profile_id}: {len(items)} Reihen geprüft, {len(pending)} Änderungen' + (' (Testlauf)' if dry_run else ''))
     return pending
 

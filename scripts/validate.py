@@ -1,14 +1,10 @@
 #!/usr/bin/env python3
 """Validate data structure, references and publication boundaries (not historical truth)."""
-import json, math, re, sys
-from pathlib import Path
+import math, re, sys
+from foundation import ROOT, read
 from urllib.parse import urlparse
-ROOT = Path(__file__).resolve().parents[1]
 KEYS = ('partners','activities','resources','value','relationships','channels','customers','costs','revenues')
 ID = re.compile(r'^[a-z0-9][a-z0-9-]{0,100}$')
-
-def read(path):
-    return json.loads((ROOT/path).read_text(encoding='utf-8'), parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
 
 def check(ok, msg):
     if not ok: raise ValueError(msg)
@@ -125,6 +121,11 @@ if __name__=='__main__':
     from evolution_data import compile_evolution
     from impact_data import compile_impact
     try:
+        from foundation import foundation
+        from normalize_values import reference_data
+        atlas = foundation().validate()
+        reference_data(atlas)
+        print(f'PASS: {len(atlas.observations)} canonical observations and their provenance validated')
         models = validate_all()
         catalog = read('data/index.json')['models']
         impact = compile_impact(catalog)

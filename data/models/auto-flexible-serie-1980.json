@@ -13,16 +13,16 @@
   "to": 1990,
   "sources": [
     {
-      "id": "toyota-history",
-      "title": "History of Toyota · Inheritance and Evolution",
-      "type": "Primärquelle",
-      "url": "https://global.toyota/en/company/trajectory-of-toyota/history/02/"
+      "$source": [
+        "src:auto-flexible-serie-1980:toyota-history",
+        "toyota-history"
+      ]
     },
     {
-      "id": "toyota-production",
-      "title": "Toyota Production System",
-      "type": "Primärquelle",
-      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+      "$source": [
+        "src:auto-flexible-serie-1980:toyota-production",
+        "toyota-production"
+      ]
     }
   ],
   "blocks": {

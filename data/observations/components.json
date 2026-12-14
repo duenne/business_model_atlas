@@ -1,0 +1,1637 @@
+{
+  "schema_version": 7,
+  "observations": [
+    {
+      "id": "obs:components:vw-foreign-production-2018:domestic_share",
+      "subject_id": "sub:model:vw-2010-2020",
+      "metric_id": "metric:domestic_production_share_domestic_share",
+      "period_id": "period:2018",
+      "geography_id": "geo:3ba02e120991f88ba7c8",
+      "scope_id": "scope:091fbef0610f6a30a783",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:vw-foreign-production-2018:domestic_share:r1",
+          "revision_no": 1,
+          "value_decimal": "20.9",
+          "unit_id": "unit:aae8bbcde3fba4cd9c34",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:vw-foreign-production-2018"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:vw-foreign-production-2019:domestic_share",
+      "subject_id": "sub:model:vw-2010-2020",
+      "metric_id": "metric:domestic_production_share_domestic_share",
+      "period_id": "period:2019",
+      "geography_id": "geo:3ba02e120991f88ba7c8",
+      "scope_id": "scope:091fbef0610f6a30a783",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:vw-foreign-production-2019:domestic_share:r1",
+          "revision_no": 1,
+          "value_decimal": "19.5",
+          "unit_id": "unit:aae8bbcde3fba4cd9c34",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:vw-foreign-production-2019"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2010-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2010-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "323829.3319",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2010-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2010-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2010-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "98373.7737",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2010-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2010-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2010-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "18572.0624",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2010-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2011-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2011",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2011-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "394166.6846",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2011-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2011-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2011",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2011-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "121697.9441",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2011-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2011-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2011",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2011-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "17988.8336",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2011-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2012-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2012-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "364975.7394",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2012-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2012-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2012-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "115280.0475",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2012-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2012-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2012-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "16257.0861",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2012-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2012-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2012-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "180624.827691731",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2012-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2012-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2012",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2012-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "37146.185308269",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2012-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2013-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2013",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2013-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "367839.2383",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2013-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2013-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2013",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2013-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "188033.822742054",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2013-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2013-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2013",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2013-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "40344.4883579457",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2013-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2014-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2014-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "398229.5965",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2014-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2014-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2014-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "134666.692",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2014-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2014-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2014-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "22236.4616",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2014-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2014-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2014-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "208185.082815294",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2014-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2014-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2014",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2014-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "43574.0826847057",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2014-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2015-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2015-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "360842.3446",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2015-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2015-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2015-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "118996.2702",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2015-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2015-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2015-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "20585.3337",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2015-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2015-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2015-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "188791.123373413",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2015-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2015-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2015",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2015-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "35213.301526587",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2015-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2016-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2016-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "366813.4203",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2016-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2016-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2016-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "130047.5852",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2016-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2016-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2016-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "22436.9916",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2016-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2016-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2016-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "181502.192720703",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2016-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2016-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2016",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2016-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "35135.0879792973",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2016-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2017-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2017-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "392693.328",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2017-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2017-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2017-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "140394.9311",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2017-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2017-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2017-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "20181.7657",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2017-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2017-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2017-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "191299.616083728",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2017-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2017-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2017",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2017-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "33501.5063162716",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2017-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2018-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2018-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "409506.1014",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2018-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2018-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2018-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "145808.749",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2018-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2018-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2018-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "21678.2465",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2018-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2018-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2018-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "192680.77689315",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2018-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2018-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2018",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2018-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "35799.8508068501",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2018-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2019-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2019-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "382685.2881",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2019-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2019-gross-value-added:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_domestic_control",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:eb121a16ef15448b1f8d",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2019-gross-value-added:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "134942.9848",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2019-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2019-gross-value-added:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:gross_value_added_foreign_control",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:7f693170a428a9dbfb98",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2019-gross-value-added:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "21297.0874",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2019-gross-value-added"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2019-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2019-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "174005.569291736",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2019-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2019-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2019",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2019-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "32033.5755082637",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2019-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2020-output:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:output_domestic_control",
+      "period_id": "period:2020",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:b35927bc6da1cd94fdad",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2020-output:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "345529.7564",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2020-output"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2020-exports:domestic_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_domestic_control",
+      "period_id": "period:2020",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:dfd2c713929e31d47b21",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2020-exports:domestic_control:r1",
+          "revision_no": 1,
+          "value_decimal": "149086.794156406",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2020-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:amne-c29-2020-exports:foreign_control",
+      "subject_id": "sub:industry:de-auto-2010",
+      "metric_id": "metric:exports_foreign_control",
+      "period_id": "period:2020",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:5990092eb389001a90f6",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:amne-c29-2020-exports:foreign_control:r1",
+          "revision_no": 1,
+          "value_decimal": "24905.8589435938",
+          "unit_id": "unit:money:1000000",
+          "currency_id": "cur:USD",
+          "price_basis": "current-basic-prices",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:amne-c29-2020-exports"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:c29-workers-establishment-2010:workers",
+      "subject_id": "sub:model:vw-2010-2020",
+      "metric_id": "metric:monthly_report_workers_workers",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:88ce2fddb4e88ae01fb0",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:c29-workers-establishment-2010:workers:r1",
+          "revision_no": 1,
+          "value_decimal": "701585",
+          "unit_id": "unit:c9289a1fc1aa16120832",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:c29-workers-establishment-2010"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:components:c29-workers-establishment-2010:reporting_units",
+      "subject_id": "sub:model:vw-2010-2020",
+      "metric_id": "metric:monthly_report_establishments_reporting_units",
+      "period_id": "period:2010",
+      "geography_id": "geo:de-modern",
+      "scope_id": "scope:e6df33c4e37928351380",
+      "migration_note": null,
+      "revisions": [
+        {
+          "id": "obs:components:c29-workers-establishment-2010:reporting_units:r1",
+          "revision_no": 1,
+          "value_decimal": "940",
+          "unit_id": "unit:17c1f0bbede8376789c7",
+          "currency_id": null,
+          "price_basis": "none",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:evolution:c29-workers-establishment-2010"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    }
+  ]
+}

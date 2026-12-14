@@ -1,0 +1,73 @@
+{
+  "schema_version": 7,
+  "sources": [
+    {
+      "id": "src:reference:bundesbank-kaufkraft",
+      "title": "Kaufkraftäquivalente historischer Beträge in deutschen Währungen",
+      "publisher": "Deutsche Bundesbank",
+      "url": "https://www.bundesbank.de/resource/blob/615162/9bc61627b2eaf3491c5064f4bab7f0e2/472B63F073F071307366337C94F8C870/kaufkraftaequivalente-historischer-betraege-in-deutschen-waehrungen-data.pdf",
+      "type": "official reference",
+      "original": {
+        "title": "Kaufkraftäquivalente historischer Beträge in deutschen Währungen",
+        "publisher": "Deutsche Bundesbank",
+        "url": "https://www.bundesbank.de/resource/blob/615162/9bc61627b2eaf3491c5064f4bab7f0e2/472B63F073F071307366337C94F8C870/kaufkraftaequivalente-historischer-betraege-in-deutschen-waehrungen-data.pdf",
+        "type": "Amtliche Referenz"
+      }
+    },
+    {
+      "id": "src:reference:destatis-vpi",
+      "title": "Verbraucherpreisindex für Deutschland, Jahresdurchschnitte",
+      "publisher": "Statistisches Bundesamt (Destatis)",
+      "url": "https://genesis.destatis.de/datenbank/online/table/61111-0001/search/s/NjExMTEtMDAwMQ",
+      "type": "official reference",
+      "original": {
+        "title": "Verbraucherpreisindex für Deutschland, Jahresdurchschnitte",
+        "publisher": "Statistisches Bundesamt (Destatis)",
+        "url": "https://genesis.destatis.de/datenbank/online/table/61111-0001/search/s/NjExMTEtMDAwMQ",
+        "type": "Amtliche Referenz"
+      }
+    },
+    {
+      "id": "src:reference:eur-lex-2866-98",
+      "title": "Verordnung (EG) Nr. 2866/98",
+      "publisher": "Rat der Europäischen Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/1998/2866/oj",
+      "type": "official reference",
+      "original": {
+        "title": "Verordnung (EG) Nr. 2866/98",
+        "publisher": "Rat der Europäischen Union",
+        "url": "https://eur-lex.europa.eu/eli/reg/1998/2866/oj",
+        "type": "Amtliche Referenz"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "rel:reference:bundesbank-kaufkraft:1",
+      "source_id": "src:reference:bundesbank-kaufkraft",
+      "url": "https://www.bundesbank.de/resource/blob/615162/9bc61627b2eaf3491c5064f4bab7f0e2/472B63F073F071307366337C94F8C870/kaufkraftaequivalente-historischer-betraege-in-deutschen-waehrungen-data.pdf",
+      "edition": "2026-01",
+      "published_at": "2026-01-21",
+      "retrieved_at": "2026-12-12",
+      "license": null
+    },
+    {
+      "id": "rel:reference:destatis-vpi:1",
+      "source_id": "src:reference:destatis-vpi",
+      "url": "https://genesis.destatis.de/datenbank/online/table/61111-0001/search/s/NjExMTEtMDAwMQ",
+      "edition": "61111-0001 · 2020 = 100 · bis 2025",
+      "published_at": null,
+      "retrieved_at": "2026-12-12",
+      "license": "Datenlizenz Deutschland – Namensnennung 2.0"
+    },
+    {
+      "id": "rel:reference:eur-lex-2866-98:1",
+      "source_id": "src:reference:eur-lex-2866-98",
+      "url": "https://eur-lex.europa.eu/eli/reg/1998/2866/oj",
+      "edition": "Amtsblatt L 359, 31.12.1998",
+      "published_at": "1998-12-31",
+      "retrieved_at": "2026-12-12",
+      "license": null
+    }
+  ]
+}

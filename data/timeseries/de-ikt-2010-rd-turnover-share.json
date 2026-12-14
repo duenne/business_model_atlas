@@ -14,8 +14,10 @@
   "price_basis": "none",
   "observations": {
     "2020": {
-      "value": 5.6,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-rd-turnover-share:2020",
+        {}
+      ]
     }
   }
 }

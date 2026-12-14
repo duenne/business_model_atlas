@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Propose one historical or market-orientation research task for human review."""
+from research_foundation import proposal_rows, research_contract
 import argparse
 import os
 from pathlib import Path
@@ -115,12 +116,13 @@ def main():
     result, urls=ask((ROOT/'agents/business-model-evolution.md').read_text(encoding='utf-8'),{
         'task':task,'family':family['title'],'members':members,'industries':list(industries.values()),
         'sources':list(data['sources'].values()),'metrics':data['orientation_metrics'],
-        'constraints':CAPS,'format':FORMAT,
+        'constraints':CAPS,'foundation':research_contract(), 'format':FORMAT,
     },True,max_output_tokens=5200,max_tool_calls=4)
     validate_proposal(result,urls,task,data,industries)
     write(PROPOSALS/f"{task['id']}.json",{
-        'schema_version':1,'task_id':task['id'],'track':task['track'],'family_id':family['id'],
+        'schema_version':7,'task_id':task['id'],'track':task['track'],'family_id':family['id'],
         'review_required':True,**result,
+        'observation_candidates':proposal_rows(task['id'],result['evidence'],'orientation'),
     })
 
 

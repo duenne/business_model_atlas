@@ -14,10 +14,13 @@
   "price_basis": "none",
   "observations": {
     "1907": {
-      "value": 26827362,
-      "status": "reconstructed",
-      "assumptions": "Abgrenzung nach den ausgewiesenen Berufsgruppen.",
-      "note": "30.232.345 minus 3.404.983 aus den beiden ausgewiesenen Zeilen."
+      "$series_cell": [
+        "obs:reich-1900-employment:1907",
+        {
+          "assumptions": "Abgrenzung nach den ausgewiesenen Berufsgruppen.",
+          "note": "30.232.345 minus 3.404.983 aus den beiden ausgewiesenen Zeilen."
+        }
+      ]
     }
   }
 }

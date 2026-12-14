@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 83580.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 95809.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 97592.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 99300.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 111999.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 119114.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 131251.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 136557.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 135704.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 132630.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 113259.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-gva:2020",
+        {}
+      ]
     }
   },
   "import": {

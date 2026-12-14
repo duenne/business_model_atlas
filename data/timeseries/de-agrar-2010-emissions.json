@@ -14,48 +14,70 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 68099.15013,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 68508.98658,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 68336.04504,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 69676.03304,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 71181.56343,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 70048.27763,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 70466.36374,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 69670.81256,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 66550.24672,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 66391.8597,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 65161.73419,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-emissions:2020",
+        {}
+      ]
     }
   },
   "import": {

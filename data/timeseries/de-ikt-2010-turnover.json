@@ -14,48 +14,70 @@
   "price_basis": "current",
   "observations": {
     "2010": {
-      "value": 221900,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 228300,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 222000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 214400,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 221800,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 233900,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 240800,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 251600,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 275000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 284800,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 266700,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-turnover:2020",
+        {}
+      ]
     }
   }
 }

@@ -2,22 +2,10 @@
   "model_id": "auto-flexible-serie-1980",
   "items": [
     {
-      "id": "toyota-1980s",
-      "source_id": "toyota-history",
-      "year": 1985,
-      "scope": "Japan",
-      "locator": "Abschnitt 1980s der Unternehmenschronik; Berichtsjahr als Dekadenreferenz",
-      "claim": "Toyota baute in den 1980er-Jahren sein Produktionsnetz und sein Fahrzeugprogramm aus.",
-      "status": "documented"
+      "$evidence": "ev:auto-flexible-serie-1980:toyota-1980s"
     },
     {
-      "id": "toyota-jit",
-      "source_id": "toyota-production",
-      "year": 1985,
-      "scope": "Japan",
-      "locator": "Abschnitte Just-in-Time und Jidoka; historischer Bezug Taiichi Ohno",
-      "claim": "Bedarfsorientierter Teilefluss und Qualitätssicherung am Produktionsschritt prägen das Toyota-Produktionssystem.",
-      "status": "documented"
+      "$evidence": "ev:auto-flexible-serie-1980:toyota-jit"
     }
   ]
 }

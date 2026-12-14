@@ -59,7 +59,7 @@ const AtlasEvolution = (() => {
     }
 
     function create(data, options) {
-        const {element,year,chooseYear,chooseModel,openIndustry,setMode,labels,esc,fmt,opt,safeUrl,impact}=options;
+        const {element,year,chooseYear,chooseModel,openIndustry,setMode,labels,esc,fmt,opt,safeUrl,impact,valuation}=options;
         const {families,members,transitions,evidence,sources,orientation,orientation_metrics:metrics}=data;
         const industryById = Object.fromEntries(impact.industries.map(industry => [industry.id,industry]));
         let familyId = 'automobilherstellung';
@@ -232,10 +232,10 @@ const AtlasEvolution = (() => {
             const pairs=left.flatMap(row=>right.filter(other=>comparable(row,other)).map(other=>[row,other]));
             const sharedRows=pairs.map(([previous,next])=>`<div class="ev-row">
                 <b>${esc(evidenceTitle(previous))}</b><small>${previous.year} · ${value(previous)} → ${next.year} · ${value(next)}</small>
-                ${previous.year!==next.year?`<small>Differenz ${fmt(next.value-previous.value)} ${esc(previous.unit)}</small>`:''}
+                ${previous.year!==next.year?`<small>${previous.foundation?.basis === 'nominal' ? 'Nominale Differenz' : 'Differenz'} ${fmt(next.value-previous.value)} ${esc(previous.unit)}</small>`:''}
                 ${details('Quellen und Bezugsgrößen',sourceEvidence([previous.id,next.id]))}</div>`).join('');
             const perSide=(heading,items)=>`<div><h4>${esc(heading)}</h4>${items.length
-                ? items.map(row=>details(`${evidenceTitle(row)} · ${row.year} · ${value(row)}`,sourceEvidence([row.id]))).join('')
+                ? items.map(row=>details(`${evidenceTitle(row)} · ${row.year} · ${value(row)}`,sourceEvidence([row.id])+ (valuation?.(row) ?? ''))).join('')
                 : '<p class="scope">Keine Kennzahlen erfasst.</p>'}</div>`;
             return `<section><h3>Quantitative Kennzahlen</h3>${sharedRows ||
                 '<p class="notice">Für diese Auswahl gibt es keine Kennzahlen mit gleicher Einheit, Preisbasis, Statistik und Gebietsabgrenzung.</p>'}

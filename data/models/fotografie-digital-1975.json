@@ -13,10 +13,10 @@
   "to": 2006,
   "sources": [
     {
-      "id": "kodak-milestones",
-      "title": "Kodak Milestones",
-      "type": "Primärquelle",
-      "url": "https://www.kodak.com/en/company/page/milestones/"
+      "$source": [
+        "src:fotografie-digital-1975:kodak-milestones",
+        "kodak-milestones"
+      ]
     }
   ],
   "blocks": {

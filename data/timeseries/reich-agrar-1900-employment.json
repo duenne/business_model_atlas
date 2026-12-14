@@ -14,8 +14,10 @@
   "price_basis": "none",
   "observations": {
     "1907": {
-      "value": 9732472,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-agrar-1900-employment:1907",
+        {}
+      ]
     }
   }
 }

@@ -1,47 +1,56 @@
 [
   {
-    "title": "FES: Die Arbeit (Archiv)",
-    "url": "https://library.fes.de/arbeit/pdf/",
-    "focus": "Löhne, Arbeitszeiten, Rationalisierung, 1920er"
+    "$source": [
+      "src:archive:0",
+      null
+    ]
   },
   {
-    "title": "Wirtschaftsdienst: Jahrgang 1927 (Einstieg)",
-    "url": "https://www.wirtschaftsdienst.eu/archiv/jahr/1927.html",
-    "focus": "Branchen, Preise, Konjunktur; weitere Jahrgänge suchen"
+    "$source": [
+      "src:archive:1",
+      null
+    ]
   },
   {
-    "title": "DIW: Wochenbericht retrospektiv",
-    "url": "https://www.diw.de/de/diw_01.c.741220.de/publikationen/wochenbericht_retrospektiv__1928-2004.html",
-    "focus": "Produktion, Absatz, Statistik ab 1928"
+    "$source": [
+      "src:archive:2",
+      null
+    ]
   },
   {
-    "title": "Statistische Jahrbücher, Mannheim",
-    "url": "https://digi.bib.uni-mannheim.de/sammlungen/statistische-jahrbuecher",
-    "focus": "Betriebsgrößen, Beschäftigung, Erträge, Preise, Reich/BRD/DDR"
+    "$source": [
+      "src:archive:3",
+      null
+    ]
   },
   {
-    "title": "Historische Agrarstatistik",
-    "url": "https://www.bmel-statistik.de/publikationen/historische-agrarstatistik",
-    "focus": "Erträge, Tierhaltung und Archivzugänge"
+    "$source": [
+      "src:archive:4",
+      null
+    ]
   },
   {
-    "title": "GESIS ZA8296",
-    "url": "https://data.gesis.org/gesiskg/resource/ZA8296",
-    "focus": "Historische Getreidepreise"
+    "$source": [
+      "src:archive:5",
+      null
+    ]
   },
   {
-    "title": "SEC EDGAR",
-    "url": "https://www.sec.gov/edgar/search/",
-    "focus": "Börsenprospekte und Geschäftsberichte"
+    "$source": [
+      "src:archive:6",
+      null
+    ]
   },
   {
-    "title": "Destatis lange Reihen",
-    "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrerw13a.html",
-    "focus": "Erwerbstätigkeit nach Sektoren; Gebietswechsel beachten"
+    "$source": [
+      "src:archive:7",
+      null
+    ]
   },
   {
-    "title": "Stanford AI Index 2026",
-    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
-    "focus": "KI-Kapitaldynamik, methodische Abgrenzung"
+    "$source": [
+      "src:archive:8",
+      null
+    ]
   }
 ]

@@ -14,52 +14,76 @@
   "price_basis": "none",
   "observations": {
     "1900": {
-      "value": 56046000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-1900-population:1900",
+        {}
+      ]
     },
     "1901": {
-      "value": 56874000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-1900-population:1901",
+        {}
+      ]
     },
     "1902": {
-      "value": 57767000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-1900-population:1902",
+        {}
+      ]
     },
     "1903": {
-      "value": 58629000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-1900-population:1903",
+        {}
+      ]
     },
     "1904": {
-      "value": 59475000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-1900-population:1904",
+        {}
+      ]
     },
     "1905": {
-      "value": 60314000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:reich-1900-population:1905",
+        {}
+      ]
     },
     "1906": {
-      "value": 61142000,
-      "status": "estimated",
-      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
-      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+      "$series_cell": [
+        "obs:reich-1900-population:1906",
+        {
+          "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+          "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+        }
+      ]
     },
     "1907": {
-      "value": 61983000,
-      "status": "estimated",
-      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
-      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+      "$series_cell": [
+        "obs:reich-1900-population:1907",
+        {
+          "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+          "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+        }
+      ]
     },
     "1908": {
-      "value": 62832000,
-      "status": "estimated",
-      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
-      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+      "$series_cell": [
+        "obs:reich-1900-population:1908",
+        {
+          "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+          "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+        }
+      ]
     },
     "1909": {
-      "value": 63695000,
-      "status": "estimated",
-      "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
-      "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+      "$series_cell": [
+        "obs:reich-1900-population:1909",
+        {
+          "assumptions": "Vorläufige amtliche Fortschreibung unter Berücksichtigung von Geburtenüberschuss und Überseeauswanderung (Fußnote 2).",
+          "range_note": "Keine Bandbreite in der Quelle ausgewiesen."
+        }
+      ]
     }
   }
 }

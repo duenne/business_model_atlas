@@ -13,10 +13,10 @@
   "to": 1939,
   "sources": [
     {
-      "id": "aldi-chronicle",
-      "title": "ALDI Nord Chronik",
-      "type": "Primärquelle",
-      "url": "https://www.aldi-nord.de/unternehmen/ueber-aldi-nord/aldi-chronik.html"
+      "$source": [
+        "src:handel-nachbarschaft-1930:aldi-chronicle",
+        "aldi-chronicle"
+      ]
     }
   ],
   "blocks": {

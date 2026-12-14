@@ -13,16 +13,16 @@
   "to": 2026,
   "sources": [
     {
-      "id": "farm-digital",
-      "title": "Digitalisierung der Landwirtschaft, Endbericht Teil II",
-      "type": "Forschungsbericht",
-      "url": "https://dserver.bundestag.de/btd/20/016/2001649.pdf#page=105"
+      "$source": [
+        "src:agrar-praezision-2020:farm-digital",
+        "farm-digital"
+      ]
     },
     {
-      "id": "farm-census",
-      "title": "Landwirtschaftliche Betriebe und landwirtschaftlich genutzte Fläche",
-      "type": "Amtliche Statistik",
-      "url": "https://genesis.destatis.de/datenbank/online/statistic/41271/table/41271-0001"
+      "$source": [
+        "src:agrar-praezision-2020:farm-census",
+        "farm-census"
+      ]
     }
   ],
   "blocks": {
@@ -128,7 +128,9 @@
   "highlights": [
     {
       "label": "Zahl der in der Landwirtschaftszählung erfassten landwirtschaftlichen Betriebe. Erfassungsgrenzen ab 2010 beachten.",
-      "value": 262776,
+      "value": {
+        "$value": "obs:agrar-praezision-2020:farm-census-2020"
+      },
       "unit": "Betriebe",
       "year": 2020,
       "scope": "Deutschland",
@@ -138,7 +140,9 @@
     },
     {
       "label": "Landwirtschaftlich genutzte Fläche der erfassten Betriebe.",
-      "value": 16595024,
+      "value": {
+        "$value": "obs:agrar-praezision-2020:farm-area-2020"
+      },
       "unit": "ha",
       "year": 2020,
       "scope": "Deutschland",

@@ -14,50 +14,73 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 927300,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 971700,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 1023200,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 1032900,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 1057300,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 1078900,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 1119800,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 1176300,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 1234000,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 1277200,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 1299000,
-      "status": "estimated",
-      "assumptions": "ZEW approximiert das Wachstum der Selbstständigen mit dem Wachstum der sozialversicherungspflichtig Beschäftigten.",
-      "range_note": "ZEW veröffentlicht für diesen Punkt keine Bandbreite."
+      "$series_cell": [
+        "obs:de-ikt-2010-employment:2020",
+        {
+          "assumptions": "ZEW approximiert das Wachstum der Selbstständigen mit dem Wachstum der sozialversicherungspflichtig Beschäftigten.",
+          "range_note": "ZEW veröffentlicht für diesen Punkt keine Bandbreite."
+        }
+      ]
     }
   }
 }

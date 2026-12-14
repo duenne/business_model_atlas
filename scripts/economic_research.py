@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Create one validated Economic Impact research proposal for a review PR."""
+from research_foundation import proposal_rows, research_contract
 import argparse
 import os
 from pathlib import Path
@@ -108,7 +109,7 @@ def main():
     result, urls = ask((ROOT / 'agents/economic-impact.md').read_text(encoding='utf-8'), {
         'task':task['question'], 'profile':draft, 'metrics':allowed_metrics,
         'sources':[bundle['sources'][key] for key in draft['research_sources']],
-        'models':list(models.values()), 'format':FORMAT, 'caps':COLLECTIONS,
+        'models':list(models.values()), 'foundation':research_contract(), 'format':FORMAT, 'caps':COLLECTIONS,
     }, True, max_output_tokens=4800, max_tool_calls=4)
     validate_discovery(result, urls, profile, bundle['metrics'], models)
     links = {link['id']:link for link in draft['model_links']}
@@ -120,7 +121,8 @@ def main():
     validate_profile(draft, bundle['metrics'], bundle['sources'],
                      indexed(bundle['economies'], 'economies'), models, 'industry')
     write(PROPOSALS / f"{task['id']}.json", {
-        'schema_version':1, 'task_id':task['id'], 'review_required':True, 'draft_profile':draft, **result,
+        'schema_version':7, 'task_id':task['id'], 'review_required':True, 'draft_profile':draft, **result,
+        'observation_candidates':proposal_rows(task['id'],result['facts'],'impact'),
     })
 
 

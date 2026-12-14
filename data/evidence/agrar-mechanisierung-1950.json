@@ -2,27 +2,10 @@
   "model_id": "agrar-mechanisierung-1950",
   "items": [
     {
-      "id": "farm-mechanization-1957",
-      "source_id": "bmel-mechanization",
-      "year": 1957,
-      "scope": "Früheres Bundesgebiet",
-      "locator": "S. 18 (PDF) und Übersicht 11 im Tabellenteil; Wirtschaftsjahr 1956/57",
-      "claim": "Der Bericht verzeichnet mehr Motorleistung und weniger Zugtiere. Gemeinsame Maschinennutzung war für kleine Höfe eine Möglichkeit zur Mechanisierung.",
-      "status": "documented"
+      "$evidence": "ev:agrar-mechanisierung-1950:farm-mechanization-1957"
     },
     {
-      "id": "farm-tractor-power-1957",
-      "source_id": "bmel-mechanization",
-      "year": 1957,
-      "scope": "Früheres Bundesgebiet",
-      "locator": "Übersicht 11, Tabellenteil S. 55 und Text S. 18 (PDF)",
-      "claim": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
-      "status": "documented",
-      "metric": {
-        "label": "Bestand an Schlepperleistung bezogen auf 100 ha landwirtschaftliche Nutzfläche.",
-        "value": 73.8,
-        "unit": "PS / 100 ha"
-      }
+      "$evidence": "ev:agrar-mechanisierung-1950:farm-tractor-power-1957"
     }
   ]
 }

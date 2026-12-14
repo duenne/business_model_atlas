@@ -12,28 +12,28 @@
   "scope": "Retrospektive BMC für die frühe Amateurfotografie. Preise nominale USD, keine Margenangaben.",
   "sources": [
     {
-      "id": "kodak",
-      "title": "Kodak – Milestones",
-      "url": "https://www.kodak.com/en/company/page/milestones/",
-      "type": "Unternehmenshistorie"
+      "$source": [
+        "src:kodak-1888-1910:kodak",
+        "kodak"
+      ]
     },
     {
-      "id": "si",
-      "title": "Smithsonian – Original Kodak Camera",
-      "url": "https://www.si.edu/object/original-kodak-camera-serial-no-2443%3Anmah_760247",
-      "type": "Museumsobjekt und Dokumentation"
+      "$source": [
+        "src:kodak-1888-1910:si",
+        "si"
+      ]
     },
     {
-      "id": "bhr",
-      "title": "Vinokurova & Kapoor (2025): The Problem of Sustaining a Successful Enterprise",
-      "url": "https://www.cambridge.org/core/journals/business-history-review/article/problem-of-sustaining-a-successful-enterprise-kodaks-multiple-takes-at-strategic-renewal-that-culminated-in-failure/BE8CCCEC173E0D91B1E7F0BBE2BF2744",
-      "type": "Begutachteter Forschungsartikel"
+      "$source": [
+        "src:kodak-1888-1910:bhr",
+        "bhr"
+      ]
     },
     {
-      "id": "archive",
-      "title": "Toronto Metropolitan University – Cameras for the Masses",
-      "url": "https://library.torontomu.ca/asc/2011/02/feature-of-the-week-cameras-for-the-masses-kodak-the-snapshot/",
-      "type": "Universitätsarchiv"
+      "$source": [
+        "src:kodak-1888-1910:archive",
+        "archive"
+      ]
     }
   ],
   "blocks": {
@@ -95,7 +95,9 @@
       "metrics": [
         {
           "label": "Brownie-Kamera",
-          "value": 1,
+          "value": {
+            "$value": "obs:kodak-1888-1910:e1"
+          },
           "unit": "USD",
           "year": 1900,
           "scope": "Brownie; USA",
@@ -105,7 +107,9 @@
         },
         {
           "label": "Originalkamera",
-          "value": 25,
+          "value": {
+            "$value": "obs:kodak-1888-1910:e3"
+          },
           "unit": "USD",
           "year": 1888,
           "scope": "Original Kodak; USA",
@@ -164,7 +168,9 @@
       "metrics": [
         {
           "label": "Brownie-Kamera",
-          "value": 1,
+          "value": {
+            "$value": "obs:kodak-1888-1910:e1"
+          },
           "unit": "USD",
           "year": 1900,
           "scope": "Brownie; USA",
@@ -207,7 +213,9 @@
       "metrics": [
         {
           "label": "Brownie-Kamera",
-          "value": 1,
+          "value": {
+            "$value": "obs:kodak-1888-1910:e1"
+          },
           "unit": "USD",
           "year": 1900,
           "scope": "Brownie; USA",
@@ -217,7 +225,9 @@
         },
         {
           "label": "Filmrolle",
-          "value": 0.15,
+          "value": {
+            "$value": "obs:kodak-1888-1910:e2"
+          },
           "unit": "USD",
           "year": 1900,
           "scope": "Brownie-Film; USA",
@@ -232,7 +242,9 @@
   "highlights": [
     {
       "label": "Brownie-Kamera",
-      "value": 1,
+      "value": {
+        "$value": "obs:kodak-1888-1910:e1"
+      },
       "unit": "USD",
       "year": 1900,
       "scope": "Brownie; USA",
@@ -242,7 +254,9 @@
     },
     {
       "label": "Filmrolle",
-      "value": 0.15,
+      "value": {
+        "$value": "obs:kodak-1888-1910:e2"
+      },
       "unit": "USD",
       "year": 1900,
       "scope": "Brownie-Film; USA",
@@ -252,7 +266,9 @@
     },
     {
       "label": "Originalkamera",
-      "value": 25,
+      "value": {
+        "$value": "obs:kodak-1888-1910:e3"
+      },
       "unit": "USD",
       "year": 1888,
       "scope": "Original Kodak; USA",
@@ -275,7 +291,9 @@
       {
         "id": "camera",
         "label": "Brownie-Kamerapreis",
-        "value": 1,
+        "value": {
+          "$value": "obs:kodak-1888-1910:e1"
+        },
         "unit": "USD",
         "status": "evidence",
         "evidence_id": "e1",
@@ -284,7 +302,9 @@
       {
         "id": "film",
         "label": "Preis je Filmrolle",
-        "value": 0.15,
+        "value": {
+          "$value": "obs:kodak-1888-1910:e2"
+        },
         "unit": "USD",
         "status": "evidence",
         "evidence_id": "e2",

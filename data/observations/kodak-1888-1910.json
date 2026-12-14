@@ -1,0 +1,101 @@
+{
+  "schema_version": 7,
+  "observations": [
+    {
+      "id": "obs:kodak-1888-1910:e1",
+      "subject_id": "sub:model:kodak-1888-1910",
+      "metric_id": "metric:scoped_af12ddc8f9db8f20f4fa",
+      "period_id": "period:1900",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:8f844e9bbd0586bdb08b",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:kodak-1888-1910:e1:r1",
+          "revision_no": 1,
+          "value_decimal": "1",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:kodak-1888-1910:e1"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:kodak-1888-1910:e2",
+      "subject_id": "sub:model:kodak-1888-1910",
+      "metric_id": "metric:scoped_58f63e962145dbc1c85d",
+      "period_id": "period:1900",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:23c0b9e3658fbb293a22",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:kodak-1888-1910:e2:r1",
+          "revision_no": 1,
+          "value_decimal": "0.15",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:kodak-1888-1910:e2"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    },
+    {
+      "id": "obs:kodak-1888-1910:e3",
+      "subject_id": "sub:model:kodak-1888-1910",
+      "metric_id": "metric:scoped_577c61689bee7f7a34a9",
+      "period_id": "period:1888",
+      "geography_id": "geo:74234e98afe7498fb5da",
+      "scope_id": "scope:7b88e0484a9f157e45e7",
+      "migration_note": "Preisbasis im Altbestand nicht explizit",
+      "revisions": [
+        {
+          "id": "obs:kodak-1888-1910:e3:r1",
+          "revision_no": 1,
+          "value_decimal": "25",
+          "unit_id": "unit:money:1",
+          "currency_id": "cur:USD",
+          "price_basis": "unspecified",
+          "reference_year": null,
+          "status": "documented",
+          "legacy_status": "documented",
+          "range_low": null,
+          "range_high": null,
+          "method_note": null,
+          "review_status": "pending",
+          "recorded_at": null,
+          "superseded_at": null,
+          "evidence_ids": [
+            "ev:kodak-1888-1910:e3"
+          ],
+          "input_revision_ids": []
+        }
+      ]
+    }
+  ]
+}

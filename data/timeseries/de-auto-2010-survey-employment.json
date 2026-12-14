@@ -14,8 +14,10 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 701585,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-auto-2010-survey-employment:2010",
+        {}
+      ]
     }
   }
 }

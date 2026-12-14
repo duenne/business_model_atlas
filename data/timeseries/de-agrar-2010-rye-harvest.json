@@ -14,48 +14,70 @@
   "price_basis": "none",
   "observations": {
     "2010": {
-      "value": 2900440.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2010",
+        {}
+      ]
     },
     "2011": {
-      "value": 2520900.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2011",
+        {}
+      ]
     },
     "2012": {
-      "value": 3878400.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2012",
+        {}
+      ]
     },
     "2013": {
-      "value": 4689100.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2013",
+        {}
+      ]
     },
     "2014": {
-      "value": 3854400.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2014",
+        {}
+      ]
     },
     "2015": {
-      "value": 3487800.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2015",
+        {}
+      ]
     },
     "2016": {
-      "value": 3173800.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2016",
+        {}
+      ]
     },
     "2017": {
-      "value": 2737400.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2017",
+        {}
+      ]
     },
     "2018": {
-      "value": 2201400.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2018",
+        {}
+      ]
     },
     "2019": {
-      "value": 3237600.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2019",
+        {}
+      ]
     },
     "2020": {
-      "value": 3513400.0,
-      "status": "documented"
+      "$series_cell": [
+        "obs:de-agrar-2010-rye-harvest:2020",
+        {}
+      ]
     }
   },
   "import": {
